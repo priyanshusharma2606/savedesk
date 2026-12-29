@@ -45,7 +45,5 @@ SAVE_PLANS_DIR = OUTPUTS_DIR / "save_plans"
 EXPANSION_DIR = OUTPUTS_DIR / "expansion"
 
 DOCS_DIR = ROOT_DIR / "docs"
-PROMPTS_DIR = ROOT_DIR / "prompts"
-CLAUDE_SKILLS_DIR = PROMPTS_DIR / "claude_skills"
 TESTS_DIR = ROOT_DIR / "tests"
 PRIVATE_DIR = ROOT_DIR / "private"
