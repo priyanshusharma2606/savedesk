@@ -1,70 +1,99 @@
 # SaveDesk
 
-SaveDesk helps the founder of a dealer-AI software company decide which customers need attention this week. It scores each dealer group, finds broken handoffs between departments, and prepares a 48-hour save plan for the accounts that need one.
+SaveDesk shows the founder of a dealer-AI software company which dealer groups need attention this week, why, and what to do in the next 48 hours.
 
-It is a free static website. The "agents" are written rules in Python, not live AI models, so you can trace every score.
+**Live site:** [LIVE_URL](LIVE_URL)
 
-**The account data is synthetic (seed 42). The recall data and the cited benchmarks are real.** This is an independent student project. It is not affiliated with any company.
+Independent student project. Not affiliated with any company.
 
-## What it shows
+## Screenshots
 
-- **Monday:** the main numbers, the 5 accounts to act on first, and any project reported Green that its own dates do not support
-- **Accounts:** a health score for each of 60 dealer groups, with the points lost per rule
-- **Handoffs:** six checks between sales, service, F&I, parts, recalls and phones
-- **Expansion:** the next product to discuss, and which accounts to fix first
-- **Recalls:** 404 real NHTSA campaigns across 144 vehicle and model-year pairs
-- **Agent runs:** what each agent wrote, and the estimated manual hours it stands in for
-- **Assumptions and sources:** where every threshold and price comes from, plus a playbook
+**Monday dashboard:** the main numbers and the accounts to act on first
+
+![Monday dashboard with five headline numbers and a ranked list of accounts](assets/screenshots/monday.png)
+
+**Account page:** the health score, the points lost and the documents
+
+![Account page with a health score and the points lost per rule](assets/screenshots/account.png)
+
+**Handoffs:** where work gets lost between departments
+
+![Grid of accounts by handoff, showing OK or Break](assets/screenshots/handoffs.png)
+
+## What is real and what is synthetic
+
+| Part | Real or synthetic | Where it comes from |
+|---|---|---|
+| 60 dealer groups, their stores, usage, tickets and revenue | Synthetic | Made by `src/generate_portfolio.py` with seed 42 |
+| Internal projects and their status | Synthetic | Same script. Some statuses are wrong on purpose |
+| Problems in the accounts | Synthetic | Most were planted, to test whether the rules find them |
+| 404 recall campaigns | Real | NHTSA, for 144 vehicle and model-year pairs |
+| Public dealer group revenue | Real | SEC company filings |
+| Cited benchmarks | Real, some secondhand | [docs/SOURCES.md](docs/SOURCES.md) |
+| Prices and most thresholds | My own assumptions | [docs/ASSUMPTIONS.md](docs/ASSUMPTIONS.md) |
+| Hours covered, expansion revenue and recall value | Estimates | Calculated from the assumptions |
 
 ## How it works
 
-1. Python runs on a laptop. It loads the data, applies the rules and writes documents.
-2. It saves the results as JSON and HTML files in `site_data/`.
-3. The website reads those files. It never works out a score itself.
+1. Written rules run in Python on my laptop. They score each account, find broken handoffs and write the documents.
+2. The results are saved as files in `site_data/`.
+3. The website shows those saved results. It never works out a score itself, and nothing runs on a server.
 
-All scoring lives in `src/engine.py`. There is no database, no paid service and no JavaScript framework.
+The "agents" are rule-based Python functions, not live AI models. All scoring is in `src/engine.py`.
 
-## Run it
+## Run it yourself
 
-You need Python 3.11 or newer.
+You need Python 3.11 or newer. Open a terminal in the project folder.
+
+Set up once, on Windows:
 
 ```
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+On a Mac or Linux, use `python3` in the first line and `source .venv/bin/activate` for the second.
+
+Rebuild everything:
+
+```
 python build.py
+```
+
+Run the tests:
+
+```
 pytest -q
 ```
 
-On a Mac or Linux, use `source .venv/bin/activate` for the second line.
-
-To preview the site, name the project folder `savedesk`, go to the folder above it and run:
+Preview the site. The project folder must be named `savedesk`. Go to the folder above it first:
 
 ```
+cd ..
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open <http://localhost:8000/savedesk/>. Keep `--bind 127.0.0.1`, so other people on your network cannot browse that folder.
+Then open <http://localhost:8000/savedesk/>. Keep `--bind 127.0.0.1`, so other people on your network cannot browse that folder. Press Ctrl+C to stop.
 
-The downloads are already saved. `python build.py --refresh-recalls` and `python build.py --refresh-groups` fetch them again.
+## Refresh the recall data
 
-## What it does not prove
+```
+python build.py --refresh-recalls
+```
 
-- Most of the problems were planted in the synthetic data. Finding them shows that the rules work as written, not that they would work on real dealers.
-- Many thresholds are my own choice. Each one is labelled in [docs/ASSUMPTIONS.md](docs/ASSUMPTIONS.md).
+This downloads the latest recalls from NHTSA, then rebuilds the site. It makes at least 144 requests with a pause between them, so it takes a few minutes. If too many requests fail, the old data stays in place.
+
+## Limitations
+
+- No real account has used it. No real dealer or customer data is in it.
+- The rules find problems that I planted. That shows the code works as written, not that the rules would work on real dealers.
+- Many thresholds are my own choice. They need resetting with real accounts.
 - The health score has not been tested against real customer losses.
-- Hours covered, expansion revenue and recall value are estimates, not results.
+- Some benchmarks are quoted secondhand. They are marked in the assumptions table.
+- Recall data is a snapshot. The site shows the date it was downloaded.
+- The site does not update itself. Someone must run the build and publish again.
 
-## Where to look
+## Licence
 
-| Path | What it holds |
-|---|---|
-| `src/engine.py` | Every scoring rule |
-| `src/agents.py` | The rule-based agents that write documents |
-| `src/export_site.py` | Turns results into website files |
-| `data/` | Real recall and company data, and the synthetic portfolio |
-| `outputs/` | Reviews, save plans, expansion cases and briefs |
-| `docs/` | [Playbook](docs/playbook.md), [assumptions](docs/ASSUMPTIONS.md) and [sources](docs/SOURCES.md) |
-| `tests/` | Checks on the rules, the data and the public files |
-
-Code licence: [MIT](LICENSE).
+[MIT](LICENSE)
