@@ -39,3 +39,5 @@ Types:
 | A27 | Normal ranges used to create synthetic data | As listed in [DATA_DICTIONARY.md](../data/synthetic/DATA_DICTIONARY.md) | ASSUMPTION | My own choice | |
 | A28 | Expansion ladder view | Revenue per rooftop per year | ASSUMPTION | Calculated from A9 and A10 | $7,200 for the first step, $48,000 for all five agents, $78,000 with Managed Contact Service |
 | A29 | Expansion rule | Sell only to Healthy accounts; At Risk and Watch accounts are fixed first | ASSUMPTION | My own choice | |
+| A30 | Stale initiative | A Green status with no update for more than 14 days is not true | ASSUMPTION | My own choice | |
+| A31 | Save plan re-check | 14 days after the fix is written | ASSUMPTION | My own choice | |

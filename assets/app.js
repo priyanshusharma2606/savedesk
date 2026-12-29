@@ -226,7 +226,8 @@
         wrap.append(old);
       }
       for (const link of body.querySelectorAll("a")) {
-        if (link.getAttribute("href") === "docs/SOURCES.md") link.setAttribute("href", "#/assumptions/sources");
+        const section = { "docs/ASSUMPTIONS.md": "assumptions", "docs/SOURCES.md": "sources" }[link.getAttribute("href")];
+        if (section) link.setAttribute("href", `#/assumptions/${section}`);
         else setProps(link, { target: "_blank", rel: "noopener" });
       }
     }).catch((error) => {

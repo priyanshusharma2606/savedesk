@@ -83,7 +83,7 @@ RECALL_LABOUR_HOURS = 1.0  # A24
 RECALL_ADDON_SHARE = 0.20  # A25
 RECALL_BASE_SHARE = 0.10  # A26
 
-STALE_DAYS = 14
+STALE_DAYS = 14  # A30
 
 # A22: manual minutes per task
 TASK_MINUTES = {"Account review": 90, "Save plan": 60, "Expansion case": 45,

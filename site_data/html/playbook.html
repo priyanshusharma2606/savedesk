@@ -1,0 +1,280 @@
+<h1>VIP Save and Handoff Playbook</h1>
+<p>This playbook explains how SaveDesk spots a dealer group in trouble and what to do in the next 48 hours. The account data is synthetic. Codes such as A13 point to rows in <a href="docs/ASSUMPTIONS.md">ASSUMPTIONS.md</a>. Links to the studies are in <a href="docs/SOURCES.md">SOURCES.md</a>.</p>
+<h2>When a save starts</h2>
+<p>An account gets a save plan when either rule is true:</p>
+<ol>
+<li>It is <strong>At Risk</strong>: its health score is below 50 (A19).</li>
+<li>It is a <strong>VIP</strong> with 20 or more rooftops (A20), and it is on Watch or has at least one broken handoff.</li>
+</ol>
+<p>A score of 75 or more is Healthy. A score from 50 to 74 is Watch. Every account starts at 100 and loses points (A19):</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Points lost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent use down more than 30%, last 4 weeks against the 8 before</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Agent use down 15% to 30%</td>
+<td>12</td>
+</tr>
+<tr>
+<td>No executive contact for more than 60 days</td>
+<td>15</td>
+</tr>
+<tr>
+<td>No executive contact for 31 to 60 days</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Each broken handoff, up to 30 in total</td>
+<td>10</td>
+</tr>
+<tr>
+<td>An open severity-1 ticket</td>
+<td>10</td>
+</tr>
+<tr>
+<td>NPS of 6 or lower</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Fewer than 60% of appointments shown</td>
+<td>5</td>
+</tr>
+<tr>
+<td>More than 43.2% of new leads not worked (limit from A5)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Renewal within 60 days, when the score is already below 75</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<h2>The 48-hour sequence</h2>
+<p><strong>Hours 0 to 4: call and confirm.</strong> The account manager calls the general manager. For a VIP, the founder calls the group's most senior executive. For other accounts, the account manager asks for that call. Confirm the numbers before you discuss a fix. The data may be wrong.</p>
+<p><strong>Hours 4 to 24: meet.</strong> Bring the general manager and both department owners together. Agree what is broken and who owns the fix.</p>
+<p><strong>Hours 24 to 48: write the fix.</strong> Write one fix, one owner, one number and one re-check date for each break. Put them in the fix log.</p>
+<p><strong>Re-check 14 days after the fix is written (A31).</strong> Count only the weeks since the fix, because older weeks hide the change.</p>
+<p>If no handoff is broken, use the same sequence for the usage drop or the missing executive contact.</p>
+<h2>The six handoffs</h2>
+<p>Each check covers the last 6 weeks. With fewer than 50 records, the result is "Not enough data" (A21). The causes below are guesses. Confirm each one with the dealer group. The account manager owns every fix, with an owner on each side.</p>
+<h3>H1: Sales to Service</h3>
+<ul>
+<li><strong>What you notice:</strong> buyers drive away without a first service appointment.</li>
+<li><strong>Number to check:</strong> deliveries with a first service appointment booked. Below 18% is a break (A13). The benchmark is 23% of all buyers (A1).</li>
+<li><strong>Why it matters:</strong> 74% of owners who returned for service are likely to buy from the same dealer again, against 44% of those who did not (A3). This is a link, not proof of cause.</li>
+<li><strong>Likely cause:</strong> booking is not a fixed step at delivery.</li>
+<li><strong>Fix:</strong> make the appointment a required step before the keys are handed over.</li>
+<li><strong>Owners:</strong> Sales Manager and Service Manager.</li>
+<li><strong>Agent that helps:</strong> Service Agent, if the group does not own it.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h3>H2: Service to Sales</h3>
+<ul>
+<li><strong>What you notice:</strong> service customers leave without hearing what their car is worth.</li>
+<li><strong>Number to check:</strong> service visits with a trade-in value offered. Below 10% is a break (A14). The benchmark is 14%, while 33% are highly interested (A2).</li>
+<li><strong>Likely cause:</strong> advisors do not know which customers should get a value.</li>
+<li><strong>Fix:</strong> give advisors a daily list of those visits.</li>
+<li><strong>Owners:</strong> Service Manager and Used Car Manager.</li>
+<li><strong>Agent that helps:</strong> none, this is a process fix.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h3>H3: Service to Parts</h3>
+<ul>
+<li><strong>What you notice:</strong> repairs stop because parts have not arrived.</li>
+<li><strong>Number to check:</strong> repair orders waiting more than 3 days for parts. Above 15% is a break (A15). There is no outside benchmark.</li>
+<li><strong>Likely cause:</strong> parts are ordered only after the vehicle arrives.</li>
+<li><strong>Fix:</strong> check and order parts when the appointment is booked. Review waiting orders daily.</li>
+<li><strong>Owners:</strong> Service Manager and Parts Manager.</li>
+<li><strong>Agent that helps:</strong> none, this is a process fix.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h3>H4: Recall to Service</h3>
+<ul>
+<li><strong>What you notice:</strong> vehicles have open recalls and nobody has called the owners.</li>
+<li><strong>Number to check:</strong> recall vehicles contacted within 7 days. Below 60% is a break (A16). There is no outside benchmark for contact speed. For context, 61% of recalled vehicles are repaired by the fifth quarter (A8).</li>
+<li><strong>Likely cause:</strong> nobody owns the open recall list.</li>
+<li><strong>Fix:</strong> give one person the list and a daily contact target.</li>
+<li><strong>Owners:</strong> Recall Coordinator and Service Manager.</li>
+<li><strong>Agent that helps:</strong> Recall Agent, if the group does not own it.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h3>H5: Phone to Callback</h3>
+<ul>
+<li><strong>What you notice:</strong> customers call, nobody answers, and nobody calls back.</li>
+<li><strong>Number to check:</strong> missed calls returned within 1 hour. Below 80% is a break (A17). There is no outside benchmark for callbacks. For context, 40% of service customers hit a problem when phoning (A4).</li>
+<li><strong>Likely cause:</strong> missed calls have no named owner.</li>
+<li><strong>Fix:</strong> send every missed call to a named person. Review the open list twice a day.</li>
+<li><strong>Owners:</strong> Call Center Manager and Service Manager.</li>
+<li><strong>Agent that helps:</strong> Service Agent, if the group does not own it.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h3>H6: F&amp;I to Service</h3>
+<ul>
+<li><strong>What you notice:</strong> a customer has bought a service plan, but the service desk cannot see it.</li>
+<li><strong>Number to check:</strong> service plans loaded in the service system within 7 days of sale. Below 85% is a break (A18). There is no outside benchmark.</li>
+<li><strong>Likely cause:</strong> staff type plans in by hand, in batches.</li>
+<li><strong>Fix:</strong> load each plan on the day it is sold. Check the list every week.</li>
+<li><strong>Owners:</strong> F&amp;I Manager and Service Manager.</li>
+<li><strong>Agent that helps:</strong> none, this is a process fix.</li>
+<li><strong>Re-check:</strong> 14 days after the fix is written.</li>
+</ul>
+<h2>What agents do and what people must do</h2>
+<p>In SaveDesk, the document agents are written rules, not live AI models.</p>
+<table>
+<thead>
+<tr>
+<th>Agents do</th>
+<th>People must do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Score every account by the same rules</td>
+<td>Check that the data is right</td>
+</tr>
+<tr>
+<td>Find broken handoffs</td>
+<td>Find the real cause</td>
+</tr>
+<tr>
+<td>Draft reviews, save plans and expansion cases</td>
+<td>Call the general manager and the executive</td>
+</tr>
+<tr>
+<td>Name the next product to discuss</td>
+<td>Decide whether to offer it</td>
+</tr>
+<tr>
+<td>Flag a Green status that its dates do not support</td>
+<td>Give a new date or an honest status</td>
+</tr>
+</tbody>
+</table>
+<p>An agent can support a fix. It cannot make two departments agree on one.</p>
+<h2>The expansion ladder</h2>
+<p>Two things must be true before any step. The account is <strong>Healthy</strong> (A29), and it does not already own that step. At Risk and Watch accounts are fixed first. Agree a target for the number to watch before the start.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Price per rooftop a month</th>
+<th>Yearly revenue per rooftop so far (A28)</th>
+<th>Offer it when</th>
+<th>Number to watch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Merchandising Agent</td>
+<td>$600 (A10)</td>
+<td>$7,200</td>
+<td>It is the first step not owned</td>
+<td>New leads per week</td>
+</tr>
+<tr>
+<td>2. Sales Agent</td>
+<td>$1,250 (A9)</td>
+<td>$22,200</td>
+<td>It is next, or more than 43.2% of leads are not worked (A5)</td>
+<td>Share of new leads not worked</td>
+</tr>
+<tr>
+<td>3. Service Agent</td>
+<td>$1,250 (A9)</td>
+<td>$37,200</td>
+<td>It is next, or H1 or H5 is broken</td>
+<td>First services booked, or missed calls returned</td>
+</tr>
+<tr>
+<td>4. Recall Agent</td>
+<td>$500 (A10)</td>
+<td>$43,200</td>
+<td>It is next, or H4 is broken</td>
+<td>Recall vehicles contacted within 7 days</td>
+</tr>
+<tr>
+<td>5. Reputation Agent</td>
+<td>$400 (A10)</td>
+<td>$48,000</td>
+<td>It is next</td>
+<td>New leads per week</td>
+</tr>
+<tr>
+<td>6. Managed Contact Service</td>
+<td>$2,500 (A10)</td>
+<td>$78,000</td>
+<td>It is next</td>
+<td>Missed calls returned within 1 hour</td>
+</tr>
+</tbody>
+</table>
+<p>If several reasons apply, the order is: H1 or H5, then H4, then unworked leads, then the next step. All prices are assumptions.</p>
+<h2>Fix log template</h2>
+<table>
+<thead>
+<tr>
+<th>Break</th>
+<th>Likely cause (confirmed?)</th>
+<th>Fix</th>
+<th>Owner</th>
+<th>Metric: now and target</th>
+<th>Re-check date</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Week one with real accounts</h2>
+<ol>
+<li><strong>Day 1: load a few accounts.</strong> Include at least one you know is healthy and one you know is in trouble.</li>
+<li><strong>Day 2: check the data.</strong> Ask each account manager whether the six handoff numbers look right. Fix wrong data before you trust a score.</li>
+<li><strong>Day 3: reset the thresholds</strong>, in the order below.</li>
+<li><strong>Day 4: compare.</strong> Do the rules flag the accounts your team already worries about? Write down every miss and false alarm.</li>
+<li><strong>Day 5: run one save.</strong> Pick one flagged account and start the 48-hour sequence.</li>
+</ol>
+<p>Reset these first:</p>
+<ol>
+<li><strong>H3 to H6 limits (A15 to A18).</strong> They are my own choices, with no outside benchmark. Start from your own accounts' normal range.</li>
+<li><strong>H1 and H2 limits (A13, A14).</strong> They sit just under published benchmarks (A1, A2), but those cover broad groups, not your customers.</li>
+<li><strong>Health points and tiers (A19).</strong> Test them against accounts that left and accounts that stayed.</li>
+<li><strong>VIP size (A20) and smallest sample (A21).</strong> Match them to your customer base.</li>
+<li><strong>Prices (A9, A10).</strong> Replace them with real prices before you show any revenue figure.</li>
+<li><strong>Manual minutes (A22).</strong> Time real account managers before you claim any hours covered.</li>
+</ol>
+<p>Do not use these thresholds to judge people until you have reset them.</p>

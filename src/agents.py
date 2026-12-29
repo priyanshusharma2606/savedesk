@@ -15,7 +15,7 @@ from functools import lru_cache
 from src import config, engine
 
 FOOTER = "Synthetic account data. Written by rules, not by a person or a live AI model."
-RECHECK_DAYS = 14
+RECHECK_DAYS = 14  # A31
 FIRST_CALLS, FIRST_MEETING, FIX_WRITTEN = 4, 24, 48  # hours
 MAX_DECISIONS = 3
 QUESTIONS = 3

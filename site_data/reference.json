@@ -291,6 +291,20 @@
    "type": "ASSUMPTION",
    "source": "My own choice",
    "note": ""
+  },
+  "A30": {
+   "parameter": "Stale initiative",
+   "value": "A Green status with no update for more than 14 days is not true",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A31": {
+   "parameter": "Save plan re-check",
+   "value": "14 days after the fix is written",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
   }
  },
  "documents": {
@@ -310,6 +324,9 @@
    "html": "site_data/html/SOURCES.html",
    "markdown": "docs/SOURCES.md"
   },
-  "playbook": null
+  "playbook": {
+   "html": "site_data/html/playbook.html",
+   "markdown": "docs/playbook.md"
+  }
  }
 }
