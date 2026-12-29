@@ -2,7 +2,7 @@
 
 SaveDesk shows the founder of a dealer-AI software company which dealer groups need attention this week, why, and what to do in the next 48 hours.
 
-**Live site:** [LIVE_URL](LIVE_URL)
+**Live site:** [priyanshusharma2606.github.io/savedesk](https://priyanshusharma2606.github.io/savedesk/)
 
 Independent student project. Not affiliated with any company.
 
