@@ -195,6 +195,18 @@ def assumption_rows():
     return rows
 
 
+def handoff_assumptions():
+    """The rows behind the six handoff rules, and the benchmark each one names.
+
+    The other rows stay out, because they name outside companies. Those names belong
+    only on the Assumptions and Sources view.
+    """
+    rows = assumption_rows()
+    wanted = [rule["assumption"] for rule in engine.HANDOFF_RULES]
+    wanted += [row_id for rule_id in wanted for row_id in re.findall(r"A\d+", rows[rule_id]["note"])]
+    return {row_id: rows[row_id] for row_id in wanted}
+
+
 def reference():
     """The rules, prices and document paths the website shows but never works out."""
     ladder, yearly = [], 0
@@ -217,7 +229,7 @@ def reference():
         "recall": {"base_share": engine.RECALL_BASE_SHARE, "repaired_share": engine.RECALL_REPAIRED,
                    "labour_hours": engine.RECALL_LABOUR_HOURS, "labour_rate": engine.LABOUR_RATE,
                    "addon_share": engine.RECALL_ADDON_SHARE, "repair_spend": engine.REPAIR_SPEND},
-        "assumptions": assumption_rows(),
+        "assumptions": handoff_assumptions(),
         "documents": {name: document_paths(path) if path else None for name, path in documents.items()},
     }
 

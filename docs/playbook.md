@@ -26,6 +26,8 @@ A score of 75 or more is Healthy. A score from 50 to 74 is Watch. Every account 
 
 ## The 48-hour sequence
 
+The step times are my own choice (A32).
+
 **Hours 0 to 4: call and confirm.** The account manager calls the general manager. For a VIP, the founder calls the group's most senior executive. For other accounts, the account manager asks for that call. Confirm the numbers before you discuss a fix. The data may be wrong.
 
 **Hours 4 to 24: meet.** Bring the general manager and both department owners together. Agree what is broken and who owns the fix.

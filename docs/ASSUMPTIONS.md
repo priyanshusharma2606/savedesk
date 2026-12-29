@@ -41,3 +41,4 @@ Types:
 | A29 | Expansion rule | Sell only to Healthy accounts; At Risk and Watch accounts are fixed first | ASSUMPTION | My own choice | |
 | A30 | Stale initiative | A Green status with no update for more than 14 days is not true | ASSUMPTION | My own choice | |
 | A31 | Save plan re-check | 14 days after the fix is written | ASSUMPTION | My own choice | |
+| A32 | Save plan steps | Call within 4 hours, meet within 24, write the fix within 48 | ASSUMPTION | My own choice | |

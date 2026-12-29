@@ -293,7 +293,7 @@
       });
 
     return [
-      viewHead("Monday dashboard", "What needs attention this week, across 60 dealer groups."),
+      viewHead("Monday dashboard", "What needs attention this week, across 60 dealer groups. Most of the problems were planted in the synthetic data, to test whether the rules find them."),
       tiles,
       section("Act on these accounts first", "At Risk VIPs come first, then VIPs with a handoff break, then other At Risk accounts.",
         ["priority"], (rows) => el("ol", { class: "priority" }, rows.map((row, index) => el("li", null,
@@ -852,7 +852,7 @@
     const rooftops = new Map(accounts.map((a) => [a.account_id, a.rooftop_count]));
     return [
       el("p", { class: "strong" }, `${value.label}, based on assumptions. Not a forecast.`),
-      el("p", null, value.note),
+      el("p", null, `${value.note} The result depends mostly on the ${percent(r.base_share)} assumption (A26), not on the NHTSA data.`),
       el("div", { class: "panel body" }, el("h3", null, "The full formula, for each rooftop"),
         el("ol", { class: "formula" },
           el("li", null, `Open vehicles = vehicles in the service base × ${percent(r.base_share)} affected by a recall (A26) `
@@ -1013,7 +1013,7 @@
       el("div", { class: "panel body" },
         el("p", null, "1. Open a terminal in the folder above savedesk."),
         el("p", null, "2. Run: ", el("code", null, "python -m http.server 8000 --bind 127.0.0.1")),
-        el("p", null, "3. Open: ", el("code", null, "http://localhost:8000/savedesk/"))));
+        el("p", null, "3. Open the address it prints, then choose the savedesk folder.")));
     document.getElementById("site-nav").hidden = true;
     return;
   }

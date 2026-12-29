@@ -16,7 +16,7 @@ from src import config, engine
 
 FOOTER = "Synthetic account data. Written by rules, not by a person or a live AI model."
 RECHECK_DAYS = 14  # A31
-FIRST_CALLS, FIRST_MEETING, FIX_WRITTEN = 4, 24, 48  # hours
+FIRST_CALLS, FIRST_MEETING, FIX_WRITTEN = 4, 24, 48  # hours, A32
 MAX_DECISIONS = 3
 QUESTIONS = 3
 RUN_FIELDS = ["run_id", "agent", "account_id", "as_of_date", "output_file"]
