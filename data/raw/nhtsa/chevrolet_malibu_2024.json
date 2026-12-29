@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "General Motors, LLC",
+      "NHTSACampaignNumber": "24V575000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "01/08/2024",
+      "Component": "EQUIPMENT:OTHER:OWNERS/SERVICE/OTHER MANUAL",
+      "Summary": "General Motors, LLC (GM) is recalling certain 2024 Cadillac XT4 and Chevrolet Malibu vehicles.  The vehicles may have the wrong owner's manual in the glove box.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\"",
+      "Consequence": "The wrong owner's manual may contain inaccurate information about vehicle functions and other safety relevant information, which could lead to improper operation of the vehicle and increase the risk of a crash or injury.",
+      "Remedy": "Dealers will provide owners with the correct manual, free of charge.  Owner notification letters were mailed August 26, 2024.  Owners may contact Cadillac's customer service at 1-800-458-8006 and Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N242454040.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2024",
+      "Make": "CHEVROLET",
+      "Model": "MALIBU"
+    },
+    {
+      "Manufacturer": "General Motors, LLC",
+      "NHTSACampaignNumber": "26V212000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "02/04/2026",
+      "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+      "Summary": "General Motors, LLC (GM) is recalling certain 2023-2025 Chevrolet Malibu vehicles. The rearview camera screen may display a distorted or blank image.",
+      "Consequence": "A rearview image that does not display correctly reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+      "Remedy": "Dealers will inspect, and if necessary, replace the rearview camera, free of charge. Owner notification letters were mailed May 20, 2026. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N262551720. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on April 2, 2026.",
+      "Notes": null,
+      "ModelYear": "2024",
+      "Make": "CHEVROLET",
+      "Model": "MALIBU"
+    }
+  ]
+}

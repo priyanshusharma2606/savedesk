@@ -1,0 +1,70 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Kia Motors America",
+      "NHTSACampaignNumber": "21V519000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "08/07/2021",
+      "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+      "Summary": "Kia Motor America (Kia) is recalling certain 2021 Sorento and 2021-2022 K5 vehicles equipped with 2.5L turbocharged engines.  Fuel may leak at the pipe connection between the high-pressure fuel pump and fuel rail.",
+      "Consequence": "A fuel leak increases the risk of a fire.",
+      "Remedy": "Dealers will inspect and tighten, or replace the fuel pipe as necessary, free of charge.  Owner notification letters were mailed July 21, 2021.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC214.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2021",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "22V703000",
+      "parkIt": false,
+      "parkOutSide": true,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "19/09/2022",
+      "Component": "TRAILER HITCHES",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2016-2022 Sorento, 2021-2022 Sorento Hybrid (HEV), 2022-2023 Sorento Plug-In Hybrid (PHEV), and 2017-2022 Sportage vehicles equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Kia dealership.  Debris and moisture accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+      "Consequence": "A fire while parked or driving can increase the risk of injury.",
+      "Remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will inspect the vehicle, and, as necessary, replace the fuse and/or tow hitch harness module, free of charge.  Owner notification letters were mailed August 11, 2023.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC249.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2021",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "22V760000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "11/10/2022",
+      "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+      "Summary": "Kia Motors, Inc. (Kia) is recalling certain 2021-2022 Sorento and 2021-2023 K5 vehicles.  The vehicle's \"fail-safe\" limited-mobility drive mode may be impaired, when prompted by a transmission oil pump malfunction, which can result in a complete loss of drive power.",
+      "Consequence": "Loss of drive power increases the risk of a crash.",
+      "Remedy": "Dealers will inspect and replace the transmission, as necessary.  Dealers will also update the transmission control unit software.  All repairs will be performed free of charge.  Owner notification letters were mailed December 9, 2022.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC250.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2021",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "25V649000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "25/09/2025",
+      "Component": "ELECTRICAL SYSTEM:WIRING:FUSES AND CIRCUIT BREAKERS",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2021-2023 Sorento vehicles. The heating, ventilation, and air conditioning (HVAC) blower motor wiring harness may be inadequate, which can result in a fire.",
+      "Consequence": "A fire increases the risk of injury.",
+      "Remedy": "Dealers will replace the wiring harness and blower motor resistor, free of charge. Owner notification letters were mailed January 23, 2026. Owners may contact Kia customer service at 800-333-4542. Kia's number for this recall is SC351. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 9, 2025.",
+      "Notes": null,
+      "ModelYear": "2021",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    }
+  ]
+}

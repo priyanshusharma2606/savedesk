@@ -1,0 +1,22 @@
+{
+  "Count": 1,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Chrysler (FCA US, LLC)",
+      "NHTSACampaignNumber": "26V772000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "24/11/2026",
+      "Component": "ENGINE AND ENGINE COOLING:ENGINE:ENGINE CONTROL MODULE (ECU/ECM):SOFTWARE",
+      "Summary": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.",
+      "Consequence": "Unexpected tire failure can lead to a loss of vehicle control and increase the risk of a crash.",
+      "Remedy": "Dealers will update the engine control module software, free of charge. Owner notification letters are expected to be mailed January 21, 2027. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is B4D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 3, 2026.",
+      "Notes": null,
+      "ModelYear": "2024",
+      "Make": "JEEP",
+      "Model": "COMPASS"
+    }
+  ]
+}

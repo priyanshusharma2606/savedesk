@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "23V421000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "12/06/2023",
+      "Component": "STRUCTURE:BODY",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2022 Sentra vehicles.  The driver's side cowl area may have a missing or improper seal, which can allow water to leak inside the vehicle and corrode electrical components.",
+      "Consequence": "Corrosion of the electrical components could result in failure of various electrical systems, such as loss of wiper motor function or exterior lighting, inoperative air bags, or the ability to shift into gear without applying the brake pedal.  Any of these scenarios can increase the risk of a crash.  In addition, an electrical short-circuit may occur, increasing the risk of a fire.",
+      "Remedy": "Dealers will inspect and, if necessary, reseal the driver's side cowl.  If moisture or corrosion is found, the main harness and engine room harness will be replaced.  Repairs will be performed free of charge.  Owner notification letters are expected to be mailed July 26, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2022",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    },
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "23V581000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "15/08/2023",
+      "Component": "STEERING:LINKAGES:TIE ROD ASSEMBLY",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020-2022 Sentra vehicles.  The left and/or right tie rod may bend.",
+      "Consequence": "A bent tie rod can break and cause a loss of steering control, increasing the risk of a crash.",
+      "Remedy": "Owners are advised to contact their dealer for transport assistance if they are experiencing an off-center steering wheel or vibration.  As an interim repair, dealers will inspect and replace any bent or broken tie rods, free of charge.  Once newly designed parts are available, dealers will replace both left and right tie rods, free of charge.  Owner letters were mailed November 27, 2024.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R23B3.  This recall replaces and expands recall number 21V-461.  Vehicles previously repaired under 21V-461 will need to have the new remedy completed.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2022",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    }
+  ]
+}

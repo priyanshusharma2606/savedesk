@@ -1,0 +1,7 @@
+ticker,company,period_end,revenue_usd,tag_used,store_count,error
+AN,"AUTONATION, INC.",2025-12-31,27631400000,Revenues,,
+LAD,"Lithia Motors, Inc.",2025-12-31,37634900000,RevenueFromContractWithCustomerExcludingAssessedTax,447,
+GPI,"Group 1 Automotive, Inc",2025-12-31,22571400000,RevenueFromContractWithCustomerExcludingAssessedTax,254,
+PAG,"Penske Automotive Group, Inc.",2025-12-31,31808500000,RevenueFromContractWithCustomerExcludingAssessedTax,357,
+SAH,"SONIC AUTOMOTIVE, INC.",2025-12-31,15153600000,RevenueFromContractWithCustomerExcludingAssessedTax,,
+ABG,"ASBURY AUTOMOTIVE GROUP, INC.",2025-12-31,17999000000,Revenues,172,

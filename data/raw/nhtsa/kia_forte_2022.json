@@ -1,0 +1,22 @@
+{
+  "Count": 1,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Kia Motors America",
+      "NHTSACampaignNumber": "22V304000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "05/05/2022",
+      "Component": "STEERING:COLUMN",
+      "Summary": "Kia Motors America (Kia) is recalling certain 2021-2022 Rio and Forte vehicles.  A bolt in the steering column may not be secured properly, which can cause the steering column to detach from the steering rack and result in a loss of steering control.",
+      "Consequence": "Loss of steering control can increase the risk of a crash.",
+      "Remedy": "Dealers will tighten the lower steering column u-joint retention bolt, free of charge.  Owner notification letters were mailed May 27, 2022.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall SC235.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2022",
+      "Make": "KIA",
+      "Model": "FORTE"
+    }
+  ]
+}

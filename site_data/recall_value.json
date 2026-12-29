@@ -1,0 +1,3770 @@
+{
+ "label": "Illustrative one-time value",
+ "note": "The manufacturer normally pays for recall labour, at its own rate.",
+ "open_vehicles": 140951.317,
+ "labour_value": 26216944.962,
+ "addon_value": 7357658.747400001,
+ "total_value": 33574603.709400006,
+ "accounts": [
+  {
+   "account_id": "ACC-001",
+   "group_name": "Fernsby Harbor Auto Group",
+   "open_vehicles": 1667.0831666666666,
+   "labour_value": 310077.469,
+   "addon_value": 87021.74130000001,
+   "total_value": 397099.2103,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0001",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 353.7733333333333,
+     "labour_value": 65801.84,
+     "addon_value": 18466.968
+    },
+    {
+     "rooftop_id": "RT-0002",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 406.38216666666665,
+     "labour_value": 75587.083,
+     "addon_value": 21213.1491
+    },
+    {
+     "rooftop_id": "RT-0003",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 446.277,
+     "labour_value": 83007.522,
+     "addon_value": 23295.659400000004
+    },
+    {
+     "rooftop_id": "RT-0004",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 460.65066666666667,
+     "labour_value": 85681.024,
+     "addon_value": 24045.9648
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-002",
+   "group_name": "Wrenfield Lakeside Auto Group",
+   "open_vehicles": 8879.582833333334,
+   "labour_value": 1651602.4070000001,
+   "addon_value": 463514.22390000004,
+   "total_value": 2115116.6309,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0005",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 163.83466666666666,
+     "labour_value": 30473.248,
+     "addon_value": 8552.169600000001
+    },
+    {
+     "rooftop_id": "RT-0006",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 294.1141666666667,
+     "labour_value": 54705.235,
+     "addon_value": 15352.7595
+    },
+    {
+     "rooftop_id": "RT-0007",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 147.73850000000002,
+     "labour_value": 27479.361000000004,
+     "addon_value": 7711.949700000002
+    },
+    {
+     "rooftop_id": "RT-0008",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 160.017,
+     "labour_value": 29763.162,
+     "addon_value": 8352.8874
+    },
+    {
+     "rooftop_id": "RT-0009",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 219.61333333333334,
+     "labour_value": 40848.08,
+     "addon_value": 11463.816
+    },
+    {
+     "rooftop_id": "RT-0010",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 366.7733333333333,
+     "labour_value": 68219.84,
+     "addon_value": 19145.568
+    },
+    {
+     "rooftop_id": "RT-0011",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 479.7866666666667,
+     "labour_value": 89240.32,
+     "addon_value": 25044.864
+    },
+    {
+     "rooftop_id": "RT-0012",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 433.6453333333333,
+     "labour_value": 80658.03199999999,
+     "addon_value": 22636.2864
+    },
+    {
+     "rooftop_id": "RT-0013",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 385.112,
+     "labour_value": 71630.83200000001,
+     "addon_value": 20102.846400000002
+    },
+    {
+     "rooftop_id": "RT-0014",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 489.84000000000003,
+     "labour_value": 91110.24,
+     "addon_value": 25569.648000000005
+    },
+    {
+     "rooftop_id": "RT-0015",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 229.74900000000002,
+     "labour_value": 42733.314000000006,
+     "addon_value": 11992.897800000002
+    },
+    {
+     "rooftop_id": "RT-0016",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 516.321,
+     "labour_value": 96035.706,
+     "addon_value": 26951.956200000004
+    },
+    {
+     "rooftop_id": "RT-0017",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 508.0421666666668,
+     "labour_value": 94495.84300000002,
+     "addon_value": 26519.801100000008
+    },
+    {
+     "rooftop_id": "RT-0018",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 196.755,
+     "labour_value": 36596.43,
+     "addon_value": 10270.610999999999
+    },
+    {
+     "rooftop_id": "RT-0019",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 357.59100000000007,
+     "labour_value": 66511.926,
+     "addon_value": 18666.250200000006
+    },
+    {
+     "rooftop_id": "RT-0020",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 455.208,
+     "labour_value": 84668.68800000001,
+     "addon_value": 23761.857600000003
+    },
+    {
+     "rooftop_id": "RT-0021",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 360.24300000000005,
+     "labour_value": 67005.198,
+     "addon_value": 18804.6846
+    },
+    {
+     "rooftop_id": "RT-0022",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 516.594,
+     "labour_value": 96086.48400000001,
+     "addon_value": 26966.206800000004
+    },
+    {
+     "rooftop_id": "RT-0023",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 495.42133333333334,
+     "labour_value": 92148.368,
+     "addon_value": 25860.9936
+    },
+    {
+     "rooftop_id": "RT-0024",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 359.619,
+     "labour_value": 66889.134,
+     "addon_value": 18772.111800000002
+    },
+    {
+     "rooftop_id": "RT-0025",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 161.33866666666665,
+     "labour_value": 30008.992,
+     "addon_value": 8421.8784
+    },
+    {
+     "rooftop_id": "RT-0026",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 301.86,
+     "labour_value": 56145.96,
+     "addon_value": 15757.092000000002
+    },
+    {
+     "rooftop_id": "RT-0027",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 220.72266666666667,
+     "labour_value": 41054.416,
+     "addon_value": 11521.7232
+    },
+    {
+     "rooftop_id": "RT-0028",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 359.385,
+     "labour_value": 66845.61,
+     "addon_value": 18759.896999999997
+    },
+    {
+     "rooftop_id": "RT-0029",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 384.68733333333336,
+     "labour_value": 71551.844,
+     "addon_value": 20080.678800000005
+    },
+    {
+     "rooftop_id": "RT-0030",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 315.5706666666667,
+     "labour_value": 58696.144,
+     "addon_value": 16472.788800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-003",
+   "group_name": "Barrowick Crossing Auto Group",
+   "open_vehicles": 213.2,
+   "labour_value": 39655.2,
+   "addon_value": 11129.04,
+   "total_value": 50784.24,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0031",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 213.2,
+     "labour_value": 39655.2,
+     "addon_value": 11129.04
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-004",
+   "group_name": "Marrowdale Lakeside Auto Group",
+   "open_vehicles": 285.20700000000005,
+   "labour_value": 53048.50200000001,
+   "addon_value": 14887.805400000003,
+   "total_value": 67936.3074,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0032",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 285.20700000000005,
+     "labour_value": 53048.50200000001,
+     "addon_value": 14887.805400000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-005",
+   "group_name": "Pellworthy Pine Auto Group",
+   "open_vehicles": 422.6625,
+   "labour_value": 78615.225,
+   "addon_value": 22062.982500000002,
+   "total_value": 100678.2075,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0033",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 422.6625,
+     "labour_value": 78615.225,
+     "addon_value": 22062.982500000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-006",
+   "group_name": "Kinnaway Canyon Auto Group",
+   "open_vehicles": 167.544,
+   "labour_value": 31163.184,
+   "addon_value": 8745.7968,
+   "total_value": 39908.980800000005,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0034",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 167.544,
+     "labour_value": 31163.184,
+     "addon_value": 8745.7968
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-007",
+   "group_name": "Eddlestrom River Auto Group",
+   "open_vehicles": 1528.2431666666666,
+   "labour_value": 284253.229,
+   "addon_value": 79774.2933,
+   "total_value": 364027.5223,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0035",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 247.845,
+     "labour_value": 46099.17,
+     "addon_value": 12937.509
+    },
+    {
+     "rooftop_id": "RT-0036",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 538.8240000000001,
+     "labour_value": 100221.26400000001,
+     "addon_value": 28126.612800000006
+    },
+    {
+     "rooftop_id": "RT-0037",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 176.45333333333332,
+     "labour_value": 32820.32,
+     "addon_value": 9210.864
+    },
+    {
+     "rooftop_id": "RT-0038",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 333.918,
+     "labour_value": 62108.748,
+     "addon_value": 17430.519600000003
+    },
+    {
+     "rooftop_id": "RT-0039",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 231.20283333333333,
+     "labour_value": 43003.727,
+     "addon_value": 12068.7879
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-008",
+   "group_name": "Ravensmoor Canyon Auto Group",
+   "open_vehicles": 2988.3468333333335,
+   "labour_value": 555832.511,
+   "addon_value": 155991.70470000003,
+   "total_value": 711824.2157000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0040",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 178.568,
+     "labour_value": 33213.648,
+     "addon_value": 9321.249600000001
+    },
+    {
+     "rooftop_id": "RT-0041",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 337.35,
+     "labour_value": 62747.100000000006,
+     "addon_value": 17609.670000000002
+    },
+    {
+     "rooftop_id": "RT-0042",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 379.704,
+     "labour_value": 70624.944,
+     "addon_value": 19820.548800000004
+    },
+    {
+     "rooftop_id": "RT-0043",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 231.54300000000003,
+     "labour_value": 43066.99800000001,
+     "addon_value": 12086.544600000003
+    },
+    {
+     "rooftop_id": "RT-0044",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 189.345,
+     "labour_value": 35218.17,
+     "addon_value": 9883.809
+    },
+    {
+     "rooftop_id": "RT-0045",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 213.75900000000001,
+     "labour_value": 39759.174,
+     "addon_value": 11158.2198
+    },
+    {
+     "rooftop_id": "RT-0046",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 435.51300000000003,
+     "labour_value": 81005.418,
+     "addon_value": 22733.7786
+    },
+    {
+     "rooftop_id": "RT-0047",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 525.0570000000001,
+     "labour_value": 97660.60200000003,
+     "addon_value": 27407.97540000001
+    },
+    {
+     "rooftop_id": "RT-0048",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 220.37383333333335,
+     "labour_value": 40989.533,
+     "addon_value": 11503.514100000002
+    },
+    {
+     "rooftop_id": "RT-0049",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 277.134,
+     "labour_value": 51546.924,
+     "addon_value": 14466.394800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-009",
+   "group_name": "Elverstoke Prairie Auto Group",
+   "open_vehicles": 9618.301333333335,
+   "labour_value": 1789004.0480000002,
+   "addon_value": 502075.32960000006,
+   "total_value": 2291079.3776000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0050",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 303.49800000000005,
+     "labour_value": 56450.62800000001,
+     "addon_value": 15842.595600000002
+    },
+    {
+     "rooftop_id": "RT-0051",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 276.224,
+     "labour_value": 51377.664,
+     "addon_value": 14418.8928
+    },
+    {
+     "rooftop_id": "RT-0052",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 260.793,
+     "labour_value": 48507.498,
+     "addon_value": 13613.394600000001
+    },
+    {
+     "rooftop_id": "RT-0053",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 169.728,
+     "labour_value": 31569.408000000003,
+     "addon_value": 8859.8016
+    },
+    {
+     "rooftop_id": "RT-0054",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 381.30300000000005,
+     "labour_value": 70922.35800000001,
+     "addon_value": 19904.016600000003
+    },
+    {
+     "rooftop_id": "RT-0055",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 309.309,
+     "labour_value": 57531.474,
+     "addon_value": 16145.929800000002
+    },
+    {
+     "rooftop_id": "RT-0056",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 269.18666666666667,
+     "labour_value": 50068.72,
+     "addon_value": 14051.544
+    },
+    {
+     "rooftop_id": "RT-0057",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 254.62883333333338,
+     "labour_value": 47360.96300000001,
+     "addon_value": 13291.625100000003
+    },
+    {
+     "rooftop_id": "RT-0058",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 554.6970000000001,
+     "labour_value": 103173.64200000002,
+     "addon_value": 28955.18340000001
+    },
+    {
+     "rooftop_id": "RT-0059",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 394.6691666666667,
+     "labour_value": 73408.465,
+     "addon_value": 20601.7305
+    },
+    {
+     "rooftop_id": "RT-0060",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 335.634,
+     "labour_value": 62427.924,
+     "addon_value": 17520.0948
+    },
+    {
+     "rooftop_id": "RT-0061",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 244.10100000000006,
+     "labour_value": 45402.78600000001,
+     "addon_value": 12742.072200000004
+    },
+    {
+     "rooftop_id": "RT-0062",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 499.7070000000001,
+     "labour_value": 92945.50200000002,
+     "addon_value": 26084.705400000006
+    },
+    {
+     "rooftop_id": "RT-0063",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 477.4293333333333,
+     "labour_value": 88801.856,
+     "addon_value": 24921.8112
+    },
+    {
+     "rooftop_id": "RT-0064",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 169.845,
+     "labour_value": 31591.17,
+     "addon_value": 8865.909
+    },
+    {
+     "rooftop_id": "RT-0065",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 493.2026666666667,
+     "labour_value": 91735.69600000001,
+     "addon_value": 25745.179200000002
+    },
+    {
+     "rooftop_id": "RT-0066",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 405.39200000000005,
+     "labour_value": 75402.91200000001,
+     "addon_value": 21161.462400000004
+    },
+    {
+     "rooftop_id": "RT-0067",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 198.822,
+     "labour_value": 36980.892,
+     "addon_value": 10378.5084
+    },
+    {
+     "rooftop_id": "RT-0068",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 479.115,
+     "labour_value": 89115.39,
+     "addon_value": 25009.803000000004
+    },
+    {
+     "rooftop_id": "RT-0069",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 190.83350000000002,
+     "labour_value": 35495.031,
+     "addon_value": 9961.508700000002
+    },
+    {
+     "rooftop_id": "RT-0070",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 167.92316666666667,
+     "labour_value": 31233.709000000003,
+     "addon_value": 8765.589300000001
+    },
+    {
+     "rooftop_id": "RT-0071",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 194.038,
+     "labour_value": 36091.068,
+     "addon_value": 10128.783600000002
+    },
+    {
+     "rooftop_id": "RT-0072",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 353.26200000000006,
+     "labour_value": 65706.732,
+     "addon_value": 18440.276400000002
+    },
+    {
+     "rooftop_id": "RT-0073",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 421.785,
+     "labour_value": 78452.01000000001,
+     "addon_value": 22017.177000000003
+    },
+    {
+     "rooftop_id": "RT-0074",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 330.72,
+     "labour_value": 61513.920000000006,
+     "addon_value": 17263.584000000003
+    },
+    {
+     "rooftop_id": "RT-0075",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 208.299,
+     "labour_value": 38743.614,
+     "addon_value": 10873.207800000002
+    },
+    {
+     "rooftop_id": "RT-0076",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 241.449,
+     "labour_value": 44909.514,
+     "addon_value": 12603.637800000002
+    },
+    {
+     "rooftop_id": "RT-0077",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 463.736,
+     "labour_value": 86254.896,
+     "addon_value": 24207.019200000002
+    },
+    {
+     "rooftop_id": "RT-0078",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 568.971,
+     "labour_value": 105828.606,
+     "addon_value": 29700.286200000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-010",
+   "group_name": "Selwickham Coastal Auto Group",
+   "open_vehicles": 1533.844,
+   "labour_value": 285294.984,
+   "addon_value": 80066.6568,
+   "total_value": 365361.6408,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0079",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 426.296,
+     "labour_value": 79291.056,
+     "addon_value": 22252.6512
+    },
+    {
+     "rooftop_id": "RT-0080",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 200.34300000000002,
+     "labour_value": 37263.798,
+     "addon_value": 10457.904600000002
+    },
+    {
+     "rooftop_id": "RT-0081",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 479.4963333333334,
+     "labour_value": 89186.31800000001,
+     "addon_value": 25029.7086
+    },
+    {
+     "rooftop_id": "RT-0082",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 427.70866666666666,
+     "labour_value": 79553.812,
+     "addon_value": 22326.3924
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-011",
+   "group_name": "Larkhollow Crossing Auto Group",
+   "open_vehicles": 5177.312833333333,
+   "labour_value": 962980.1870000002,
+   "addon_value": 270255.72990000003,
+   "total_value": 1233235.9169,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0083",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 360.48783333333336,
+     "labour_value": 67050.73700000001,
+     "addon_value": 18817.464900000003
+    },
+    {
+     "rooftop_id": "RT-0084",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 217.425,
+     "labour_value": 40441.05,
+     "addon_value": 11349.585000000001
+    },
+    {
+     "rooftop_id": "RT-0085",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 583.596,
+     "labour_value": 108548.856,
+     "addon_value": 30463.7112
+    },
+    {
+     "rooftop_id": "RT-0086",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 307.4586666666667,
+     "labour_value": 57187.31200000001,
+     "addon_value": 16049.342400000003
+    },
+    {
+     "rooftop_id": "RT-0087",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 174.915,
+     "labour_value": 32534.19,
+     "addon_value": 9130.563
+    },
+    {
+     "rooftop_id": "RT-0088",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 232.38150000000002,
+     "labour_value": 43222.959,
+     "addon_value": 12130.314300000002
+    },
+    {
+     "rooftop_id": "RT-0089",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 328.1460000000001,
+     "labour_value": 61035.15600000001,
+     "addon_value": 17129.221200000004
+    },
+    {
+     "rooftop_id": "RT-0090",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 172.56416666666667,
+     "labour_value": 32096.935,
+     "addon_value": 9007.8495
+    },
+    {
+     "rooftop_id": "RT-0091",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 294.95700000000005,
+     "labour_value": 54862.00200000001,
+     "addon_value": 15396.755400000004
+    },
+    {
+     "rooftop_id": "RT-0092",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 337.0986666666667,
+     "labour_value": 62700.352000000006,
+     "addon_value": 17596.5504
+    },
+    {
+     "rooftop_id": "RT-0093",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 531.726,
+     "labour_value": 98901.036,
+     "addon_value": 27756.0972
+    },
+    {
+     "rooftop_id": "RT-0094",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 182.32500000000002,
+     "labour_value": 33912.450000000004,
+     "addon_value": 9517.365000000002
+    },
+    {
+     "rooftop_id": "RT-0095",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 403.4940000000001,
+     "labour_value": 75049.88400000002,
+     "addon_value": 21062.386800000004
+    },
+    {
+     "rooftop_id": "RT-0096",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 548.8860000000001,
+     "labour_value": 102092.79600000002,
+     "addon_value": 28651.849200000004
+    },
+    {
+     "rooftop_id": "RT-0097",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 501.8520000000001,
+     "labour_value": 93344.47200000002,
+     "addon_value": 26196.674400000004
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-012",
+   "group_name": "Averlock Prairie Auto Group",
+   "open_vehicles": 552.825,
+   "labour_value": 102825.45000000001,
+   "addon_value": 28857.465000000004,
+   "total_value": 131682.915,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0098",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 552.825,
+     "labour_value": 102825.45000000001,
+     "addon_value": 28857.465000000004
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-013",
+   "group_name": "Bexcombe Coastal Auto Group",
+   "open_vehicles": 7478.598833333334,
+   "labour_value": 1391019.3830000001,
+   "addon_value": 390382.85910000006,
+   "total_value": 1781402.2421000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0099",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 229.04700000000003,
+     "labour_value": 42602.742000000006,
+     "addon_value": 11956.253400000003
+    },
+    {
+     "rooftop_id": "RT-0100",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 444.25333333333333,
+     "labour_value": 82631.12,
+     "addon_value": 23190.024
+    },
+    {
+     "rooftop_id": "RT-0101",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 575.835,
+     "labour_value": 107105.31000000001,
+     "addon_value": 30058.587000000003
+    },
+    {
+     "rooftop_id": "RT-0102",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 295.85400000000004,
+     "labour_value": 55028.844000000005,
+     "addon_value": 15443.578800000003
+    },
+    {
+     "rooftop_id": "RT-0103",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 328.81333333333333,
+     "labour_value": 61159.28,
+     "addon_value": 17164.056
+    },
+    {
+     "rooftop_id": "RT-0104",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 362.4031666666667,
+     "labour_value": 67406.98900000002,
+     "addon_value": 18917.445300000003
+    },
+    {
+     "rooftop_id": "RT-0105",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 367.77000000000004,
+     "labour_value": 68405.22,
+     "addon_value": 19197.594000000005
+    },
+    {
+     "rooftop_id": "RT-0106",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 264.7211666666667,
+     "labour_value": 49238.13700000001,
+     "addon_value": 13818.444900000002
+    },
+    {
+     "rooftop_id": "RT-0107",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 572.52,
+     "labour_value": 106488.72,
+     "addon_value": 29885.544
+    },
+    {
+     "rooftop_id": "RT-0108",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 503.4293333333334,
+     "labour_value": 93637.85600000001,
+     "addon_value": 26279.011200000004
+    },
+    {
+     "rooftop_id": "RT-0109",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 301.59133333333335,
+     "labour_value": 56095.988000000005,
+     "addon_value": 15743.067600000002
+    },
+    {
+     "rooftop_id": "RT-0110",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 473.6398333333334,
+     "labour_value": 88097.009,
+     "addon_value": 24723.999300000007
+    },
+    {
+     "rooftop_id": "RT-0111",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 326.547,
+     "labour_value": 60737.742000000006,
+     "addon_value": 17045.7534
+    },
+    {
+     "rooftop_id": "RT-0112",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 496.9770000000001,
+     "labour_value": 92437.72200000002,
+     "addon_value": 25942.199400000005
+    },
+    {
+     "rooftop_id": "RT-0113",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 406.848,
+     "labour_value": 75673.728,
+     "addon_value": 21237.465600000003
+    },
+    {
+     "rooftop_id": "RT-0114",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 337.8353333333333,
+     "labour_value": 62837.371999999996,
+     "addon_value": 17635.004399999998
+    },
+    {
+     "rooftop_id": "RT-0115",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 210.91200000000003,
+     "labour_value": 39229.632000000005,
+     "addon_value": 11009.606400000002
+    },
+    {
+     "rooftop_id": "RT-0116",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 436.83900000000006,
+     "labour_value": 81252.054,
+     "addon_value": 22802.995800000004
+    },
+    {
+     "rooftop_id": "RT-0117",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 293.74800000000005,
+     "labour_value": 54637.12800000001,
+     "addon_value": 15333.645600000003
+    },
+    {
+     "rooftop_id": "RT-0118",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 249.01500000000001,
+     "labour_value": 46316.79,
+     "addon_value": 12998.583
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-014",
+   "group_name": "Harkenfell Prairie Auto Group",
+   "open_vehicles": 973.2211666666667,
+   "labour_value": 181019.137,
+   "addon_value": 50802.14490000001,
+   "total_value": 231821.2819,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0119",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 238.875,
+     "labour_value": 44430.75,
+     "addon_value": 12469.275000000001
+    },
+    {
+     "rooftop_id": "RT-0120",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 545.1701666666667,
+     "labour_value": 101401.651,
+     "addon_value": 28457.882700000002
+    },
+    {
+     "rooftop_id": "RT-0121",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 189.17600000000002,
+     "labour_value": 35186.736000000004,
+     "addon_value": 9874.987200000001
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-015",
+   "group_name": "Brindlemar River Auto Group",
+   "open_vehicles": 1195.467,
+   "labour_value": 222356.86200000002,
+   "addon_value": 62403.37740000001,
+   "total_value": 284760.2394,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0122",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 498.5760000000001,
+     "labour_value": 92735.13600000001,
+     "addon_value": 26025.667200000007
+    },
+    {
+     "rooftop_id": "RT-0123",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 527.5920000000001,
+     "labour_value": 98132.11200000002,
+     "addon_value": 27540.302400000008
+    },
+    {
+     "rooftop_id": "RT-0124",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 169.299,
+     "labour_value": 31489.614,
+     "addon_value": 8837.4078
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-016",
+   "group_name": "Kelderman Coastal Auto Group",
+   "open_vehicles": 1530.0176666666666,
+   "labour_value": 284583.286,
+   "addon_value": 79866.92220000002,
+   "total_value": 364450.20820000005,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0125",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 408.837,
+     "labour_value": 76043.682,
+     "addon_value": 21341.291400000002
+    },
+    {
+     "rooftop_id": "RT-0126",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 403.728,
+     "labour_value": 75093.408,
+     "addon_value": 21074.6016
+    },
+    {
+     "rooftop_id": "RT-0127",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 275.4266666666667,
+     "labour_value": 51229.36,
+     "addon_value": 14377.272
+    },
+    {
+     "rooftop_id": "RT-0128",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 442.02600000000007,
+     "labour_value": 82216.83600000001,
+     "addon_value": 23073.757200000007
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-017",
+   "group_name": "Crannoway Canyon Auto Group",
+   "open_vehicles": 639.1363333333334,
+   "labour_value": 118879.35800000001,
+   "addon_value": 33362.916600000004,
+   "total_value": 152242.2746,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0129",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 294.49333333333334,
+     "labour_value": 54775.76,
+     "addon_value": 15372.552000000001
+    },
+    {
+     "rooftop_id": "RT-0130",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 344.64300000000003,
+     "labour_value": 64103.598000000005,
+     "addon_value": 17990.3646
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-018",
+   "group_name": "Emberlane River Auto Group",
+   "open_vehicles": 303.22933333333333,
+   "labour_value": 56400.656,
+   "addon_value": 15828.5712,
+   "total_value": 72229.22720000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0131",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 303.22933333333333,
+     "labour_value": 56400.656,
+     "addon_value": 15828.5712
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-019",
+   "group_name": "Hallowdene Prairie Auto Group",
+   "open_vehicles": 8092.8055,
+   "labour_value": 1505261.823,
+   "addon_value": 422444.44710000005,
+   "total_value": 1927706.2701,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0132",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 499.5120000000001,
+     "labour_value": 92909.23200000002,
+     "addon_value": 26074.526400000006
+    },
+    {
+     "rooftop_id": "RT-0133",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 427.635,
+     "labour_value": 79540.11,
+     "addon_value": 22322.547
+    },
+    {
+     "rooftop_id": "RT-0134",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 300.89150000000006,
+     "labour_value": 55965.81900000001,
+     "addon_value": 15706.536300000003
+    },
+    {
+     "rooftop_id": "RT-0135",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 492.0933333333333,
+     "labour_value": 91529.36,
+     "addon_value": 25687.272
+    },
+    {
+     "rooftop_id": "RT-0136",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 500.0970000000001,
+     "labour_value": 93018.04200000002,
+     "addon_value": 26105.063400000006
+    },
+    {
+     "rooftop_id": "RT-0137",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 556.1790000000001,
+     "labour_value": 103449.29400000002,
+     "addon_value": 29032.543800000007
+    },
+    {
+     "rooftop_id": "RT-0138",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 443.326,
+     "labour_value": 82458.636,
+     "addon_value": 23141.617200000004
+    },
+    {
+     "rooftop_id": "RT-0139",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 323.934,
+     "labour_value": 60251.724,
+     "addon_value": 16909.354800000005
+    },
+    {
+     "rooftop_id": "RT-0140",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 487.6170000000001,
+     "labour_value": 90696.76200000002,
+     "addon_value": 25453.607400000004
+    },
+    {
+     "rooftop_id": "RT-0141",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 264.22933333333333,
+     "labour_value": 49146.656,
+     "addon_value": 13792.7712
+    },
+    {
+     "rooftop_id": "RT-0142",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 272.22,
+     "labour_value": 50632.920000000006,
+     "addon_value": 14209.884000000002
+    },
+    {
+     "rooftop_id": "RT-0143",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 349.47900000000004,
+     "labour_value": 65003.094000000005,
+     "addon_value": 18242.8038
+    },
+    {
+     "rooftop_id": "RT-0144",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 540.0871666666667,
+     "labour_value": 100456.213,
+     "addon_value": 28192.550100000004
+    },
+    {
+     "rooftop_id": "RT-0145",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 399.63300000000004,
+     "labour_value": 74331.73800000001,
+     "addon_value": 20860.842600000004
+    },
+    {
+     "rooftop_id": "RT-0146",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 284.9946666666667,
+     "labour_value": 53009.00800000001,
+     "addon_value": 14876.721600000004
+    },
+    {
+     "rooftop_id": "RT-0147",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 314.7733333333333,
+     "labour_value": 58547.84,
+     "addon_value": 16431.168
+    },
+    {
+     "rooftop_id": "RT-0148",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 280.91700000000003,
+     "labour_value": 52250.562000000005,
+     "addon_value": 14663.867400000001
+    },
+    {
+     "rooftop_id": "RT-0149",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 414.2276666666667,
+     "labour_value": 77046.346,
+     "addon_value": 21622.684200000003
+    },
+    {
+     "rooftop_id": "RT-0150",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 289.3258333333333,
+     "labour_value": 53814.604999999996,
+     "addon_value": 15102.808500000001
+    },
+    {
+     "rooftop_id": "RT-0151",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 371.94300000000004,
+     "labour_value": 69181.398,
+     "addon_value": 19415.424600000002
+    },
+    {
+     "rooftop_id": "RT-0152",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 279.6906666666667,
+     "labour_value": 52022.46400000001,
+     "addon_value": 14599.852800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-020",
+   "group_name": "Oakhallow Ridge Auto Group",
+   "open_vehicles": 1938.7723333333336,
+   "labour_value": 360611.65400000004,
+   "addon_value": 101203.9158,
+   "total_value": 461815.56980000006,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0153",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 293.59200000000004,
+     "labour_value": 54608.11200000001,
+     "addon_value": 15325.502400000003
+    },
+    {
+     "rooftop_id": "RT-0154",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 508.664,
+     "labour_value": 94611.504,
+     "addon_value": 26552.2608
+    },
+    {
+     "rooftop_id": "RT-0155",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 304.31700000000006,
+     "labour_value": 56602.962000000014,
+     "addon_value": 15885.347400000004
+    },
+    {
+     "rooftop_id": "RT-0156",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 186.225,
+     "labour_value": 34637.85,
+     "addon_value": 9720.945
+    },
+    {
+     "rooftop_id": "RT-0157",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 283.0186666666667,
+     "labour_value": 52641.47200000001,
+     "addon_value": 14773.574400000003
+    },
+    {
+     "rooftop_id": "RT-0158",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 362.9556666666667,
+     "labour_value": 67509.754,
+     "addon_value": 18946.285799999998
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-021",
+   "group_name": "Rowanfeld Harbor Auto Group",
+   "open_vehicles": 3191.474,
+   "labour_value": 593614.1640000001,
+   "addon_value": 166594.94280000002,
+   "total_value": 760209.1068000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0159",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 196.59900000000002,
+     "labour_value": 36567.414000000004,
+     "addon_value": 10262.467800000002
+    },
+    {
+     "rooftop_id": "RT-0160",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 287.11800000000005,
+     "labour_value": 53403.94800000001,
+     "addon_value": 14987.559600000004
+    },
+    {
+     "rooftop_id": "RT-0161",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 201.96800000000002,
+     "labour_value": 37566.048,
+     "addon_value": 10542.729600000002
+    },
+    {
+     "rooftop_id": "RT-0162",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 370.773,
+     "labour_value": 68963.778,
+     "addon_value": 19354.3506
+    },
+    {
+     "rooftop_id": "RT-0163",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 466.2060000000001,
+     "labour_value": 86714.31600000002,
+     "addon_value": 24335.953200000004
+    },
+    {
+     "rooftop_id": "RT-0164",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 571.5060000000001,
+     "labour_value": 106300.11600000001,
+     "addon_value": 29832.613200000007
+    },
+    {
+     "rooftop_id": "RT-0165",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 322.92,
+     "labour_value": 60063.12,
+     "addon_value": 16856.424
+    },
+    {
+     "rooftop_id": "RT-0166",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 526.344,
+     "labour_value": 97899.98400000001,
+     "addon_value": 27475.156800000004
+    },
+    {
+     "rooftop_id": "RT-0167",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 248.04000000000002,
+     "labour_value": 46135.44,
+     "addon_value": 12947.688000000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-022",
+   "group_name": "Merriweld Canyon Auto Group",
+   "open_vehicles": 10839.075,
+   "labour_value": 2016067.9500000002,
+   "addon_value": 565799.7150000001,
+   "total_value": 2581867.665,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0168",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 436.31466666666677,
+     "labour_value": 81154.52800000002,
+     "addon_value": 22775.625600000007
+    },
+    {
+     "rooftop_id": "RT-0169",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 353.21866666666665,
+     "labour_value": 65698.67199999999,
+     "addon_value": 18438.0144
+    },
+    {
+     "rooftop_id": "RT-0170",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 427.7866666666667,
+     "labour_value": 79568.32,
+     "addon_value": 22330.464000000004
+    },
+    {
+     "rooftop_id": "RT-0171",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 480.1290000000001,
+     "labour_value": 89303.99400000002,
+     "addon_value": 25062.733800000005
+    },
+    {
+     "rooftop_id": "RT-0172",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 384.42300000000006,
+     "labour_value": 71502.67800000001,
+     "addon_value": 20066.880600000004
+    },
+    {
+     "rooftop_id": "RT-0173",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 266.409,
+     "labour_value": 49552.074,
+     "addon_value": 13906.5498
+    },
+    {
+     "rooftop_id": "RT-0174",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 381.732,
+     "labour_value": 71002.152,
+     "addon_value": 19926.4104
+    },
+    {
+     "rooftop_id": "RT-0175",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 510.70500000000004,
+     "labour_value": 94991.13,
+     "addon_value": 26658.801000000007
+    },
+    {
+     "rooftop_id": "RT-0176",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 572.4420000000001,
+     "labour_value": 106474.21200000003,
+     "addon_value": 29881.472400000006
+    },
+    {
+     "rooftop_id": "RT-0177",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 523.1438333333334,
+     "labour_value": 97304.75300000001,
+     "addon_value": 27308.108100000005
+    },
+    {
+     "rooftop_id": "RT-0178",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 207.86133333333333,
+     "labour_value": 38662.208,
+     "addon_value": 10850.361600000002
+    },
+    {
+     "rooftop_id": "RT-0179",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 412.26900000000006,
+     "labour_value": 76682.03400000001,
+     "addon_value": 21520.441800000004
+    },
+    {
+     "rooftop_id": "RT-0180",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 200.85,
+     "labour_value": 37358.1,
+     "addon_value": 10484.37
+    },
+    {
+     "rooftop_id": "RT-0181",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 393.77866666666665,
+     "labour_value": 73242.832,
+     "addon_value": 20555.2464
+    },
+    {
+     "rooftop_id": "RT-0182",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 549.4060000000001,
+     "labour_value": 102189.51600000002,
+     "addon_value": 28678.993200000004
+    },
+    {
+     "rooftop_id": "RT-0183",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 178.542,
+     "labour_value": 33208.812,
+     "addon_value": 9319.8924
+    },
+    {
+     "rooftop_id": "RT-0184",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 437.658,
+     "labour_value": 81404.388,
+     "addon_value": 22845.747600000002
+    },
+    {
+     "rooftop_id": "RT-0185",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 499.2346666666667,
+     "labour_value": 92857.64800000002,
+     "addon_value": 26060.049600000006
+    },
+    {
+     "rooftop_id": "RT-0186",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 461.7253333333333,
+     "labour_value": 85880.912,
+     "addon_value": 24102.0624
+    },
+    {
+     "rooftop_id": "RT-0187",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 288.3226666666667,
+     "labour_value": 53628.016,
+     "addon_value": 15050.443200000002
+    },
+    {
+     "rooftop_id": "RT-0188",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 200.57700000000003,
+     "labour_value": 37307.32200000001,
+     "addon_value": 10470.119400000001
+    },
+    {
+     "rooftop_id": "RT-0189",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 552.3570000000001,
+     "labour_value": 102738.40200000002,
+     "addon_value": 28833.035400000004
+    },
+    {
+     "rooftop_id": "RT-0190",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 490.0133333333333,
+     "labour_value": 91142.48,
+     "addon_value": 25578.696
+    },
+    {
+     "rooftop_id": "RT-0191",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 381.92483333333337,
+     "labour_value": 71038.019,
+     "addon_value": 19936.476300000002
+    },
+    {
+     "rooftop_id": "RT-0192",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 543.9546666666668,
+     "labour_value": 101175.56800000001,
+     "addon_value": 28394.433600000008
+    },
+    {
+     "rooftop_id": "RT-0193",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 157.95000000000002,
+     "labour_value": 29378.700000000004,
+     "addon_value": 8244.990000000002
+    },
+    {
+     "rooftop_id": "RT-0194",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 373.81066666666663,
+     "labour_value": 69528.784,
+     "addon_value": 19512.9168
+    },
+    {
+     "rooftop_id": "RT-0195",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 172.53600000000003,
+     "labour_value": 32091.696000000007,
+     "addon_value": 9006.379200000001
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-023",
+   "group_name": "Abbenthorpe Pine Auto Group",
+   "open_vehicles": 5157.6720000000005,
+   "labour_value": 959326.9920000001,
+   "addon_value": 269230.4784,
+   "total_value": 1228557.4704,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0196",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 557.4270000000001,
+     "labour_value": 103681.42200000002,
+     "addon_value": 29097.689400000007
+    },
+    {
+     "rooftop_id": "RT-0197",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 447.915,
+     "labour_value": 83312.19,
+     "addon_value": 23381.163000000004
+    },
+    {
+     "rooftop_id": "RT-0198",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 547.8720000000001,
+     "labour_value": 101904.19200000001,
+     "addon_value": 28598.918400000006
+    },
+    {
+     "rooftop_id": "RT-0199",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 375.2948333333334,
+     "labour_value": 69804.839,
+     "addon_value": 19590.390300000003
+    },
+    {
+     "rooftop_id": "RT-0200",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 191.685,
+     "labour_value": 35653.41,
+     "addon_value": 10005.957
+    },
+    {
+     "rooftop_id": "RT-0201",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 158.05183333333335,
+     "labour_value": 29397.641000000003,
+     "addon_value": 8250.3057
+    },
+    {
+     "rooftop_id": "RT-0202",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 299.949,
+     "labour_value": 55790.514,
+     "addon_value": 15657.337800000001
+    },
+    {
+     "rooftop_id": "RT-0203",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 422.17066666666665,
+     "labour_value": 78523.74399999999,
+     "addon_value": 22037.3088
+    },
+    {
+     "rooftop_id": "RT-0204",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 220.77900000000002,
+     "labour_value": 41064.89400000001,
+     "addon_value": 11524.663800000002
+    },
+    {
+     "rooftop_id": "RT-0205",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 521.586,
+     "labour_value": 97014.996,
+     "addon_value": 27226.789200000003
+    },
+    {
+     "rooftop_id": "RT-0206",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 229.9786666666667,
+     "labour_value": 42776.03200000001,
+     "addon_value": 12004.886400000001
+    },
+    {
+     "rooftop_id": "RT-0207",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 327.98133333333334,
+     "labour_value": 61004.528,
+     "addon_value": 17120.6256
+    },
+    {
+     "rooftop_id": "RT-0208",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 229.61900000000006,
+     "labour_value": 42709.13400000001,
+     "addon_value": 11986.111800000004
+    },
+    {
+     "rooftop_id": "RT-0209",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 316.264,
+     "labour_value": 58825.104,
+     "addon_value": 16508.9808
+    },
+    {
+     "rooftop_id": "RT-0210",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 311.09866666666665,
+     "labour_value": 57864.352,
+     "addon_value": 16239.3504
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-024",
+   "group_name": "Willowmarsh Harbor Auto Group",
+   "open_vehicles": 158.34,
+   "labour_value": 29451.24,
+   "addon_value": 8265.348,
+   "total_value": 37716.588,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0211",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 158.34,
+     "labour_value": 29451.24,
+     "addon_value": 8265.348
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-025",
+   "group_name": "Corriswell Canyon Auto Group",
+   "open_vehicles": 1373.6926666666668,
+   "labour_value": 255506.83600000004,
+   "addon_value": 71706.75720000002,
+   "total_value": 327213.59320000006,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0212",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 377.3943333333334,
+     "labour_value": 70195.34600000002,
+     "addon_value": 19699.984200000006
+    },
+    {
+     "rooftop_id": "RT-0213",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 438.6373333333334,
+     "labour_value": 81586.54400000001,
+     "addon_value": 22896.868800000004
+    },
+    {
+     "rooftop_id": "RT-0214",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 557.6610000000001,
+     "labour_value": 103724.94600000001,
+     "addon_value": 29109.904200000004
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-026",
+   "group_name": "Tarrowgate River Auto Group",
+   "open_vehicles": 297.88200000000006,
+   "labour_value": 55406.05200000001,
+   "addon_value": 15549.440400000003,
+   "total_value": 70955.49240000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0215",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 297.88200000000006,
+     "labour_value": 55406.05200000001,
+     "addon_value": 15549.440400000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-027",
+   "group_name": "Inglemoor Valley Auto Group",
+   "open_vehicles": 977.8838333333333,
+   "labour_value": 181886.393,
+   "addon_value": 51045.536100000005,
+   "total_value": 232931.9291,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0216",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 474.4826666666667,
+     "labour_value": 88253.77600000001,
+     "addon_value": 24767.995200000005
+    },
+    {
+     "rooftop_id": "RT-0217",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 503.40116666666665,
+     "labour_value": 93632.617,
+     "addon_value": 26277.5409
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-028",
+   "group_name": "Thistlemont River Auto Group",
+   "open_vehicles": 515.5973333333334,
+   "labour_value": 95901.104,
+   "addon_value": 26914.180800000006,
+   "total_value": 122815.28480000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0218",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 515.5973333333334,
+     "labour_value": 95901.104,
+     "addon_value": 26914.180800000006
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-029",
+   "group_name": "Kestrelow Prairie Auto Group",
+   "open_vehicles": 3637.1508333333336,
+   "labour_value": 676510.055,
+   "addon_value": 189859.2735,
+   "total_value": 866369.3285000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0219",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 316.05600000000004,
+     "labour_value": 58786.416000000005,
+     "addon_value": 16498.1232
+    },
+    {
+     "rooftop_id": "RT-0220",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 521.04,
+     "labour_value": 96913.43999999999,
+     "addon_value": 27198.288
+    },
+    {
+     "rooftop_id": "RT-0221",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 376.28933333333333,
+     "labour_value": 69989.816,
+     "addon_value": 19642.303200000002
+    },
+    {
+     "rooftop_id": "RT-0222",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 160.888,
+     "labour_value": 29925.168,
+     "addon_value": 8398.353600000002
+    },
+    {
+     "rooftop_id": "RT-0223",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 256.87566666666675,
+     "labour_value": 47778.87400000002,
+     "addon_value": 13408.909800000005
+    },
+    {
+     "rooftop_id": "RT-0224",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 444.327,
+     "labour_value": 82644.822,
+     "addon_value": 23193.869400000003
+    },
+    {
+     "rooftop_id": "RT-0225",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 199.888,
+     "labour_value": 37179.168,
+     "addon_value": 10434.153600000001
+    },
+    {
+     "rooftop_id": "RT-0226",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 323.4703333333334,
+     "labour_value": 60165.482,
+     "addon_value": 16885.151400000002
+    },
+    {
+     "rooftop_id": "RT-0227",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 461.3006666666667,
+     "labour_value": 85801.924,
+     "addon_value": 24079.894800000002
+    },
+    {
+     "rooftop_id": "RT-0228",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 207.99783333333335,
+     "labour_value": 38687.597,
+     "addon_value": 10857.486900000002
+    },
+    {
+     "rooftop_id": "RT-0229",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 369.01800000000003,
+     "labour_value": 68637.348,
+     "addon_value": 19262.7396
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-030",
+   "group_name": "Norrowby Coastal Auto Group",
+   "open_vehicles": 234.37050000000002,
+   "labour_value": 43592.913,
+   "addon_value": 12234.140100000002,
+   "total_value": 55827.053100000005,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0230",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 234.37050000000002,
+     "labour_value": 43592.913,
+     "addon_value": 12234.140100000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-031",
+   "group_name": "Lindermoss Meadow Auto Group",
+   "open_vehicles": 8105.467500000001,
+   "labour_value": 1507616.955,
+   "addon_value": 423105.4035,
+   "total_value": 1930722.3585,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0231",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 343.23466666666667,
+     "labour_value": 63841.648,
+     "addon_value": 17916.8496
+    },
+    {
+     "rooftop_id": "RT-0232",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 230.46400000000003,
+     "labour_value": 42866.304000000004,
+     "addon_value": 12030.220800000003
+    },
+    {
+     "rooftop_id": "RT-0233",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 538.5033333333333,
+     "labour_value": 100161.62,
+     "addon_value": 28109.874000000003
+    },
+    {
+     "rooftop_id": "RT-0234",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 167.89066666666668,
+     "labour_value": 31227.664,
+     "addon_value": 8763.8928
+    },
+    {
+     "rooftop_id": "RT-0235",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 537.7666666666667,
+     "labour_value": 100024.59999999999,
+     "addon_value": 28071.420000000002
+    },
+    {
+     "rooftop_id": "RT-0236",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 495.72900000000004,
+     "labour_value": 92205.59400000001,
+     "addon_value": 25877.0538
+    },
+    {
+     "rooftop_id": "RT-0237",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 523.068,
+     "labour_value": 97290.648,
+     "addon_value": 27304.1496
+    },
+    {
+     "rooftop_id": "RT-0238",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 463.3893333333333,
+     "labour_value": 86190.416,
+     "addon_value": 24188.923199999997
+    },
+    {
+     "rooftop_id": "RT-0239",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 236.45700000000002,
+     "labour_value": 43981.00200000001,
+     "addon_value": 12343.055400000003
+    },
+    {
+     "rooftop_id": "RT-0240",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 555.438,
+     "labour_value": 103311.468,
+     "addon_value": 28993.8636
+    },
+    {
+     "rooftop_id": "RT-0241",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 410.94300000000004,
+     "labour_value": 76435.398,
+     "addon_value": 21451.2246
+    },
+    {
+     "rooftop_id": "RT-0242",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 505.5786666666667,
+     "labour_value": 94037.63200000001,
+     "addon_value": 26391.206400000006
+    },
+    {
+     "rooftop_id": "RT-0243",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 473.5466666666667,
+     "labour_value": 88079.68000000001,
+     "addon_value": 24719.136000000002
+    },
+    {
+     "rooftop_id": "RT-0244",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 404.66400000000004,
+     "labour_value": 75267.50400000002,
+     "addon_value": 21123.460800000004
+    },
+    {
+     "rooftop_id": "RT-0245",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 316.641,
+     "labour_value": 58895.226,
+     "addon_value": 16528.660200000002
+    },
+    {
+     "rooftop_id": "RT-0246",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 206.31,
+     "labour_value": 38373.66,
+     "addon_value": 10769.382
+    },
+    {
+     "rooftop_id": "RT-0247",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 199.36800000000002,
+     "labour_value": 37082.448000000004,
+     "addon_value": 10407.009600000003
+    },
+    {
+     "rooftop_id": "RT-0248",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 305.23783333333336,
+     "labour_value": 56774.237,
+     "addon_value": 15933.414900000002
+    },
+    {
+     "rooftop_id": "RT-0249",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 475.9235000000001,
+     "labour_value": 88521.77100000002,
+     "addon_value": 24843.206700000006
+    },
+    {
+     "rooftop_id": "RT-0250",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 372.80100000000004,
+     "labour_value": 69340.986,
+     "addon_value": 19460.2122
+    },
+    {
+     "rooftop_id": "RT-0251",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 342.5131666666667,
+     "labour_value": 63707.449,
+     "addon_value": 17879.1873
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-032",
+   "group_name": "Rookhurst Meadow Auto Group",
+   "open_vehicles": 246.3781666666667,
+   "labour_value": 45826.33900000001,
+   "addon_value": 12860.940300000002,
+   "total_value": 58687.27930000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0252",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 246.3781666666667,
+     "labour_value": 45826.33900000001,
+     "addon_value": 12860.940300000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-033",
+   "group_name": "Darrowfen Valley Auto Group",
+   "open_vehicles": 375.9946666666667,
+   "labour_value": 69935.00800000002,
+   "addon_value": 19626.9216,
+   "total_value": 89561.92960000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0253",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 375.9946666666667,
+     "labour_value": 69935.00800000002,
+     "addon_value": 19626.9216
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-034",
+   "group_name": "Vennerholt Canyon Auto Group",
+   "open_vehicles": 405.86650000000003,
+   "labour_value": 75491.16900000001,
+   "addon_value": 21186.231300000003,
+   "total_value": 96677.40030000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0254",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 405.86650000000003,
+     "labour_value": 75491.16900000001,
+     "addon_value": 21186.231300000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-035",
+   "group_name": "Ivorsen Pine Auto Group",
+   "open_vehicles": 2241.9280000000003,
+   "labour_value": 416998.608,
+   "addon_value": 117028.64160000002,
+   "total_value": 534027.2496,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0255",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 577.3560000000001,
+     "labour_value": 107388.21600000001,
+     "addon_value": 30137.983200000006
+    },
+    {
+     "rooftop_id": "RT-0256",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 416.832,
+     "labour_value": 77530.752,
+     "addon_value": 21758.6304
+    },
+    {
+     "rooftop_id": "RT-0257",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 393.3431666666667,
+     "labour_value": 73161.82900000001,
+     "addon_value": 20532.513300000002
+    },
+    {
+     "rooftop_id": "RT-0258",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 516.0718333333334,
+     "labour_value": 95989.36100000002,
+     "addon_value": 26938.94970000001
+    },
+    {
+     "rooftop_id": "RT-0259",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 338.325,
+     "labour_value": 62928.45,
+     "addon_value": 17660.565000000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-036",
+   "group_name": "Lorrimede Ridge Auto Group",
+   "open_vehicles": 1562.8990000000001,
+   "labour_value": 290699.21400000004,
+   "addon_value": 81583.32780000001,
+   "total_value": 372282.54180000006,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0260",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 526.1641666666667,
+     "labour_value": 97866.535,
+     "addon_value": 27465.769500000002
+    },
+    {
+     "rooftop_id": "RT-0261",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 314.73,
+     "labour_value": 58539.780000000006,
+     "addon_value": 16428.906000000003
+    },
+    {
+     "rooftop_id": "RT-0262",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 199.08416666666668,
+     "labour_value": 37029.655,
+     "addon_value": 10392.193500000001
+    },
+    {
+     "rooftop_id": "RT-0263",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 335.16600000000005,
+     "labour_value": 62340.87600000001,
+     "addon_value": 17495.665200000003
+    },
+    {
+     "rooftop_id": "RT-0264",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 187.75466666666668,
+     "labour_value": 34922.368,
+     "addon_value": 9800.7936
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-037",
+   "group_name": "Brackenfold Coastal Auto Group",
+   "open_vehicles": 206.77800000000002,
+   "labour_value": 38460.708000000006,
+   "addon_value": 10793.811600000003,
+   "total_value": 49254.51960000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0265",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 206.77800000000002,
+     "labour_value": 38460.708000000006,
+     "addon_value": 10793.811600000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-038",
+   "group_name": "Garrowhill Canyon Auto Group",
+   "open_vehicles": 3968.9498333333336,
+   "labour_value": 738224.6690000001,
+   "addon_value": 207179.18130000003,
+   "total_value": 945403.8503000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0266",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 534.066,
+     "labour_value": 99336.27600000001,
+     "addon_value": 27878.2452
+    },
+    {
+     "rooftop_id": "RT-0267",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 496.9770000000001,
+     "labour_value": 92437.72200000002,
+     "addon_value": 25942.199400000005
+    },
+    {
+     "rooftop_id": "RT-0268",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 250.88700000000003,
+     "labour_value": 46664.982,
+     "addon_value": 13096.301400000002
+    },
+    {
+     "rooftop_id": "RT-0269",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 486.7525,
+     "labour_value": 90535.965,
+     "addon_value": 25408.4805
+    },
+    {
+     "rooftop_id": "RT-0270",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 164.90933333333334,
+     "labour_value": 30673.136000000002,
+     "addon_value": 8608.2672
+    },
+    {
+     "rooftop_id": "RT-0271",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 247.104,
+     "labour_value": 45961.344000000005,
+     "addon_value": 12898.828800000001
+    },
+    {
+     "rooftop_id": "RT-0272",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 407.92266666666666,
+     "labour_value": 75873.616,
+     "addon_value": 21293.5632
+    },
+    {
+     "rooftop_id": "RT-0273",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 254.52266666666668,
+     "labour_value": 47341.216,
+     "addon_value": 13286.083200000001
+    },
+    {
+     "rooftop_id": "RT-0274",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 469.40400000000005,
+     "labour_value": 87309.14400000001,
+     "addon_value": 24502.888800000004
+    },
+    {
+     "rooftop_id": "RT-0275",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 472.0906666666667,
+     "labour_value": 87808.86400000002,
+     "addon_value": 24643.132800000003
+    },
+    {
+     "rooftop_id": "RT-0276",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 184.31400000000002,
+     "labour_value": 34282.404,
+     "addon_value": 9621.190800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-039",
+   "group_name": "Chelverton River Auto Group",
+   "open_vehicles": 9613.827166666668,
+   "labour_value": 1788171.8530000001,
+   "addon_value": 501841.77810000005,
+   "total_value": 2290013.6311000003,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0277",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 147.78400000000002,
+     "labour_value": 27487.824000000004,
+     "addon_value": 7714.324800000001
+    },
+    {
+     "rooftop_id": "RT-0278",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 497.11999999999995,
+     "labour_value": 92464.31999999999,
+     "addon_value": 25949.663999999997
+    },
+    {
+     "rooftop_id": "RT-0279",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 337.1333333333333,
+     "labour_value": 62706.799999999996,
+     "addon_value": 17598.36
+    },
+    {
+     "rooftop_id": "RT-0280",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 373.269,
+     "labour_value": 69428.034,
+     "addon_value": 19484.6418
+    },
+    {
+     "rooftop_id": "RT-0281",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 354.90000000000003,
+     "labour_value": 66011.40000000001,
+     "addon_value": 18525.780000000002
+    },
+    {
+     "rooftop_id": "RT-0282",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 304.0266666666667,
+     "labour_value": 56548.96000000001,
+     "addon_value": 15870.192000000003
+    },
+    {
+     "rooftop_id": "RT-0283",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 452.088,
+     "labour_value": 84088.368,
+     "addon_value": 23598.9936
+    },
+    {
+     "rooftop_id": "RT-0284",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 359.736,
+     "labour_value": 66910.896,
+     "addon_value": 18778.2192
+    },
+    {
+     "rooftop_id": "RT-0285",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 226.08300000000003,
+     "labour_value": 42051.438,
+     "addon_value": 11801.532600000002
+    },
+    {
+     "rooftop_id": "RT-0286",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 401.2255,
+     "labour_value": 74627.943,
+     "addon_value": 20943.971100000002
+    },
+    {
+     "rooftop_id": "RT-0287",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 442.728,
+     "labour_value": 82347.408,
+     "addon_value": 23110.4016
+    },
+    {
+     "rooftop_id": "RT-0288",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 193.33816666666667,
+     "labour_value": 35960.899,
+     "addon_value": 10092.2523
+    },
+    {
+     "rooftop_id": "RT-0289",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 282.32533333333333,
+     "labour_value": 52512.512,
+     "addon_value": 14737.382400000002
+    },
+    {
+     "rooftop_id": "RT-0290",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 495.14400000000006,
+     "labour_value": 92096.78400000001,
+     "addon_value": 25846.516800000005
+    },
+    {
+     "rooftop_id": "RT-0291",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 421.4340000000001,
+     "labour_value": 78386.72400000002,
+     "addon_value": 21998.85480000001
+    },
+    {
+     "rooftop_id": "RT-0292",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 214.5,
+     "labour_value": 39897.0,
+     "addon_value": 11196.900000000001
+    },
+    {
+     "rooftop_id": "RT-0293",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 153.95466666666667,
+     "labour_value": 28635.568,
+     "addon_value": 8036.4336
+    },
+    {
+     "rooftop_id": "RT-0294",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 360.2906666666666,
+     "labour_value": 67014.06399999998,
+     "addon_value": 18807.172799999997
+    },
+    {
+     "rooftop_id": "RT-0295",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 314.7386666666667,
+     "labour_value": 58541.39200000001,
+     "addon_value": 16429.3584
+    },
+    {
+     "rooftop_id": "RT-0296",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 568.308,
+     "labour_value": 105705.288,
+     "addon_value": 29665.677600000003
+    },
+    {
+     "rooftop_id": "RT-0297",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 380.055,
+     "labour_value": 70690.23,
+     "addon_value": 19838.871000000003
+    },
+    {
+     "rooftop_id": "RT-0298",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 555.633,
+     "labour_value": 103347.73800000001,
+     "addon_value": 29004.042600000004
+    },
+    {
+     "rooftop_id": "RT-0299",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 234.14950000000002,
+     "labour_value": 43551.807,
+     "addon_value": 12222.603900000002
+    },
+    {
+     "rooftop_id": "RT-0300",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 347.91900000000004,
+     "labour_value": 64712.93400000001,
+     "addon_value": 18161.371800000004
+    },
+    {
+     "rooftop_id": "RT-0301",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 215.865,
+     "labour_value": 40150.89,
+     "addon_value": 11268.153
+    },
+    {
+     "rooftop_id": "RT-0302",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 402.36300000000006,
+     "labour_value": 74839.51800000001,
+     "addon_value": 21003.348600000005
+    },
+    {
+     "rooftop_id": "RT-0303",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 210.53066666666672,
+     "labour_value": 39158.70400000001,
+     "addon_value": 10989.700800000004
+    },
+    {
+     "rooftop_id": "RT-0304",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 367.185,
+     "labour_value": 68296.41,
+     "addon_value": 19167.057
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-040",
+   "group_name": "Wetherlow Summit Auto Group",
+   "open_vehicles": 303.615,
+   "labour_value": 56472.39,
+   "addon_value": 15848.703000000001,
+   "total_value": 72321.093,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0305",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 303.615,
+     "labour_value": 56472.39,
+     "addon_value": 15848.703000000001
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-041",
+   "group_name": "Aldermoss Canyon Auto Group",
+   "open_vehicles": 433.212,
+   "labour_value": 80577.432,
+   "addon_value": 22613.666400000002,
+   "total_value": 103191.0984,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0306",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 235.67700000000002,
+     "labour_value": 43835.922000000006,
+     "addon_value": 12302.3394
+    },
+    {
+     "rooftop_id": "RT-0307",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 197.535,
+     "labour_value": 36741.51,
+     "addon_value": 10311.327000000001
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-042",
+   "group_name": "Dallowmere Prairie Auto Group",
+   "open_vehicles": 333.944,
+   "labour_value": 62113.584,
+   "addon_value": 17431.876800000002,
+   "total_value": 79545.4608,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0308",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 333.944,
+     "labour_value": 62113.584,
+     "addon_value": 17431.876800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-043",
+   "group_name": "Gilderoak Summit Auto Group",
+   "open_vehicles": 5076.231333333334,
+   "labour_value": 944179.028,
+   "addon_value": 264979.27560000005,
+   "total_value": 1209158.3036000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0309",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 562.4190000000001,
+     "labour_value": 104609.93400000002,
+     "addon_value": 29358.27180000001
+    },
+    {
+     "rooftop_id": "RT-0310",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 241.25400000000002,
+     "labour_value": 44873.244000000006,
+     "addon_value": 12593.458800000002
+    },
+    {
+     "rooftop_id": "RT-0311",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 329.745,
+     "labour_value": 61332.57,
+     "addon_value": 17212.689
+    },
+    {
+     "rooftop_id": "RT-0312",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 252.33,
+     "labour_value": 46933.380000000005,
+     "addon_value": 13171.626000000002
+    },
+    {
+     "rooftop_id": "RT-0313",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 503.06100000000004,
+     "labour_value": 93569.346,
+     "addon_value": 26259.784200000006
+    },
+    {
+     "rooftop_id": "RT-0314",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 315.4406666666667,
+     "labour_value": 58671.96400000001,
+     "addon_value": 16466.002800000002
+    },
+    {
+     "rooftop_id": "RT-0315",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 542.1498333333334,
+     "labour_value": 100839.869,
+     "addon_value": 28300.221300000005
+    },
+    {
+     "rooftop_id": "RT-0316",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 232.16266666666667,
+     "labour_value": 43182.256,
+     "addon_value": 12118.891200000002
+    },
+    {
+     "rooftop_id": "RT-0317",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 169.45066666666668,
+     "labour_value": 31517.824,
+     "addon_value": 8845.324800000002
+    },
+    {
+     "rooftop_id": "RT-0318",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 405.912,
+     "labour_value": 75499.632,
+     "addon_value": 21188.6064
+    },
+    {
+     "rooftop_id": "RT-0319",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 411.39150000000006,
+     "labour_value": 76518.81900000002,
+     "addon_value": 21474.636300000006
+    },
+    {
+     "rooftop_id": "RT-0320",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 581.061,
+     "labour_value": 108077.346,
+     "addon_value": 30331.384200000004
+    },
+    {
+     "rooftop_id": "RT-0321",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 529.854,
+     "labour_value": 98552.84400000001,
+     "addon_value": 27658.378800000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-044",
+   "group_name": "Sallowfield Harbor Auto Group",
+   "open_vehicles": 2818.1248333333338,
+   "labour_value": 524171.21900000004,
+   "addon_value": 147106.11630000002,
+   "total_value": 671277.3353,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0322",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 535.3140000000001,
+     "labour_value": 99568.40400000001,
+     "addon_value": 27943.390800000005
+    },
+    {
+     "rooftop_id": "RT-0323",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 404.3195,
+     "labour_value": 75203.427,
+     "addon_value": 21105.4779
+    },
+    {
+     "rooftop_id": "RT-0324",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 310.362,
+     "labour_value": 57727.332,
+     "addon_value": 16200.896400000001
+    },
+    {
+     "rooftop_id": "RT-0325",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 340.04100000000005,
+     "labour_value": 63247.62600000001,
+     "addon_value": 17750.140200000005
+    },
+    {
+     "rooftop_id": "RT-0326",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 213.36900000000003,
+     "labour_value": 39686.634000000005,
+     "addon_value": 11137.861800000002
+    },
+    {
+     "rooftop_id": "RT-0327",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 321.997,
+     "labour_value": 59891.442,
+     "addon_value": 16808.2434
+    },
+    {
+     "rooftop_id": "RT-0328",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 277.6453333333334,
+     "labour_value": 51642.03200000001,
+     "addon_value": 14493.086400000004
+    },
+    {
+     "rooftop_id": "RT-0329",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 171.366,
+     "labour_value": 31874.076,
+     "addon_value": 8945.3052
+    },
+    {
+     "rooftop_id": "RT-0330",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 243.71100000000004,
+     "labour_value": 45330.24600000001,
+     "addon_value": 12721.714200000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-045",
+   "group_name": "Ullsworthy Summit Auto Group",
+   "open_vehicles": 385.35900000000004,
+   "labour_value": 71676.774,
+   "addon_value": 20115.739800000003,
+   "total_value": 91792.51380000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0331",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 385.35900000000004,
+     "labour_value": 71676.774,
+     "addon_value": 20115.739800000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-046",
+   "group_name": "Penhallick Harbor Auto Group",
+   "open_vehicles": 296.98716666666667,
+   "labour_value": 55239.613,
+   "addon_value": 15502.7301,
+   "total_value": 70742.3431,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0332",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 296.98716666666667,
+     "labour_value": 55239.613,
+     "addon_value": 15502.7301
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-047",
+   "group_name": "Orrindale Summit Auto Group",
+   "open_vehicles": 1510.8210000000004,
+   "labour_value": 281012.70600000006,
+   "addon_value": 78864.85620000001,
+   "total_value": 359877.56220000004,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0333",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 582.2310000000001,
+     "labour_value": 108294.96600000001,
+     "addon_value": 30392.45820000001
+    },
+    {
+     "rooftop_id": "RT-0334",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 361.29600000000005,
+     "labour_value": 67201.05600000001,
+     "addon_value": 18859.6512
+    },
+    {
+     "rooftop_id": "RT-0335",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 567.2940000000001,
+     "labour_value": 105516.68400000002,
+     "addon_value": 29612.746800000008
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-048",
+   "group_name": "Fenwarren Summit Auto Group",
+   "open_vehicles": 439.452,
+   "labour_value": 81738.072,
+   "addon_value": 22939.3944,
+   "total_value": 104677.4664,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0336",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 439.452,
+     "labour_value": 81738.072,
+     "addon_value": 22939.3944
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-049",
+   "group_name": "Quillfeather Harbor Auto Group",
+   "open_vehicles": 2305.4265,
+   "labour_value": 428809.329,
+   "addon_value": 120343.26330000002,
+   "total_value": 549152.5923,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0337",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 173.31600000000003,
+     "labour_value": 32236.776000000005,
+     "addon_value": 9047.095200000003
+    },
+    {
+     "rooftop_id": "RT-0338",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 229.76633333333336,
+     "labour_value": 42736.53800000001,
+     "addon_value": 11993.802600000003
+    },
+    {
+     "rooftop_id": "RT-0339",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 407.8186666666667,
+     "labour_value": 75854.272,
+     "addon_value": 21288.134400000003
+    },
+    {
+     "rooftop_id": "RT-0340",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 389.844,
+     "labour_value": 72510.984,
+     "addon_value": 20349.8568
+    },
+    {
+     "rooftop_id": "RT-0341",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 253.72533333333334,
+     "labour_value": 47192.912000000004,
+     "addon_value": 13244.462400000002
+    },
+    {
+     "rooftop_id": "RT-0342",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 337.75733333333335,
+     "labour_value": 62822.864,
+     "addon_value": 17630.932800000002
+    },
+    {
+     "rooftop_id": "RT-0343",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 513.1988333333334,
+     "labour_value": 95454.98300000001,
+     "addon_value": 26788.9791
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-050",
+   "group_name": "Netherwick Coastal Auto Group",
+   "open_vehicles": 3327.0553333333337,
+   "labour_value": 618832.292,
+   "addon_value": 173672.28840000002,
+   "total_value": 792504.5804000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0344",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 286.9013333333333,
+     "labour_value": 53363.647999999994,
+     "addon_value": 14976.2496
+    },
+    {
+     "rooftop_id": "RT-0345",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 175.34400000000002,
+     "labour_value": 32613.984000000004,
+     "addon_value": 9152.9568
+    },
+    {
+     "rooftop_id": "RT-0346",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 273.30333333333334,
+     "labour_value": 50834.42,
+     "addon_value": 14266.434000000001
+    },
+    {
+     "rooftop_id": "RT-0347",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 557.505,
+     "labour_value": 103695.93,
+     "addon_value": 29101.761000000002
+    },
+    {
+     "rooftop_id": "RT-0348",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 455.99666666666667,
+     "labour_value": 84815.38,
+     "addon_value": 23803.026
+    },
+    {
+     "rooftop_id": "RT-0349",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 458.05066666666676,
+     "labour_value": 85197.42400000001,
+     "addon_value": 23910.244800000004
+    },
+    {
+     "rooftop_id": "RT-0350",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 486.30400000000003,
+     "labour_value": 90452.54400000001,
+     "addon_value": 25385.068800000005
+    },
+    {
+     "rooftop_id": "RT-0351",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 194.922,
+     "labour_value": 36255.492,
+     "addon_value": 10174.9284
+    },
+    {
+     "rooftop_id": "RT-0352",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 277.25100000000003,
+     "labour_value": 51568.68600000001,
+     "addon_value": 14472.502200000003
+    },
+    {
+     "rooftop_id": "RT-0353",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 161.47733333333332,
+     "labour_value": 30034.783999999996,
+     "addon_value": 8429.1168
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-051",
+   "group_name": "Hollinrake Lakeside Auto Group",
+   "open_vehicles": 158.02800000000002,
+   "labour_value": 29393.208000000002,
+   "addon_value": 8249.0616,
+   "total_value": 37642.2696,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0354",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 158.02800000000002,
+     "labour_value": 29393.208000000002,
+     "addon_value": 8249.0616
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-052",
+   "group_name": "Calderwyn Coastal Auto Group",
+   "open_vehicles": 4078.0350000000003,
+   "labour_value": 758514.51,
+   "addon_value": 212873.42700000003,
+   "total_value": 971387.937,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0355",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 485.53700000000003,
+     "labour_value": 90309.88200000001,
+     "addon_value": 25345.031400000003
+    },
+    {
+     "rooftop_id": "RT-0356",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 557.9730000000001,
+     "labour_value": 103782.97800000002,
+     "addon_value": 29126.190600000005
+    },
+    {
+     "rooftop_id": "RT-0357",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 198.05066666666667,
+     "labour_value": 36837.424,
+     "addon_value": 10338.2448
+    },
+    {
+     "rooftop_id": "RT-0358",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 465.81600000000003,
+     "labour_value": 86641.77600000001,
+     "addon_value": 24315.595200000003
+    },
+    {
+     "rooftop_id": "RT-0359",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 342.6453333333333,
+     "labour_value": 63732.032,
+     "addon_value": 17886.0864
+    },
+    {
+     "rooftop_id": "RT-0360",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 185.679,
+     "labour_value": 34536.294,
+     "addon_value": 9692.443800000001
+    },
+    {
+     "rooftop_id": "RT-0361",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 548.8860000000001,
+     "labour_value": 102092.79600000002,
+     "addon_value": 28651.849200000004
+    },
+    {
+     "rooftop_id": "RT-0362",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 529.7760000000001,
+     "labour_value": 98538.33600000001,
+     "addon_value": 27654.307200000007
+    },
+    {
+     "rooftop_id": "RT-0363",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 355.056,
+     "labour_value": 66040.416,
+     "addon_value": 18533.9232
+    },
+    {
+     "rooftop_id": "RT-0364",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 408.61600000000004,
+     "labour_value": 76002.576,
+     "addon_value": 21329.755200000007
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-053",
+   "group_name": "Fallowmark Ridge Auto Group",
+   "open_vehicles": 326.391,
+   "labour_value": 60708.726,
+   "addon_value": 17037.610200000003,
+   "total_value": 77746.3362,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0365",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 326.391,
+     "labour_value": 60708.726,
+     "addon_value": 17037.610200000003
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-054",
+   "group_name": "Stannermoor Valley Auto Group",
+   "open_vehicles": 6897.765333333334,
+   "labour_value": 1282984.3520000002,
+   "addon_value": 360063.35040000005,
+   "total_value": 1643047.7024000003,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0366",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 441.02933333333334,
+     "labour_value": 82031.456,
+     "addon_value": 23021.731200000002
+    },
+    {
+     "rooftop_id": "RT-0367",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 346.90500000000003,
+     "labour_value": 64524.33000000001,
+     "addon_value": 18108.441000000003
+    },
+    {
+     "rooftop_id": "RT-0368",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 548.1168333333334,
+     "labour_value": 101949.73100000001,
+     "addon_value": 28611.698700000004
+    },
+    {
+     "rooftop_id": "RT-0369",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 162.72533333333334,
+     "labour_value": 30266.912,
+     "addon_value": 8494.262400000001
+    },
+    {
+     "rooftop_id": "RT-0370",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 229.82700000000003,
+     "labour_value": 42747.82200000001,
+     "addon_value": 11996.969400000002
+    },
+    {
+     "rooftop_id": "RT-0371",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 539.8661666666667,
+     "labour_value": 100415.107,
+     "addon_value": 28181.0139
+    },
+    {
+     "rooftop_id": "RT-0372",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 279.86400000000003,
+     "labour_value": 52054.704000000005,
+     "addon_value": 14608.900800000001
+    },
+    {
+     "rooftop_id": "RT-0373",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 273.1928333333334,
+     "labour_value": 50813.86700000001,
+     "addon_value": 14260.665900000004
+    },
+    {
+     "rooftop_id": "RT-0374",
+     "franchise_make": "toyota",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 467.9306666666667,
+     "labour_value": 87035.104,
+     "addon_value": 24425.980800000005
+    },
+    {
+     "rooftop_id": "RT-0375",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 237.23700000000002,
+     "labour_value": 44126.082,
+     "addon_value": 12383.771400000001
+    },
+    {
+     "rooftop_id": "RT-0376",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 334.4986666666667,
+     "labour_value": 62216.752,
+     "addon_value": 17460.830400000003
+    },
+    {
+     "rooftop_id": "RT-0377",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 247.72799999999998,
+     "labour_value": 46077.407999999996,
+     "addon_value": 12931.4016
+    },
+    {
+     "rooftop_id": "RT-0378",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 227.5195,
+     "labour_value": 42318.627,
+     "addon_value": 11876.5179
+    },
+    {
+     "rooftop_id": "RT-0379",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 506.44533333333334,
+     "labour_value": 94198.832,
+     "addon_value": 26436.4464
+    },
+    {
+     "rooftop_id": "RT-0380",
+     "franchise_make": "kia",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 214.89866666666668,
+     "labour_value": 39971.152,
+     "addon_value": 11217.710400000002
+    },
+    {
+     "rooftop_id": "RT-0381",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 196.443,
+     "labour_value": 36538.398,
+     "addon_value": 10254.3246
+    },
+    {
+     "rooftop_id": "RT-0382",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 445.10699999999997,
+     "labour_value": 82789.902,
+     "addon_value": 23234.5854
+    },
+    {
+     "rooftop_id": "RT-0383",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 528.099,
+     "labour_value": 98226.414,
+     "addon_value": 27566.7678
+    },
+    {
+     "rooftop_id": "RT-0384",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 210.67800000000003,
+     "labour_value": 39186.10800000001,
+     "addon_value": 10997.391600000003
+    },
+    {
+     "rooftop_id": "RT-0385",
+     "franchise_make": "honda",
+     "exposure": 1.0,
+     "open_vehicles": 459.65400000000005,
+     "labour_value": 85495.64400000001,
+     "addon_value": 23993.938800000004
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-055",
+   "group_name": "Yarrowick Canyon Auto Group",
+   "open_vehicles": 388.011,
+   "labour_value": 72170.046,
+   "addon_value": 20254.1742,
+   "total_value": 92424.22020000001,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0386",
+     "franchise_make": "hyundai",
+     "exposure": 1.0,
+     "open_vehicles": 388.011,
+     "labour_value": 72170.046,
+     "addon_value": 20254.1742
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-056",
+   "group_name": "Greymantle Valley Auto Group",
+   "open_vehicles": 1626.794,
+   "labour_value": 302583.684,
+   "addon_value": 84918.6468,
+   "total_value": 387502.3308,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0387",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 455.208,
+     "labour_value": 84668.68800000001,
+     "addon_value": 23761.857600000003
+    },
+    {
+     "rooftop_id": "RT-0388",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 198.75266666666667,
+     "labour_value": 36967.996,
+     "addon_value": 10374.889200000001
+    },
+    {
+     "rooftop_id": "RT-0389",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 574.665,
+     "labour_value": 106887.68999999999,
+     "addon_value": 29997.513
+    },
+    {
+     "rooftop_id": "RT-0390",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 398.16833333333335,
+     "labour_value": 74059.31,
+     "addon_value": 20784.387000000002
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-057",
+   "group_name": "Jarrowby Prairie Auto Group",
+   "open_vehicles": 765.2320000000001,
+   "labour_value": 142333.152,
+   "addon_value": 39945.110400000005,
+   "total_value": 182278.2624,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0391",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 488.5573333333334,
+     "labour_value": 90871.66400000002,
+     "addon_value": 25502.692800000008
+    },
+    {
+     "rooftop_id": "RT-0392",
+     "franchise_make": "nissan",
+     "exposure": 0.8888888888888888,
+     "open_vehicles": 276.67466666666667,
+     "labour_value": 51461.488,
+     "addon_value": 14442.4176
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-058",
+   "group_name": "Mossgrave Summit Auto Group",
+   "open_vehicles": 560.7420000000001,
+   "labour_value": 104298.01200000002,
+   "addon_value": 29270.732400000004,
+   "total_value": 133568.74440000003,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0393",
+     "franchise_make": "chevrolet",
+     "exposure": 1.0,
+     "open_vehicles": 560.7420000000001,
+     "labour_value": 104298.01200000002,
+     "addon_value": 29270.732400000004
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-059",
+   "group_name": "Carrowmede Harbor Auto Group",
+   "open_vehicles": 424.71000000000004,
+   "labour_value": 78996.06000000001,
+   "addon_value": 22169.862,
+   "total_value": 101165.92200000002,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0394",
+     "franchise_make": "ford",
+     "exposure": 1.0,
+     "open_vehicles": 424.71000000000004,
+     "labour_value": 78996.06000000001,
+     "addon_value": 22169.862
+    }
+   ]
+  },
+  {
+   "account_id": "ACC-060",
+   "group_name": "Dunmarrow River Auto Group",
+   "open_vehicles": 198.75266666666667,
+   "labour_value": 36967.996,
+   "addon_value": 10374.889200000001,
+   "total_value": 47342.885200000004,
+   "rooftops": [
+    {
+     "rooftop_id": "RT-0395",
+     "franchise_make": "jeep",
+     "exposure": 0.9444444444444444,
+     "open_vehicles": 198.75266666666667,
+     "labour_value": 36967.996,
+     "addon_value": 10374.889200000001
+    }
+   ]
+  }
+ ]
+}

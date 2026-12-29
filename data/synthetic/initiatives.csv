@@ -1,0 +1,13 @@
+is_synthetic,initiative,owner,due_date,reported_status,last_update,pct_complete,next_step
+True,Service booking step at vehicle delivery,Meera,2026-12-10,Green,2026-12-18,70,Agree a new finish date with the pilot stores
+True,Parts delay alert for service advisors,Kabir,2027-01-14,Green,2026-11-28,45,Post an update on the test at the first store
+True,Recall contact list clean-up,Sara,2026-12-15,Green,2026-12-02,80,Confirm which stores still have old lists
+True,Monday dashboard template,Aarav,2026-12-17,Green,2026-12-16,100,"None, complete"
+True,Renewal calendar for the next two quarters,Meera,2026-12-31,Green,2026-12-17,85,Add the last group of renewal dates
+True,Missed-call callback checklist,Sara,2027-01-08,Green,2026-12-15,75,Review the checklist with two service managers
+True,Account review template,Kabir,2027-01-28,Green,2026-12-19,55,Try the template on three accounts
+True,F&I plan loading check,Aarav,2027-01-04,Amber,2026-12-14,50,Get the plan export from the remaining stores
+True,Trade-in offer script for service visits,Sara,2027-01-11,Amber,2026-12-12,40,Collect comments from service advisors
+True,Agent run log format,Kabir,2026-12-30,Amber,2026-12-16,60,Decide which fields are required
+True,Quiet account outreach,Meera,2026-12-13,Red,2026-12-17,35,Book calls with the accounts not yet reached
+True,Executive contact list update,Aarav,2026-12-26,Red,2026-12-09,20,Find a named contact for each missing account

@@ -1,0 +1,1154 @@
+[
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2019,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2020,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2021,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2022,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2023,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-15"
+ },
+ {
+  "make": "honda",
+  "model": "civic",
+  "model_year": 2024,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-15"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2019,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2020,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2021,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2022,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2023,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-01-30"
+ },
+ {
+  "make": "honda",
+  "model": "accord",
+  "model_year": 2024,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-15"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2019,
+  "campaigns": 8,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2020,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2021,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2022,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-05-22"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-10-04"
+ },
+ {
+  "make": "honda",
+  "model": "cr-v",
+  "model_year": 2024,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-10-04"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2019,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-11-17"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2020,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2021,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2022,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2023,
+  "campaigns": 2,
+  "park_it_campaigns": 1,
+  "latest_report_date": "2024-02-22"
+ },
+ {
+  "make": "toyota",
+  "model": "camry",
+  "model_year": 2024,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-02-22"
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2019,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-01-17"
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2020,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2021,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2022,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-01-29"
+ },
+ {
+  "make": "toyota",
+  "model": "corolla",
+  "model_year": 2024,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-21"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2019,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-11-04"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2020,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2021,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-20"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2022,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-07-21"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-10-30"
+ },
+ {
+  "make": "toyota",
+  "model": "rav4",
+  "model_year": 2024,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-10-30"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2019,
+  "campaigns": 9,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-09"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2020,
+  "campaigns": 11,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-09"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2021,
+  "campaigns": 29,
+  "park_it_campaigns": 1,
+  "latest_report_date": "2026-07-28"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2022,
+  "campaigns": 23,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-07-28"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2023,
+  "campaigns": 13,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-09-09"
+ },
+ {
+  "make": "ford",
+  "model": "f-150",
+  "model_year": 2024,
+  "campaigns": 11,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-09-09"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2019,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-01-15"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2020,
+  "campaigns": 24,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2021,
+  "campaigns": 20,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2022,
+  "campaigns": 20,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2023,
+  "campaigns": 11,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-04"
+ },
+ {
+  "make": "ford",
+  "model": "escape",
+  "model_year": 2024,
+  "campaigns": 8,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-04"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2019,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-07-14"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2020,
+  "campaigns": 34,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2021,
+  "campaigns": 27,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2022,
+  "campaigns": 25,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2023,
+  "campaigns": 16,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "ford",
+  "model": "explorer",
+  "model_year": 2024,
+  "campaigns": 11,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2019,
+  "campaigns": 10,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-12-16"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2020,
+  "campaigns": 12,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-02-13"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2021,
+  "campaigns": 8,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-02-13"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2022,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-02-13"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-04-24"
+ },
+ {
+  "make": "chevrolet",
+  "model": "silverado 1500",
+  "model_year": 2024,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-04-24"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2019,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-10-29"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2020,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-05-11"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2021,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-05-11"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2022,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-05-11"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-05-11"
+ },
+ {
+  "make": "chevrolet",
+  "model": "equinox",
+  "model_year": 2024,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-21"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2019,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-08-20"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2020,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-08-20"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2021,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-05-19"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2022,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-12-14"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2023,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-04-02"
+ },
+ {
+  "make": "chevrolet",
+  "model": "malibu",
+  "model_year": 2024,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-04-02"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2019,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-04-28"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2020,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-04-28"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2021,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-21"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2022,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-21"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2023,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-07-27"
+ },
+ {
+  "make": "hyundai",
+  "model": "elantra",
+  "model_year": 2024,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-05-01"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2019,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-09-04"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2020,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-09-04"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2021,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-09-04"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2022,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-12-19"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2023,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-12-19"
+ },
+ {
+  "make": "hyundai",
+  "model": "tucson",
+  "model_year": 2024,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-12-19"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-03-17"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2020,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-03-17"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2021,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-21"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2022,
+  "campaigns": 5,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-21"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2023,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-03-17"
+ },
+ {
+  "make": "hyundai",
+  "model": "santa fe",
+  "model_year": 2024,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-04-07"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-09-16"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2020,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-09-19"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2021,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-09-25"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2022,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-09-25"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-09-25"
+ },
+ {
+  "make": "kia",
+  "model": "sorento",
+  "model_year": 2024,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-01-13"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-09-19"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2020,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-09-19"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2021,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-09-19"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2022,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-09-19"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2023,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-01-18"
+ },
+ {
+  "make": "kia",
+  "model": "sportage",
+  "model_year": 2024,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-12-18"
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-08-05"
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2020,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2021,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-05-05"
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2022,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2022-05-05"
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 2,
+  "latest_report_date": "2024-04-01"
+ },
+ {
+  "make": "kia",
+  "model": "forte",
+  "model_year": 2024,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2019,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-02-16"
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2020,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-02-16"
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2021,
+  "campaigns": 10,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-27"
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2022,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-27"
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2023,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-02-12"
+ },
+ {
+  "make": "nissan",
+  "model": "rogue",
+  "model_year": 2024,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-02-12"
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2019,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-27"
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2020,
+  "campaigns": 6,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-06-27"
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2021,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-09-08"
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2022,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2023,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "nissan",
+  "model": "altima",
+  "model_year": 2024,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-12-21"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2021-03-03"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2020,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-09-08"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2021,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-09-08"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2022,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-08-15"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2023,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-02-27"
+ },
+ {
+  "make": "nissan",
+  "model": "sentra",
+  "model_year": 2024,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-07-01"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2019,
+  "campaigns": 7,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-11-07"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2020,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2023-06-08"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2021,
+  "campaigns": 12,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-06-13"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2022,
+  "campaigns": 13,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-09-01"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2023,
+  "campaigns": 21,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-09-01"
+ },
+ {
+  "make": "jeep",
+  "model": "grand cherokee",
+  "model_year": 2024,
+  "campaigns": 16,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-09-01"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2019,
+  "campaigns": 9,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-09-12"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2020,
+  "campaigns": 12,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2025-10-30"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2021,
+  "campaigns": 15,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-04"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2022,
+  "campaigns": 15,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-04"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2023,
+  "campaigns": 14,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-04"
+ },
+ {
+  "make": "jeep",
+  "model": "wrangler",
+  "model_year": 2024,
+  "campaigns": 11,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-06-04"
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2019,
+  "campaigns": 2,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-04-09"
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2020,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2020-04-09"
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2021,
+  "campaigns": 0,
+  "park_it_campaigns": 0,
+  "latest_report_date": null
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2022,
+  "campaigns": 4,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2024-06-13"
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2023,
+  "campaigns": 3,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ },
+ {
+  "make": "jeep",
+  "model": "compass",
+  "model_year": 2024,
+  "campaigns": 1,
+  "park_it_campaigns": 0,
+  "latest_report_date": "2026-11-24"
+ }
+]

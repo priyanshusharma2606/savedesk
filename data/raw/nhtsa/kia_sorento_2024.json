@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "24V287000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "23/04/2024",
+      "Component": "ELECTRICAL SYSTEM:WIRING",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2024 Sorento vehicles.  The motor driven power steering (MDPS) wiring harness may be incorrectly assembled, which can result in a loss of power steering assist.",
+      "Consequence": "A loss of power steering assist increases the risk of a crash.",
+      "Remedy": "Dealers will inspect and repair, or replace the MDPS wiring harness as necessary, free of charge.  Owner notification letters were mailed May 7, 2024.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC309.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2024",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "25V006000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "13/01/2025",
+      "Component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2024-2025 Sorento, 2025 Sorento Hybrid, and 2025 Sorento Plug-In Hybrid vehicles.  A software error in the Body Domain Control Unit (BDC) may cause a loss of low beam headlights and taillights.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+      "Consequence": "A loss of headlights and taillights can reduce visibility, increasing the risk of a crash.",
+      "Remedy": "Dealers will update the BDC software, free of charge.  Owner notification letters were mailed February 21, 2025.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC331.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+      "ModelYear": "2024",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    }
+  ]
+}

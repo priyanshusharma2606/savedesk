@@ -1,0 +1,22 @@
+{
+  "Count": 1,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "24V154000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "27/02/2024",
+      "Component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024 Titan, Frontier, Infiniti QX60, Pathfinder, 2023-2024 Sentra, Versa, Kicks, Infiniti QX50, and 2023 Rogue vehicles.  Due to a manufacturing issue, the driver's air bag inflator may absorb moisture, and cause the air bag to deploy improperly.",
+      "Consequence": "An air bag that deploys improperly may not protect the driver as intended during a crash, increasing the risk of injury.",
+      "Remedy": "Dealers will replace the front driver's air bag assembly, free of charge.  Owner notification letters were mailed April 10, 2024.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's numbers for this recall are PD103, PD104, and PMA34.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    }
+  ]
+}

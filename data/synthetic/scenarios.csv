@@ -1,0 +1,23 @@
+is_synthetic,account_id,scenario,scenario_name
+True,ACC-001,S1,Gone quiet
+True,ACC-002,S2,Sales to Service break
+True,ACC-009,S1,Gone quiet
+True,ACC-014,S4,Recall to Service break
+True,ACC-015,S4,Recall to Service break
+True,ACC-017,S5,Ready to expand
+True,ACC-019,S1,Gone quiet
+True,ACC-022,S2,Sales to Service break
+True,ACC-023,S6,F&I to Service break
+True,ACC-029,S5,Ready to expand
+True,ACC-031,S2,Sales to Service break
+True,ACC-033,S5,Ready to expand
+True,ACC-036,S4,Recall to Service break
+True,ACC-038,S4,Recall to Service break
+True,ACC-039,S3,Service to Parts break
+True,ACC-040,S5,Ready to expand
+True,ACC-045,S5,Ready to expand
+True,ACC-047,S1,Gone quiet
+True,ACC-048,S1,Gone quiet
+True,ACC-049,S6,F&I to Service break
+True,ACC-050,S1,Gone quiet
+True,ACC-054,S3,Service to Parts break

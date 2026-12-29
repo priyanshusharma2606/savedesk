@@ -1,0 +1,55 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Honda (American Honda Motor Co.)",
+      "NHTSACampaignNumber": "23V092000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "16/02/2023",
+      "Component": "SEATS:FRONT ASSEMBLY:RECLINER",
+      "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023 CR-V vehicles.  The front passenger seat back frame may not have been welded properly, which can cause the seat back position to fail in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 201, \"Occupant Protection in Interior Impact.\"",
+      "Consequence": "A seat back position that fails may not adequately restrain the occupant during a crash, increasing the risk of injury.",
+      "Remedy": "Dealers will replace the front passenger seat back frame assembly, free of charge.  Owner notification letters were mailed March 27, 2023.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is 6PK.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "HONDA",
+      "Model": "CR-V"
+    },
+    {
+      "Manufacturer": "Honda (American Honda Motor Co.)",
+      "NHTSACampaignNumber": "23V858000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "19/12/2023",
+      "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+      "Summary": "Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V, HR-V, Ridgeline, Odyssey, Acura ILX, MDX, MDX Hybrid, RDX, RLX, TLX, 2019-2022 Honda Insight, Passport, 2020 Honda CR-V Hybrid, 2018-2019 Honda Clarity PHEV, Fit, and 2015-2020 Honda Accord Hybrid, Pilot, Acura NSX vehicles.  The fuel pump inside the fuel tank may fail.",
+      "Consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+      "Remedy": "Dealers will replace the fuel pump module, free of charge.  Owner letters were mailed September 6, 2024.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are KGC and KGD.  This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "HONDA",
+      "Model": "CR-V"
+    },
+    {
+      "Manufacturer": "Honda (American Honda Motor Co.)",
+      "NHTSACampaignNumber": "24V744000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "NHTSAActionNumber": "EA23003",
+      "ReportReceivedDate": "04/10/2024",
+      "Component": "STEERING",
+      "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2025 Acura Integra, Civic Type R, CR-V Hybrid, CR-V, HR-V, 2022-2025 Civic, Civic Hatchback, 2024-2025 Acura Integra Type S, 2025 CR-V Fuel Cell EV, Civic Hybrid, and Civic Hatchback Hybrid vehicles.  The steering gearbox assembly may have been manufactured incorrectly, which can cause excessive internal friction and lead to difficulty steering the vehicle.",
+      "Consequence": "Difficulty steering can increase the risk of a crash.",
+      "Remedy": "Dealers will replace the worm gear spring and redistribute or add grease as necessary, free of charge.  Owner notification letters were mailed November 18, 2024.  Owners may contact Honda Customer Service at 1-888-234-2138.   Honda's numbers for this recall are SJS, MJU, QJT and VJV.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "HONDA",
+      "Model": "CR-V"
+    }
+  ]
+}

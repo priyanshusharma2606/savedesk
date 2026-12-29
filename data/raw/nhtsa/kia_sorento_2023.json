@@ -1,0 +1,54 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "23V579000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "15/08/2023",
+      "Component": "EQUIPMENT:OTHER:LABELS",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2023 Sorento vehicles.  The air bag warning labels on the driver and front passenger sun visors may detach.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+      "Consequence": "A detached air bag warning label will not warn occupants about the risks of air bag deployment, increasing the risk of injury in a crash.",
+      "Remedy": "Dealers will inspect and replace the driver and front passenger sun visors, as necessary, free of charge.  Owner notification letters were mailed October 10, 2023.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC277.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "23V610000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "31/08/2023",
+      "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2022-2023 Sorento, Sorento Hybrid, and Sorento Plug-in Hybrid (PHEV) vehicles.  The mounting clips for the rearview camera may break, which can cause the rearview camera image not to appear properly on the display.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+      "Consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+      "Remedy": "Dealers will inspect and replace the rearview camera housing, as necessary, free of charge.  Owner notification letters were mailed October 27, 2023.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC280.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    },
+    {
+      "Manufacturer": "Kia America, Inc.",
+      "NHTSACampaignNumber": "25V649000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "25/09/2025",
+      "Component": "ELECTRICAL SYSTEM:WIRING:FUSES AND CIRCUIT BREAKERS",
+      "Summary": "Kia America, Inc. (Kia) is recalling certain 2021-2023 Sorento vehicles. The heating, ventilation, and air conditioning (HVAC) blower motor wiring harness may be inadequate, which can result in a fire.",
+      "Consequence": "A fire increases the risk of injury.",
+      "Remedy": "Dealers will replace the wiring harness and blower motor resistor, free of charge. Owner notification letters were mailed January 23, 2026. Owners may contact Kia customer service at 800-333-4542. Kia's number for this recall is SC351. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 9, 2025.",
+      "Notes": null,
+      "ModelYear": "2023",
+      "Make": "KIA",
+      "Model": "SORENTO"
+    }
+  ]
+}

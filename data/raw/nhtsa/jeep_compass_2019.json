@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Chrysler (FCA US LLC)",
+      "NHTSACampaignNumber": "20V208000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "09/04/2020",
+      "Component": "VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
+      "Summary": "Chrysler (FCA US LLC) is recalling certain 2019-2020 Ram 1500, 1500 Classic and Jeep Compass vehicles.  The windshield wiper arm or arms may loosen, possibly causing the wipers to not operate properly and reduce the driver's visibility in certain weather conditions.",
+      "Consequence": "Reduced visibility increases the risk of a crash.",
+      "Remedy": "Chrysler will notify owners, and dealers will tighten the wiper nuts, free of charge.  The recall began April 27, 2020.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is W25.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.safercar.gov.",
+      "ModelYear": "2019",
+      "Make": "JEEP",
+      "Model": "COMPASS"
+    },
+    {
+      "Manufacturer": "Chrysler (FCA US LLC)",
+      "NHTSACampaignNumber": "18V523000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "09/08/2018",
+      "Component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+      "Summary": "Chrysler (FCA US LLC) is recalling certain 2018-2019 Dodge Grand Caravan and Jeep Compass, 2018 Dodge Journey, and 2019 Jeep Cherokee vehicles.  The rear brake caliper pistons on these vehicles may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+      "Consequence": "A reduction of braking performance can increase the risk of a crash.",
+      "Remedy": "Chrysler will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began September 29, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U86.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.safercar.gov.",
+      "ModelYear": "2019",
+      "Make": "JEEP",
+      "Model": "COMPASS"
+    }
+  ]
+}

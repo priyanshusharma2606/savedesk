@@ -1,0 +1,315 @@
+{
+ "healthy_from": 75,
+ "watch_from": 50,
+ "recent_weeks": 4,
+ "handoff_weeks": 6,
+ "min_sample": 50,
+ "ladder": [
+  {
+   "agent": "Merchandising Agent",
+   "monthly_price": 600,
+   "yearly_per_rooftop": 7200
+  },
+  {
+   "agent": "Sales Agent",
+   "monthly_price": 1250,
+   "yearly_per_rooftop": 22200
+  },
+  {
+   "agent": "Service Agent",
+   "monthly_price": 1250,
+   "yearly_per_rooftop": 37200
+  },
+  {
+   "agent": "Recall Agent",
+   "monthly_price": 500,
+   "yearly_per_rooftop": 43200
+  },
+  {
+   "agent": "Reputation Agent",
+   "monthly_price": 400,
+   "yearly_per_rooftop": 48000
+  },
+  {
+   "agent": "Managed Contact Service",
+   "monthly_price": 2500,
+   "yearly_per_rooftop": 78000
+  }
+ ],
+ "handoff_rules": [
+  {
+   "code": "H1",
+   "handoff": "Sales to Service",
+   "broken_when": "below",
+   "limit": 0.18,
+   "assumption": "A13"
+  },
+  {
+   "code": "H2",
+   "handoff": "Service to Sales",
+   "broken_when": "below",
+   "limit": 0.1,
+   "assumption": "A14"
+  },
+  {
+   "code": "H3",
+   "handoff": "Service to Parts",
+   "broken_when": "above",
+   "limit": 0.15,
+   "assumption": "A15"
+  },
+  {
+   "code": "H4",
+   "handoff": "Recall to Service",
+   "broken_when": "below",
+   "limit": 0.6,
+   "assumption": "A16"
+  },
+  {
+   "code": "H5",
+   "handoff": "Phone to Callback",
+   "broken_when": "below",
+   "limit": 0.8,
+   "assumption": "A17"
+  },
+  {
+   "code": "H6",
+   "handoff": "F&I to Service",
+   "broken_when": "below",
+   "limit": 0.85,
+   "assumption": "A18"
+  }
+ ],
+ "recall": {
+  "base_share": 0.1,
+  "repaired_share": 0.61,
+  "labour_hours": 1.0,
+  "labour_rate": 186,
+  "addon_share": 0.2,
+  "repair_spend": 261
+ },
+ "assumptions": {
+  "A1": {
+   "parameter": "First service appointment booked at purchase, all buyers",
+   "value": "23%",
+   "type": "SOURCED",
+   "source": "Cox Automotive ownership study, 2025",
+   "note": "All buyers, not new-car buyers only"
+  },
+  "A2": {
+   "parameter": "Customers offered a trade-in value during a service visit",
+   "value": "14%, while 33% are highly interested",
+   "type": "SOURCED",
+   "source": "Cox Automotive ownership study, 2025",
+   "note": "The page describes the group as \"consumers\""
+  },
+  "A3": {
+   "parameter": "Likely to buy from the same dealer again",
+   "value": "74% if they returned for service, 44% if not",
+   "type": "SOURCED",
+   "source": "Cox Automotive ownership study, 2025",
+   "note": "An association, not proof that service visits cause repeat purchases"
+  },
+  "A4": {
+   "parameter": "Service customers who hit a problem when phoning",
+   "value": "40%",
+   "type": "SOURCED",
+   "source": "CDK, February 2025",
+   "note": "Covers holds, phone menus, transfers, having to call back and unanswered calls"
+  },
+  "A5": {
+   "parameter": "Sales leads mishandled",
+   "value": "43.2%",
+   "type": "SECONDHAND",
+   "source": "Foureyes, March 2025",
+   "note": "Quoted by Flai"
+  },
+  "A6": {
+   "parameter": "Dealer labour rate",
+   "value": "$186 per hour",
+   "type": "SECONDHAND",
+   "source": "NADA Data 2025",
+   "note": "Quoted by Convocore as an average for franchised dealers"
+  },
+  "A7": {
+   "parameter": "Average dealer repair spend",
+   "value": "$261",
+   "type": "SOURCED",
+   "source": "Cox Automotive press release, November 2025",
+   "note": ""
+  },
+  "A8": {
+   "parameter": "Recalled vehicles repaired by the fifth quarter",
+   "value": "61%",
+   "type": "SOURCED",
+   "source": "NHTSA report DOT HS 813 687, January 2025",
+   "note": "About 67% if a remedy is available within 60 days, about 45% if not available until a year later. Covers major light-vehicle manufacturers"
+  },
+  "A9": {
+   "parameter": "Sales Agent and Service Agent price",
+   "value": "$1,250 per rooftop per month each",
+   "type": "ASSUMPTION",
+   "source": "Midpoint of a vendor's published $1,000 to $1,500 per agent per month",
+   "note": "Assumes one agent of each type per rooftop. The vendor does not state a per-rooftop price"
+  },
+  "A10": {
+   "parameter": "Other prices per rooftop per month",
+   "value": "Merchandising $600, Recall $500, Reputation $400, Managed Contact Service $2,500",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A11": {
+   "parameter": "Public dealer group store counts",
+   "value": "Lithia 447, Penske 357, Group 1 254, Asbury 172",
+   "type": "SOURCED",
+   "source": "Automotive News Top 150, 2026",
+   "note": "Context only. The Lithia, Penske and Group 1 counts include dealerships outside the United States"
+  },
+  "A12": {
+   "parameter": "GM iMR co-op",
+   "value": "Dealer contributes 0.5% of MSRP, optionally 1%, and GM matches",
+   "type": "SECONDHAND",
+   "source": "Carbuki, July 2026",
+   "note": "Carbuki cites Dealerslink and 9Clouds"
+  },
+  "A13": {
+   "parameter": "H1 Sales to Service break",
+   "value": "Below 18%",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": "5 points under A1"
+  },
+  "A14": {
+   "parameter": "H2 Service to Sales break",
+   "value": "Below 10%",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": "4 points under A2"
+  },
+  "A15": {
+   "parameter": "H3 Service to Parts break",
+   "value": "Above 15% of repair orders waiting more than 3 days for parts",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A16": {
+   "parameter": "H4 Recall to Service break",
+   "value": "Below 60% of recall vehicles contacted within 7 days",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A17": {
+   "parameter": "H5 Phone to Callback break",
+   "value": "Below 80% of missed calls returned within 1 hour",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A18": {
+   "parameter": "H6 F&I to Service break",
+   "value": "Below 85% of service plans sold in F&I loaded in the service system within 7 days",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A19": {
+   "parameter": "Health score points and tiers",
+   "value": "As listed under \"A19\" in engine.py",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A20": {
+   "parameter": "VIP account",
+   "value": "20 or more rooftops",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A21": {
+   "parameter": "Smallest sample for a handoff rule",
+   "value": "50 records in 6 weeks",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A22": {
+   "parameter": "Manual minutes per task",
+   "value": "Account review 90, save plan 60, expansion case 45, Monday brief 120, investor update 60",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": "To be timed with real account managers"
+  },
+  "A23": {
+   "parameter": "How often a person would do each task",
+   "value": "Review monthly per account, save plan once per flagged account per month, expansion case monthly per ready account, Monday brief 52/12 times a month, investor update monthly",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A24": {
+   "parameter": "Labour per recall repair",
+   "value": "1.0 hour",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A25": {
+   "parameter": "Recall visits that add customer-paid work",
+   "value": "20%",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A26": {
+   "parameter": "Share of a store's service base affected by a recall",
+   "value": "10%",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A27": {
+   "parameter": "Normal ranges used to create synthetic data",
+   "value": "As listed in DATA_DICTIONARY.md",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  },
+  "A28": {
+   "parameter": "Expansion ladder view",
+   "value": "Revenue per rooftop per year",
+   "type": "ASSUMPTION",
+   "source": "Calculated from A9 and A10",
+   "note": "$7,200 for the first step, $48,000 for all five agents, $78,000 with Managed Contact Service"
+  },
+  "A29": {
+   "parameter": "Expansion rule",
+   "value": "Sell only to Healthy accounts; At Risk and Watch accounts are fixed first",
+   "type": "ASSUMPTION",
+   "source": "My own choice",
+   "note": ""
+  }
+ },
+ "documents": {
+  "monday_brief": {
+   "html": "site_data/html/monday_brief.html",
+   "markdown": "outputs/monday_brief.md"
+  },
+  "investor_update": {
+   "html": "site_data/html/investor_update.html",
+   "markdown": "outputs/investor_update.md"
+  },
+  "assumptions": {
+   "html": "site_data/html/ASSUMPTIONS.html",
+   "markdown": "docs/ASSUMPTIONS.md"
+  },
+  "sources": {
+   "html": "site_data/html/SOURCES.html",
+   "markdown": "docs/SOURCES.md"
+  },
+  "playbook": null
+ }
+}

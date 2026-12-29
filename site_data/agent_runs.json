@@ -1,0 +1,962 @@
+[
+ {
+  "run_id": "RUN-0001",
+  "agent": "Account Review",
+  "account_id": "ACC-001",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-001.md",
+  "html_file": "site_data/html/reviews/ACC-001.html"
+ },
+ {
+  "run_id": "RUN-0002",
+  "agent": "Account Review",
+  "account_id": "ACC-002",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-002.md",
+  "html_file": "site_data/html/reviews/ACC-002.html"
+ },
+ {
+  "run_id": "RUN-0003",
+  "agent": "Account Review",
+  "account_id": "ACC-003",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-003.md",
+  "html_file": "site_data/html/reviews/ACC-003.html"
+ },
+ {
+  "run_id": "RUN-0004",
+  "agent": "Account Review",
+  "account_id": "ACC-004",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-004.md",
+  "html_file": "site_data/html/reviews/ACC-004.html"
+ },
+ {
+  "run_id": "RUN-0005",
+  "agent": "Account Review",
+  "account_id": "ACC-005",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-005.md",
+  "html_file": "site_data/html/reviews/ACC-005.html"
+ },
+ {
+  "run_id": "RUN-0006",
+  "agent": "Account Review",
+  "account_id": "ACC-006",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-006.md",
+  "html_file": "site_data/html/reviews/ACC-006.html"
+ },
+ {
+  "run_id": "RUN-0007",
+  "agent": "Account Review",
+  "account_id": "ACC-007",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-007.md",
+  "html_file": "site_data/html/reviews/ACC-007.html"
+ },
+ {
+  "run_id": "RUN-0008",
+  "agent": "Account Review",
+  "account_id": "ACC-008",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-008.md",
+  "html_file": "site_data/html/reviews/ACC-008.html"
+ },
+ {
+  "run_id": "RUN-0009",
+  "agent": "Account Review",
+  "account_id": "ACC-009",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-009.md",
+  "html_file": "site_data/html/reviews/ACC-009.html"
+ },
+ {
+  "run_id": "RUN-0010",
+  "agent": "Account Review",
+  "account_id": "ACC-010",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-010.md",
+  "html_file": "site_data/html/reviews/ACC-010.html"
+ },
+ {
+  "run_id": "RUN-0011",
+  "agent": "Account Review",
+  "account_id": "ACC-011",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-011.md",
+  "html_file": "site_data/html/reviews/ACC-011.html"
+ },
+ {
+  "run_id": "RUN-0012",
+  "agent": "Account Review",
+  "account_id": "ACC-012",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-012.md",
+  "html_file": "site_data/html/reviews/ACC-012.html"
+ },
+ {
+  "run_id": "RUN-0013",
+  "agent": "Account Review",
+  "account_id": "ACC-013",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-013.md",
+  "html_file": "site_data/html/reviews/ACC-013.html"
+ },
+ {
+  "run_id": "RUN-0014",
+  "agent": "Account Review",
+  "account_id": "ACC-014",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-014.md",
+  "html_file": "site_data/html/reviews/ACC-014.html"
+ },
+ {
+  "run_id": "RUN-0015",
+  "agent": "Account Review",
+  "account_id": "ACC-015",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-015.md",
+  "html_file": "site_data/html/reviews/ACC-015.html"
+ },
+ {
+  "run_id": "RUN-0016",
+  "agent": "Account Review",
+  "account_id": "ACC-016",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-016.md",
+  "html_file": "site_data/html/reviews/ACC-016.html"
+ },
+ {
+  "run_id": "RUN-0017",
+  "agent": "Account Review",
+  "account_id": "ACC-017",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-017.md",
+  "html_file": "site_data/html/reviews/ACC-017.html"
+ },
+ {
+  "run_id": "RUN-0018",
+  "agent": "Account Review",
+  "account_id": "ACC-018",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-018.md",
+  "html_file": "site_data/html/reviews/ACC-018.html"
+ },
+ {
+  "run_id": "RUN-0019",
+  "agent": "Account Review",
+  "account_id": "ACC-019",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-019.md",
+  "html_file": "site_data/html/reviews/ACC-019.html"
+ },
+ {
+  "run_id": "RUN-0020",
+  "agent": "Account Review",
+  "account_id": "ACC-020",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-020.md",
+  "html_file": "site_data/html/reviews/ACC-020.html"
+ },
+ {
+  "run_id": "RUN-0021",
+  "agent": "Account Review",
+  "account_id": "ACC-021",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-021.md",
+  "html_file": "site_data/html/reviews/ACC-021.html"
+ },
+ {
+  "run_id": "RUN-0022",
+  "agent": "Account Review",
+  "account_id": "ACC-022",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-022.md",
+  "html_file": "site_data/html/reviews/ACC-022.html"
+ },
+ {
+  "run_id": "RUN-0023",
+  "agent": "Account Review",
+  "account_id": "ACC-023",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-023.md",
+  "html_file": "site_data/html/reviews/ACC-023.html"
+ },
+ {
+  "run_id": "RUN-0024",
+  "agent": "Account Review",
+  "account_id": "ACC-024",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-024.md",
+  "html_file": "site_data/html/reviews/ACC-024.html"
+ },
+ {
+  "run_id": "RUN-0025",
+  "agent": "Account Review",
+  "account_id": "ACC-025",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-025.md",
+  "html_file": "site_data/html/reviews/ACC-025.html"
+ },
+ {
+  "run_id": "RUN-0026",
+  "agent": "Account Review",
+  "account_id": "ACC-026",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-026.md",
+  "html_file": "site_data/html/reviews/ACC-026.html"
+ },
+ {
+  "run_id": "RUN-0027",
+  "agent": "Account Review",
+  "account_id": "ACC-027",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-027.md",
+  "html_file": "site_data/html/reviews/ACC-027.html"
+ },
+ {
+  "run_id": "RUN-0028",
+  "agent": "Account Review",
+  "account_id": "ACC-028",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-028.md",
+  "html_file": "site_data/html/reviews/ACC-028.html"
+ },
+ {
+  "run_id": "RUN-0029",
+  "agent": "Account Review",
+  "account_id": "ACC-029",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-029.md",
+  "html_file": "site_data/html/reviews/ACC-029.html"
+ },
+ {
+  "run_id": "RUN-0030",
+  "agent": "Account Review",
+  "account_id": "ACC-030",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-030.md",
+  "html_file": "site_data/html/reviews/ACC-030.html"
+ },
+ {
+  "run_id": "RUN-0031",
+  "agent": "Account Review",
+  "account_id": "ACC-031",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-031.md",
+  "html_file": "site_data/html/reviews/ACC-031.html"
+ },
+ {
+  "run_id": "RUN-0032",
+  "agent": "Account Review",
+  "account_id": "ACC-032",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-032.md",
+  "html_file": "site_data/html/reviews/ACC-032.html"
+ },
+ {
+  "run_id": "RUN-0033",
+  "agent": "Account Review",
+  "account_id": "ACC-033",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-033.md",
+  "html_file": "site_data/html/reviews/ACC-033.html"
+ },
+ {
+  "run_id": "RUN-0034",
+  "agent": "Account Review",
+  "account_id": "ACC-034",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-034.md",
+  "html_file": "site_data/html/reviews/ACC-034.html"
+ },
+ {
+  "run_id": "RUN-0035",
+  "agent": "Account Review",
+  "account_id": "ACC-035",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-035.md",
+  "html_file": "site_data/html/reviews/ACC-035.html"
+ },
+ {
+  "run_id": "RUN-0036",
+  "agent": "Account Review",
+  "account_id": "ACC-036",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-036.md",
+  "html_file": "site_data/html/reviews/ACC-036.html"
+ },
+ {
+  "run_id": "RUN-0037",
+  "agent": "Account Review",
+  "account_id": "ACC-037",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-037.md",
+  "html_file": "site_data/html/reviews/ACC-037.html"
+ },
+ {
+  "run_id": "RUN-0038",
+  "agent": "Account Review",
+  "account_id": "ACC-038",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-038.md",
+  "html_file": "site_data/html/reviews/ACC-038.html"
+ },
+ {
+  "run_id": "RUN-0039",
+  "agent": "Account Review",
+  "account_id": "ACC-039",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-039.md",
+  "html_file": "site_data/html/reviews/ACC-039.html"
+ },
+ {
+  "run_id": "RUN-0040",
+  "agent": "Account Review",
+  "account_id": "ACC-040",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-040.md",
+  "html_file": "site_data/html/reviews/ACC-040.html"
+ },
+ {
+  "run_id": "RUN-0041",
+  "agent": "Account Review",
+  "account_id": "ACC-041",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-041.md",
+  "html_file": "site_data/html/reviews/ACC-041.html"
+ },
+ {
+  "run_id": "RUN-0042",
+  "agent": "Account Review",
+  "account_id": "ACC-042",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-042.md",
+  "html_file": "site_data/html/reviews/ACC-042.html"
+ },
+ {
+  "run_id": "RUN-0043",
+  "agent": "Account Review",
+  "account_id": "ACC-043",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-043.md",
+  "html_file": "site_data/html/reviews/ACC-043.html"
+ },
+ {
+  "run_id": "RUN-0044",
+  "agent": "Account Review",
+  "account_id": "ACC-044",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-044.md",
+  "html_file": "site_data/html/reviews/ACC-044.html"
+ },
+ {
+  "run_id": "RUN-0045",
+  "agent": "Account Review",
+  "account_id": "ACC-045",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-045.md",
+  "html_file": "site_data/html/reviews/ACC-045.html"
+ },
+ {
+  "run_id": "RUN-0046",
+  "agent": "Account Review",
+  "account_id": "ACC-046",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-046.md",
+  "html_file": "site_data/html/reviews/ACC-046.html"
+ },
+ {
+  "run_id": "RUN-0047",
+  "agent": "Account Review",
+  "account_id": "ACC-047",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-047.md",
+  "html_file": "site_data/html/reviews/ACC-047.html"
+ },
+ {
+  "run_id": "RUN-0048",
+  "agent": "Account Review",
+  "account_id": "ACC-048",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-048.md",
+  "html_file": "site_data/html/reviews/ACC-048.html"
+ },
+ {
+  "run_id": "RUN-0049",
+  "agent": "Account Review",
+  "account_id": "ACC-049",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-049.md",
+  "html_file": "site_data/html/reviews/ACC-049.html"
+ },
+ {
+  "run_id": "RUN-0050",
+  "agent": "Account Review",
+  "account_id": "ACC-050",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-050.md",
+  "html_file": "site_data/html/reviews/ACC-050.html"
+ },
+ {
+  "run_id": "RUN-0051",
+  "agent": "Account Review",
+  "account_id": "ACC-051",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-051.md",
+  "html_file": "site_data/html/reviews/ACC-051.html"
+ },
+ {
+  "run_id": "RUN-0052",
+  "agent": "Account Review",
+  "account_id": "ACC-052",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-052.md",
+  "html_file": "site_data/html/reviews/ACC-052.html"
+ },
+ {
+  "run_id": "RUN-0053",
+  "agent": "Account Review",
+  "account_id": "ACC-053",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-053.md",
+  "html_file": "site_data/html/reviews/ACC-053.html"
+ },
+ {
+  "run_id": "RUN-0054",
+  "agent": "Account Review",
+  "account_id": "ACC-054",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-054.md",
+  "html_file": "site_data/html/reviews/ACC-054.html"
+ },
+ {
+  "run_id": "RUN-0055",
+  "agent": "Account Review",
+  "account_id": "ACC-055",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-055.md",
+  "html_file": "site_data/html/reviews/ACC-055.html"
+ },
+ {
+  "run_id": "RUN-0056",
+  "agent": "Account Review",
+  "account_id": "ACC-056",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-056.md",
+  "html_file": "site_data/html/reviews/ACC-056.html"
+ },
+ {
+  "run_id": "RUN-0057",
+  "agent": "Account Review",
+  "account_id": "ACC-057",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-057.md",
+  "html_file": "site_data/html/reviews/ACC-057.html"
+ },
+ {
+  "run_id": "RUN-0058",
+  "agent": "Account Review",
+  "account_id": "ACC-058",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-058.md",
+  "html_file": "site_data/html/reviews/ACC-058.html"
+ },
+ {
+  "run_id": "RUN-0059",
+  "agent": "Account Review",
+  "account_id": "ACC-059",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-059.md",
+  "html_file": "site_data/html/reviews/ACC-059.html"
+ },
+ {
+  "run_id": "RUN-0060",
+  "agent": "Account Review",
+  "account_id": "ACC-060",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/reviews/ACC-060.md",
+  "html_file": "site_data/html/reviews/ACC-060.html"
+ },
+ {
+  "run_id": "RUN-0061",
+  "agent": "Save Plan",
+  "account_id": "ACC-001",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-001.md",
+  "html_file": "site_data/html/save_plans/ACC-001.html"
+ },
+ {
+  "run_id": "RUN-0062",
+  "agent": "Save Plan",
+  "account_id": "ACC-002",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-002.md",
+  "html_file": "site_data/html/save_plans/ACC-002.html"
+ },
+ {
+  "run_id": "RUN-0063",
+  "agent": "Save Plan",
+  "account_id": "ACC-009",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-009.md",
+  "html_file": "site_data/html/save_plans/ACC-009.html"
+ },
+ {
+  "run_id": "RUN-0064",
+  "agent": "Save Plan",
+  "account_id": "ACC-019",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-019.md",
+  "html_file": "site_data/html/save_plans/ACC-019.html"
+ },
+ {
+  "run_id": "RUN-0065",
+  "agent": "Save Plan",
+  "account_id": "ACC-022",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-022.md",
+  "html_file": "site_data/html/save_plans/ACC-022.html"
+ },
+ {
+  "run_id": "RUN-0066",
+  "agent": "Save Plan",
+  "account_id": "ACC-031",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-031.md",
+  "html_file": "site_data/html/save_plans/ACC-031.html"
+ },
+ {
+  "run_id": "RUN-0067",
+  "agent": "Save Plan",
+  "account_id": "ACC-039",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-039.md",
+  "html_file": "site_data/html/save_plans/ACC-039.html"
+ },
+ {
+  "run_id": "RUN-0068",
+  "agent": "Save Plan",
+  "account_id": "ACC-047",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-047.md",
+  "html_file": "site_data/html/save_plans/ACC-047.html"
+ },
+ {
+  "run_id": "RUN-0069",
+  "agent": "Save Plan",
+  "account_id": "ACC-048",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-048.md",
+  "html_file": "site_data/html/save_plans/ACC-048.html"
+ },
+ {
+  "run_id": "RUN-0070",
+  "agent": "Save Plan",
+  "account_id": "ACC-050",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-050.md",
+  "html_file": "site_data/html/save_plans/ACC-050.html"
+ },
+ {
+  "run_id": "RUN-0071",
+  "agent": "Save Plan",
+  "account_id": "ACC-054",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/save_plans/ACC-054.md",
+  "html_file": "site_data/html/save_plans/ACC-054.html"
+ },
+ {
+  "run_id": "RUN-0072",
+  "agent": "Expansion Case",
+  "account_id": "ACC-003",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-003.md",
+  "html_file": "site_data/html/expansion/ACC-003.html"
+ },
+ {
+  "run_id": "RUN-0073",
+  "agent": "Expansion Case",
+  "account_id": "ACC-004",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-004.md",
+  "html_file": "site_data/html/expansion/ACC-004.html"
+ },
+ {
+  "run_id": "RUN-0074",
+  "agent": "Expansion Case",
+  "account_id": "ACC-005",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-005.md",
+  "html_file": "site_data/html/expansion/ACC-005.html"
+ },
+ {
+  "run_id": "RUN-0075",
+  "agent": "Expansion Case",
+  "account_id": "ACC-006",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-006.md",
+  "html_file": "site_data/html/expansion/ACC-006.html"
+ },
+ {
+  "run_id": "RUN-0076",
+  "agent": "Expansion Case",
+  "account_id": "ACC-007",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-007.md",
+  "html_file": "site_data/html/expansion/ACC-007.html"
+ },
+ {
+  "run_id": "RUN-0077",
+  "agent": "Expansion Case",
+  "account_id": "ACC-008",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-008.md",
+  "html_file": "site_data/html/expansion/ACC-008.html"
+ },
+ {
+  "run_id": "RUN-0078",
+  "agent": "Expansion Case",
+  "account_id": "ACC-010",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-010.md",
+  "html_file": "site_data/html/expansion/ACC-010.html"
+ },
+ {
+  "run_id": "RUN-0079",
+  "agent": "Expansion Case",
+  "account_id": "ACC-011",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-011.md",
+  "html_file": "site_data/html/expansion/ACC-011.html"
+ },
+ {
+  "run_id": "RUN-0080",
+  "agent": "Expansion Case",
+  "account_id": "ACC-012",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-012.md",
+  "html_file": "site_data/html/expansion/ACC-012.html"
+ },
+ {
+  "run_id": "RUN-0081",
+  "agent": "Expansion Case",
+  "account_id": "ACC-013",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-013.md",
+  "html_file": "site_data/html/expansion/ACC-013.html"
+ },
+ {
+  "run_id": "RUN-0082",
+  "agent": "Expansion Case",
+  "account_id": "ACC-014",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-014.md",
+  "html_file": "site_data/html/expansion/ACC-014.html"
+ },
+ {
+  "run_id": "RUN-0083",
+  "agent": "Expansion Case",
+  "account_id": "ACC-015",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-015.md",
+  "html_file": "site_data/html/expansion/ACC-015.html"
+ },
+ {
+  "run_id": "RUN-0084",
+  "agent": "Expansion Case",
+  "account_id": "ACC-016",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-016.md",
+  "html_file": "site_data/html/expansion/ACC-016.html"
+ },
+ {
+  "run_id": "RUN-0085",
+  "agent": "Expansion Case",
+  "account_id": "ACC-017",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-017.md",
+  "html_file": "site_data/html/expansion/ACC-017.html"
+ },
+ {
+  "run_id": "RUN-0086",
+  "agent": "Expansion Case",
+  "account_id": "ACC-018",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-018.md",
+  "html_file": "site_data/html/expansion/ACC-018.html"
+ },
+ {
+  "run_id": "RUN-0087",
+  "agent": "Expansion Case",
+  "account_id": "ACC-020",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-020.md",
+  "html_file": "site_data/html/expansion/ACC-020.html"
+ },
+ {
+  "run_id": "RUN-0088",
+  "agent": "Expansion Case",
+  "account_id": "ACC-021",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-021.md",
+  "html_file": "site_data/html/expansion/ACC-021.html"
+ },
+ {
+  "run_id": "RUN-0089",
+  "agent": "Expansion Case",
+  "account_id": "ACC-023",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-023.md",
+  "html_file": "site_data/html/expansion/ACC-023.html"
+ },
+ {
+  "run_id": "RUN-0090",
+  "agent": "Expansion Case",
+  "account_id": "ACC-024",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-024.md",
+  "html_file": "site_data/html/expansion/ACC-024.html"
+ },
+ {
+  "run_id": "RUN-0091",
+  "agent": "Expansion Case",
+  "account_id": "ACC-025",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-025.md",
+  "html_file": "site_data/html/expansion/ACC-025.html"
+ },
+ {
+  "run_id": "RUN-0092",
+  "agent": "Expansion Case",
+  "account_id": "ACC-026",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-026.md",
+  "html_file": "site_data/html/expansion/ACC-026.html"
+ },
+ {
+  "run_id": "RUN-0093",
+  "agent": "Expansion Case",
+  "account_id": "ACC-027",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-027.md",
+  "html_file": "site_data/html/expansion/ACC-027.html"
+ },
+ {
+  "run_id": "RUN-0094",
+  "agent": "Expansion Case",
+  "account_id": "ACC-028",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-028.md",
+  "html_file": "site_data/html/expansion/ACC-028.html"
+ },
+ {
+  "run_id": "RUN-0095",
+  "agent": "Expansion Case",
+  "account_id": "ACC-029",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-029.md",
+  "html_file": "site_data/html/expansion/ACC-029.html"
+ },
+ {
+  "run_id": "RUN-0096",
+  "agent": "Expansion Case",
+  "account_id": "ACC-030",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-030.md",
+  "html_file": "site_data/html/expansion/ACC-030.html"
+ },
+ {
+  "run_id": "RUN-0097",
+  "agent": "Expansion Case",
+  "account_id": "ACC-032",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-032.md",
+  "html_file": "site_data/html/expansion/ACC-032.html"
+ },
+ {
+  "run_id": "RUN-0098",
+  "agent": "Expansion Case",
+  "account_id": "ACC-033",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-033.md",
+  "html_file": "site_data/html/expansion/ACC-033.html"
+ },
+ {
+  "run_id": "RUN-0099",
+  "agent": "Expansion Case",
+  "account_id": "ACC-034",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-034.md",
+  "html_file": "site_data/html/expansion/ACC-034.html"
+ },
+ {
+  "run_id": "RUN-0100",
+  "agent": "Expansion Case",
+  "account_id": "ACC-035",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-035.md",
+  "html_file": "site_data/html/expansion/ACC-035.html"
+ },
+ {
+  "run_id": "RUN-0101",
+  "agent": "Expansion Case",
+  "account_id": "ACC-036",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-036.md",
+  "html_file": "site_data/html/expansion/ACC-036.html"
+ },
+ {
+  "run_id": "RUN-0102",
+  "agent": "Expansion Case",
+  "account_id": "ACC-037",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-037.md",
+  "html_file": "site_data/html/expansion/ACC-037.html"
+ },
+ {
+  "run_id": "RUN-0103",
+  "agent": "Expansion Case",
+  "account_id": "ACC-038",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-038.md",
+  "html_file": "site_data/html/expansion/ACC-038.html"
+ },
+ {
+  "run_id": "RUN-0104",
+  "agent": "Expansion Case",
+  "account_id": "ACC-040",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-040.md",
+  "html_file": "site_data/html/expansion/ACC-040.html"
+ },
+ {
+  "run_id": "RUN-0105",
+  "agent": "Expansion Case",
+  "account_id": "ACC-041",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-041.md",
+  "html_file": "site_data/html/expansion/ACC-041.html"
+ },
+ {
+  "run_id": "RUN-0106",
+  "agent": "Expansion Case",
+  "account_id": "ACC-042",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-042.md",
+  "html_file": "site_data/html/expansion/ACC-042.html"
+ },
+ {
+  "run_id": "RUN-0107",
+  "agent": "Expansion Case",
+  "account_id": "ACC-043",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-043.md",
+  "html_file": "site_data/html/expansion/ACC-043.html"
+ },
+ {
+  "run_id": "RUN-0108",
+  "agent": "Expansion Case",
+  "account_id": "ACC-044",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-044.md",
+  "html_file": "site_data/html/expansion/ACC-044.html"
+ },
+ {
+  "run_id": "RUN-0109",
+  "agent": "Expansion Case",
+  "account_id": "ACC-045",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-045.md",
+  "html_file": "site_data/html/expansion/ACC-045.html"
+ },
+ {
+  "run_id": "RUN-0110",
+  "agent": "Expansion Case",
+  "account_id": "ACC-046",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-046.md",
+  "html_file": "site_data/html/expansion/ACC-046.html"
+ },
+ {
+  "run_id": "RUN-0111",
+  "agent": "Expansion Case",
+  "account_id": "ACC-049",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-049.md",
+  "html_file": "site_data/html/expansion/ACC-049.html"
+ },
+ {
+  "run_id": "RUN-0112",
+  "agent": "Expansion Case",
+  "account_id": "ACC-051",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-051.md",
+  "html_file": "site_data/html/expansion/ACC-051.html"
+ },
+ {
+  "run_id": "RUN-0113",
+  "agent": "Expansion Case",
+  "account_id": "ACC-052",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-052.md",
+  "html_file": "site_data/html/expansion/ACC-052.html"
+ },
+ {
+  "run_id": "RUN-0114",
+  "agent": "Expansion Case",
+  "account_id": "ACC-053",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-053.md",
+  "html_file": "site_data/html/expansion/ACC-053.html"
+ },
+ {
+  "run_id": "RUN-0115",
+  "agent": "Expansion Case",
+  "account_id": "ACC-056",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-056.md",
+  "html_file": "site_data/html/expansion/ACC-056.html"
+ },
+ {
+  "run_id": "RUN-0116",
+  "agent": "Expansion Case",
+  "account_id": "ACC-058",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-058.md",
+  "html_file": "site_data/html/expansion/ACC-058.html"
+ },
+ {
+  "run_id": "RUN-0117",
+  "agent": "Expansion Case",
+  "account_id": "ACC-059",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-059.md",
+  "html_file": "site_data/html/expansion/ACC-059.html"
+ },
+ {
+  "run_id": "RUN-0118",
+  "agent": "Expansion Case",
+  "account_id": "ACC-060",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/expansion/ACC-060.md",
+  "html_file": "site_data/html/expansion/ACC-060.html"
+ },
+ {
+  "run_id": "RUN-0119",
+  "agent": "Monday Brief",
+  "account_id": "portfolio",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/monday_brief.md",
+  "html_file": "site_data/html/monday_brief.html"
+ },
+ {
+  "run_id": "RUN-0120",
+  "agent": "Investor Update",
+  "account_id": "portfolio",
+  "as_of_date": "2026-12-21",
+  "output_file": "outputs/investor_update.md",
+  "html_file": "site_data/html/investor_update.html"
+ }
+]

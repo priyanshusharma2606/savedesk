@@ -1,0 +1,92 @@
+is_synthetic,ticket_id,account_id,opened_date,severity,status,topic
+True,TCK-0001,ACC-049,2026-08-23,3,Closed,Appointment sync
+True,TCK-0002,ACC-020,2026-08-26,3,Closed,Message templates
+True,TCK-0003,ACC-038,2026-08-31,3,Closed,Report access
+True,TCK-0004,ACC-032,2026-09-02,3,Closed,Appointment sync
+True,TCK-0005,ACC-045,2026-09-02,3,Closed,Inventory photos
+True,TCK-0006,ACC-016,2026-09-04,2,Closed,Data feed delay
+True,TCK-0007,ACC-044,2026-09-04,1,Closed,Inventory photos
+True,TCK-0008,ACC-050,2026-09-05,3,Closed,Call transfer
+True,TCK-0009,ACC-043,2026-09-07,2,Closed,Inventory photos
+True,TCK-0010,ACC-005,2026-09-08,2,Closed,Appointment sync
+True,TCK-0011,ACC-036,2026-09-12,1,Closed,Inventory photos
+True,TCK-0012,ACC-043,2026-09-14,2,Closed,Lead routing
+True,TCK-0013,ACC-035,2026-09-16,2,Closed,User login
+True,TCK-0014,ACC-056,2026-09-18,2,Closed,Appointment sync
+True,TCK-0015,ACC-001,2026-09-28,2,Closed,Message templates
+True,TCK-0016,ACC-027,2026-10-01,1,Closed,Message templates
+True,TCK-0017,ACC-038,2026-10-05,3,Closed,Message templates
+True,TCK-0018,ACC-040,2026-10-05,2,Closed,Report access
+True,TCK-0019,ACC-042,2026-10-05,2,Closed,Data feed delay
+True,TCK-0020,ACC-052,2026-10-06,3,Closed,Call transfer
+True,TCK-0021,ACC-045,2026-10-08,3,Closed,Call transfer
+True,TCK-0022,ACC-001,2026-10-10,2,Closed,Report access
+True,TCK-0023,ACC-021,2026-10-11,3,Closed,Call transfer
+True,TCK-0024,ACC-053,2026-10-11,2,Closed,Message templates
+True,TCK-0025,ACC-036,2026-10-13,1,Closed,Call transfer
+True,TCK-0026,ACC-033,2026-10-15,2,Closed,User login
+True,TCK-0027,ACC-035,2026-10-22,2,Closed,Call transfer
+True,TCK-0028,ACC-039,2026-10-25,3,Closed,User login
+True,TCK-0029,ACC-043,2026-10-26,2,Closed,User login
+True,TCK-0030,ACC-046,2026-10-28,1,Closed,Message templates
+True,TCK-0031,ACC-015,2026-10-29,2,Closed,User login
+True,TCK-0032,ACC-017,2026-10-29,3,Closed,Lead routing
+True,TCK-0033,ACC-045,2026-10-31,2,Closed,Data feed delay
+True,TCK-0034,ACC-002,2026-11-01,3,Closed,Lead routing
+True,TCK-0035,ACC-050,2026-11-02,2,Closed,Call transfer
+True,TCK-0036,ACC-054,2026-11-04,1,Closed,Inventory photos
+True,TCK-0037,ACC-031,2026-11-06,3,Closed,Message templates
+True,TCK-0038,ACC-037,2026-11-06,3,Closed,Appointment sync
+True,TCK-0039,ACC-008,2026-11-07,3,Closed,Data feed delay
+True,TCK-0040,ACC-009,2026-11-07,2,Closed,Appointment sync
+True,TCK-0041,ACC-014,2026-11-10,1,Closed,Data feed delay
+True,TCK-0042,ACC-048,2026-11-11,2,Closed,Inventory photos
+True,TCK-0043,ACC-009,2026-11-13,3,Closed,Inventory photos
+True,TCK-0044,ACC-012,2026-11-13,3,Closed,Appointment sync
+True,TCK-0045,ACC-016,2026-11-13,2,Closed,User login
+True,TCK-0046,ACC-029,2026-11-13,2,Closed,Call transfer
+True,TCK-0047,ACC-020,2026-11-17,2,Closed,Appointment sync
+True,TCK-0048,ACC-008,2026-11-21,3,Open,Message templates
+True,TCK-0049,ACC-010,2026-11-21,2,Open,Call transfer
+True,TCK-0050,ACC-041,2026-11-21,3,Closed,Report access
+True,TCK-0051,ACC-008,2026-11-22,2,Open,Lead routing
+True,TCK-0052,ACC-045,2026-11-22,2,Open,Lead routing
+True,TCK-0053,ACC-006,2026-11-24,2,Closed,Data feed delay
+True,TCK-0054,ACC-049,2026-11-24,2,Closed,Inventory photos
+True,TCK-0055,ACC-053,2026-11-24,2,Open,Data feed delay
+True,TCK-0056,ACC-042,2026-11-25,3,Open,Data feed delay
+True,TCK-0057,ACC-013,2026-11-27,3,Closed,Data feed delay
+True,TCK-0058,ACC-025,2026-11-27,2,Open,Lead routing
+True,TCK-0059,ACC-051,2026-11-27,3,Open,Inventory photos
+True,TCK-0060,ACC-054,2026-11-28,2,Closed,Message templates
+True,TCK-0061,ACC-009,2026-11-29,3,Closed,Data feed delay
+True,TCK-0062,ACC-016,2026-11-29,3,Open,Call transfer
+True,TCK-0063,ACC-042,2026-11-29,2,Closed,Message templates
+True,TCK-0064,ACC-005,2026-11-30,1,Open,Report access
+True,TCK-0065,ACC-058,2026-11-30,2,Open,User login
+True,TCK-0066,ACC-002,2026-12-01,3,Open,Data feed delay
+True,TCK-0067,ACC-017,2026-12-03,3,Closed,Report access
+True,TCK-0068,ACC-047,2026-12-03,1,Open,Lead routing
+True,TCK-0069,ACC-011,2026-12-04,3,Open,Call transfer
+True,TCK-0070,ACC-048,2026-12-04,2,Open,Message templates
+True,TCK-0071,ACC-056,2026-12-04,3,Open,Inventory photos
+True,TCK-0072,ACC-029,2026-12-05,3,Open,Message templates
+True,TCK-0073,ACC-048,2026-12-05,1,Open,Report access
+True,TCK-0074,ACC-054,2026-12-05,2,Closed,Appointment sync
+True,TCK-0075,ACC-019,2026-12-06,1,Open,Data feed delay
+True,TCK-0076,ACC-057,2026-12-06,1,Open,Data feed delay
+True,TCK-0077,ACC-060,2026-12-06,3,Closed,Report access
+True,TCK-0078,ACC-019,2026-12-07,3,Open,Inventory photos
+True,TCK-0079,ACC-021,2026-12-08,3,Open,Data feed delay
+True,TCK-0080,ACC-049,2026-12-10,3,Open,Message templates
+True,TCK-0081,ACC-009,2026-12-11,3,Open,Lead routing
+True,TCK-0082,ACC-009,2026-12-12,1,Open,Call transfer
+True,TCK-0083,ACC-054,2026-12-12,3,Open,Appointment sync
+True,TCK-0084,ACC-003,2026-12-13,2,Open,Call transfer
+True,TCK-0085,ACC-050,2026-12-15,1,Open,Inventory photos
+True,TCK-0086,ACC-001,2026-12-16,1,Open,Report access
+True,TCK-0087,ACC-006,2026-12-18,2,Open,Appointment sync
+True,TCK-0088,ACC-021,2026-12-18,2,Open,Data feed delay
+True,TCK-0089,ACC-028,2026-12-18,2,Open,Message templates
+True,TCK-0090,ACC-032,2026-12-18,1,Open,Message templates
+True,TCK-0091,ACC-036,2026-12-18,3,Open,Appointment sync

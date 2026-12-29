@@ -1,0 +1,145 @@
+make,model,model_year,campaigns,park_it_campaigns,latest_report_date
+honda,civic,2019,4,0,2026-05-22
+honda,civic,2020,5,0,2026-05-22
+honda,civic,2021,4,0,2026-05-22
+honda,civic,2022,4,0,2026-05-22
+honda,civic,2023,4,0,2024-11-15
+honda,civic,2024,3,0,2024-11-15
+honda,accord,2019,6,0,2026-05-22
+honda,accord,2020,5,0,2026-05-22
+honda,accord,2021,4,0,2026-05-22
+honda,accord,2022,4,0,2026-05-22
+honda,accord,2023,5,0,2026-01-30
+honda,accord,2024,3,0,2024-11-15
+honda,cr-v,2019,8,0,2026-05-22
+honda,cr-v,2020,7,0,2026-05-22
+honda,cr-v,2021,4,0,2026-05-22
+honda,cr-v,2022,3,0,2026-05-22
+honda,cr-v,2023,3,0,2024-10-04
+honda,cr-v,2024,2,0,2024-10-04
+toyota,camry,2019,6,0,2021-11-17
+toyota,camry,2020,3,0,2023-12-20
+toyota,camry,2021,1,0,2023-12-20
+toyota,camry,2022,1,0,2023-12-20
+toyota,camry,2023,2,1,2024-02-22
+toyota,camry,2024,1,0,2024-02-22
+toyota,corolla,2019,5,0,2020-01-17
+toyota,corolla,2020,3,0,2023-12-20
+toyota,corolla,2021,1,0,2023-12-20
+toyota,corolla,2022,0,0,
+toyota,corolla,2023,3,0,2025-01-29
+toyota,corolla,2024,2,0,2024-11-21
+toyota,rav4,2019,7,0,2020-11-04
+toyota,rav4,2020,6,0,2023-12-20
+toyota,rav4,2021,1,0,2023-12-20
+toyota,rav4,2022,1,0,2022-07-21
+toyota,rav4,2023,3,0,2025-10-30
+toyota,rav4,2024,3,0,2025-10-30
+ford,f-150,2019,9,0,2026-06-09
+ford,f-150,2020,11,0,2026-06-09
+ford,f-150,2021,29,1,2026-07-28
+ford,f-150,2022,23,0,2026-07-28
+ford,f-150,2023,13,0,2026-09-09
+ford,f-150,2024,11,0,2026-09-09
+ford,escape,2019,3,0,2026-01-15
+ford,escape,2020,24,0,2026-11-24
+ford,escape,2021,20,0,2026-11-24
+ford,escape,2022,20,0,2026-11-24
+ford,escape,2023,11,0,2025-06-04
+ford,escape,2024,8,0,2025-06-04
+ford,explorer,2019,6,0,2026-07-14
+ford,explorer,2020,34,0,2026-11-24
+ford,explorer,2021,27,0,2026-11-24
+ford,explorer,2022,25,0,2026-11-24
+ford,explorer,2023,16,0,2026-11-24
+ford,explorer,2024,11,0,2026-11-24
+chevrolet,silverado 1500,2019,10,0,2021-12-16
+chevrolet,silverado 1500,2020,12,0,2026-02-13
+chevrolet,silverado 1500,2021,8,0,2026-02-13
+chevrolet,silverado 1500,2022,6,0,2026-02-13
+chevrolet,silverado 1500,2023,3,0,2025-04-24
+chevrolet,silverado 1500,2024,2,0,2025-04-24
+chevrolet,equinox,2019,4,0,2020-10-29
+chevrolet,equinox,2020,4,0,2023-05-11
+chevrolet,equinox,2021,4,0,2023-05-11
+chevrolet,equinox,2022,5,0,2023-05-11
+chevrolet,equinox,2023,3,0,2023-05-11
+chevrolet,equinox,2024,1,0,2023-12-21
+chevrolet,malibu,2019,1,0,2021-08-20
+chevrolet,malibu,2020,1,0,2021-08-20
+chevrolet,malibu,2021,2,0,2022-05-19
+chevrolet,malibu,2022,1,0,2022-12-14
+chevrolet,malibu,2023,2,0,2026-04-02
+chevrolet,malibu,2024,2,0,2026-04-02
+hyundai,elantra,2019,1,0,2021-04-28
+hyundai,elantra,2020,3,0,2021-04-28
+hyundai,elantra,2021,6,0,2024-11-21
+hyundai,elantra,2022,5,0,2024-11-21
+hyundai,elantra,2023,2,0,2023-07-27
+hyundai,elantra,2024,1,0,2024-05-01
+hyundai,tucson,2019,1,0,2020-09-04
+hyundai,tucson,2020,1,0,2020-09-04
+hyundai,tucson,2021,1,0,2020-09-04
+hyundai,tucson,2022,3,0,2025-12-19
+hyundai,tucson,2023,2,0,2025-12-19
+hyundai,tucson,2024,4,0,2025-12-19
+hyundai,santa fe,2019,2,0,2023-03-17
+hyundai,santa fe,2020,2,0,2023-03-17
+hyundai,santa fe,2021,7,0,2024-11-21
+hyundai,santa fe,2022,5,0,2024-11-21
+hyundai,santa fe,2023,1,0,2023-03-17
+hyundai,santa fe,2024,7,0,2026-04-07
+kia,sorento,2019,2,0,2023-09-16
+kia,sorento,2020,1,0,2022-09-19
+kia,sorento,2021,4,0,2025-09-25
+kia,sorento,2022,6,0,2025-09-25
+kia,sorento,2023,3,0,2025-09-25
+kia,sorento,2024,2,0,2025-01-13
+kia,sportage,2019,2,0,2022-09-19
+kia,sportage,2020,2,0,2022-09-19
+kia,sportage,2021,2,0,2022-09-19
+kia,sportage,2022,1,0,2022-09-19
+kia,sportage,2023,6,0,2024-01-18
+kia,sportage,2024,3,0,2025-12-18
+kia,forte,2019,2,0,2020-08-05
+kia,forte,2020,0,0,
+kia,forte,2021,2,0,2022-05-05
+kia,forte,2022,1,0,2022-05-05
+kia,forte,2023,3,2,2024-04-01
+kia,forte,2024,0,0,
+nissan,rogue,2019,3,0,2023-02-16
+nissan,rogue,2020,1,0,2023-02-16
+nissan,rogue,2021,10,0,2025-06-27
+nissan,rogue,2022,6,0,2025-06-27
+nissan,rogue,2023,6,0,2026-02-12
+nissan,rogue,2024,4,0,2026-02-12
+nissan,altima,2019,7,0,2025-06-27
+nissan,altima,2020,6,0,2025-06-27
+nissan,altima,2021,2,0,2023-09-08
+nissan,altima,2022,0,0,
+nissan,altima,2023,0,0,
+nissan,altima,2024,1,0,2023-12-21
+nissan,sentra,2019,2,0,2021-03-03
+nissan,sentra,2020,4,0,2023-09-08
+nissan,sentra,2021,3,0,2023-09-08
+nissan,sentra,2022,2,0,2023-08-15
+nissan,sentra,2023,1,0,2024-02-27
+nissan,sentra,2024,3,0,2024-07-01
+jeep,grand cherokee,2019,7,0,2024-11-07
+jeep,grand cherokee,2020,3,0,2023-06-08
+jeep,grand cherokee,2021,12,0,2024-06-13
+jeep,grand cherokee,2022,13,0,2026-09-01
+jeep,grand cherokee,2023,21,0,2026-09-01
+jeep,grand cherokee,2024,16,0,2026-09-01
+jeep,wrangler,2019,9,0,2024-09-12
+jeep,wrangler,2020,12,0,2025-10-30
+jeep,wrangler,2021,15,0,2026-06-04
+jeep,wrangler,2022,15,0,2026-06-04
+jeep,wrangler,2023,14,0,2026-06-04
+jeep,wrangler,2024,11,0,2026-06-04
+jeep,compass,2019,2,0,2020-04-09
+jeep,compass,2020,1,0,2020-04-09
+jeep,compass,2021,0,0,
+jeep,compass,2022,4,0,2024-06-13
+jeep,compass,2023,3,0,2026-11-24
+jeep,compass,2024,1,0,2026-11-24

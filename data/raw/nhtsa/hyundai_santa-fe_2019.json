@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Hyundai Motor America",
+      "NHTSACampaignNumber": "18V715000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "11/10/2018",
+      "Component": "AIR BAGS:SIDE/WINDOW",
+      "Summary": "Hyundai Motor America (Hyundai) is recalling certain 2019 Hyundai Santa Fe vehicles.  The Side Curtain Air Bag (SCAB) mounting bolts may interfere with and damage the air bags during deployment.",
+      "Consequence": "In the event of a crash, if the air bags become damaged during deployment they may not inflate properly, increasing the risk of injury.",
+      "Remedy": "Hyundai will notify owners, and dealers will install a protective cover over the SCAB installation bolts, free of charge.  The recall began December 3, 2018.  Owners may contact Hyundai customer service at 1-855-371-9460.  Hyundai's number for this recall is 177.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.safercar.gov.",
+      "ModelYear": "2019",
+      "Make": "HYUNDAI",
+      "Model": "SANTA FE"
+    },
+    {
+      "Manufacturer": "Hyundai Motor America",
+      "NHTSACampaignNumber": "23V181000",
+      "parkIt": false,
+      "parkOutSide": true,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "17/03/2023",
+      "Component": "TRAILER HITCHES",
+      "Summary": "Hyundai Motor America (Hyundai) is recalling certain 2019-2023 Santa Fe, 2021-2023 Santa Fe HEV, 2022-2023 Santa Fe Plug-in HEV and Santa Cruz vehicles potentially equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Hyundai dealership.  Water accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+      "Consequence": "A fire while parked or driving can increase the risk of injury.",
+      "Remedy": "Owners are advised to park their vehicles outside and away from structures until the remedy is completed.  Dealers will install a new fuse and wire extension kit as necessary, free of charge.  Owner notification letters were mailed starting May 16, 2023.  Owners may contact Hyundai customer service at 1-855-371-9460.  Hyundai's number for this recall is 244.  This recall is an expansion of previous recall number 22V-633.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2019",
+      "Make": "HYUNDAI",
+      "Model": "SANTA FE"
+    }
+  ]
+}

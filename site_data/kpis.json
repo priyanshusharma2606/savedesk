@@ -1,0 +1,44 @@
+{
+ "total_mrr": 656550,
+ "mrr_at_risk": 77050,
+ "accounts_by_tier": {
+  "Healthy": 48,
+  "Watch": 6,
+  "At Risk": 6
+ },
+ "ready_now_expansion_mrr": 217900,
+ "average_ladder_steps_per_rooftop": 1.9265822784810127,
+ "hours_covered": 145.91666666666666,
+ "hours_covered_tasks": [
+  {
+   "task": "Account review",
+   "times_per_month": 60,
+   "minutes_each": 90,
+   "hours": 90.0
+  },
+  {
+   "task": "Save plan",
+   "times_per_month": 11,
+   "minutes_each": 60,
+   "hours": 11.0
+  },
+  {
+   "task": "Expansion case",
+   "times_per_month": 47,
+   "minutes_each": 45,
+   "hours": 35.25
+  },
+  {
+   "task": "Monday brief",
+   "times_per_month": 4.333333333333333,
+   "minutes_each": 120,
+   "hours": 8.666666666666666
+  },
+  {
+   "task": "Investor update",
+   "times_per_month": 1,
+   "minutes_each": 60,
+   "hours": 1.0
+  }
+ ]
+}

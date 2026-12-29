@@ -1,0 +1,56 @@
+[
+ {
+  "ticker": "AN",
+  "company": "AUTONATION, INC.",
+  "period_end": "2025-12-31",
+  "revenue_usd": 27631400000,
+  "tag_used": "Revenues",
+  "store_count": null,
+  "error": null
+ },
+ {
+  "ticker": "LAD",
+  "company": "Lithia Motors, Inc.",
+  "period_end": "2025-12-31",
+  "revenue_usd": 37634900000,
+  "tag_used": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "store_count": 447,
+  "error": null
+ },
+ {
+  "ticker": "GPI",
+  "company": "Group 1 Automotive, Inc",
+  "period_end": "2025-12-31",
+  "revenue_usd": 22571400000,
+  "tag_used": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "store_count": 254,
+  "error": null
+ },
+ {
+  "ticker": "PAG",
+  "company": "Penske Automotive Group, Inc.",
+  "period_end": "2025-12-31",
+  "revenue_usd": 31808500000,
+  "tag_used": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "store_count": 357,
+  "error": null
+ },
+ {
+  "ticker": "SAH",
+  "company": "SONIC AUTOMOTIVE, INC.",
+  "period_end": "2025-12-31",
+  "revenue_usd": 15153600000,
+  "tag_used": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "store_count": null,
+  "error": null
+ },
+ {
+  "ticker": "ABG",
+  "company": "ASBURY AUTOMOTIVE GROUP, INC.",
+  "period_end": "2025-12-31",
+  "revenue_usd": 17999000000,
+  "tag_used": "Revenues",
+  "store_count": 172,
+  "error": null
+ }
+]

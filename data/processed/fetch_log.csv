@@ -1,0 +1,145 @@
+make,model,model_year,status,http_code,count
+honda,civic,2019,OK,200,4
+honda,civic,2020,OK,200,5
+honda,civic,2021,OK,200,4
+honda,civic,2022,OK,200,4
+honda,civic,2023,OK,200,4
+honda,civic,2024,OK,200,3
+honda,accord,2019,OK,200,6
+honda,accord,2020,OK,200,5
+honda,accord,2021,OK,200,4
+honda,accord,2022,OK,200,4
+honda,accord,2023,OK,200,5
+honda,accord,2024,OK,200,3
+honda,cr-v,2019,OK,200,8
+honda,cr-v,2020,OK,200,7
+honda,cr-v,2021,OK,200,4
+honda,cr-v,2022,OK,200,3
+honda,cr-v,2023,OK,200,3
+honda,cr-v,2024,OK,200,2
+toyota,camry,2019,OK,200,6
+toyota,camry,2020,OK,200,3
+toyota,camry,2021,OK,200,1
+toyota,camry,2022,OK,200,1
+toyota,camry,2023,OK,200,2
+toyota,camry,2024,OK,200,1
+toyota,corolla,2019,OK,200,5
+toyota,corolla,2020,OK,200,3
+toyota,corolla,2021,OK,200,1
+toyota,corolla,2022,ZERO,400,0
+toyota,corolla,2023,OK,200,3
+toyota,corolla,2024,OK,200,2
+toyota,rav4,2019,OK,200,7
+toyota,rav4,2020,OK,200,6
+toyota,rav4,2021,OK,200,1
+toyota,rav4,2022,OK,200,1
+toyota,rav4,2023,OK,200,3
+toyota,rav4,2024,OK,200,3
+ford,f-150,2019,OK,200,9
+ford,f-150,2020,OK,200,11
+ford,f-150,2021,OK,200,29
+ford,f-150,2022,OK,200,23
+ford,f-150,2023,OK,200,13
+ford,f-150,2024,OK,200,11
+ford,escape,2019,OK,200,3
+ford,escape,2020,OK,200,24
+ford,escape,2021,OK,200,20
+ford,escape,2022,OK,200,20
+ford,escape,2023,OK,200,11
+ford,escape,2024,OK,200,8
+ford,explorer,2019,OK,200,6
+ford,explorer,2020,OK,200,34
+ford,explorer,2021,OK,200,27
+ford,explorer,2022,OK,200,25
+ford,explorer,2023,OK,200,16
+ford,explorer,2024,OK,200,11
+chevrolet,silverado 1500,2019,OK,200,10
+chevrolet,silverado 1500,2020,OK,200,12
+chevrolet,silverado 1500,2021,OK,200,8
+chevrolet,silverado 1500,2022,OK,200,6
+chevrolet,silverado 1500,2023,OK,200,3
+chevrolet,silverado 1500,2024,OK,200,2
+chevrolet,equinox,2019,OK,200,4
+chevrolet,equinox,2020,OK,200,4
+chevrolet,equinox,2021,OK,200,4
+chevrolet,equinox,2022,OK,200,5
+chevrolet,equinox,2023,OK,200,3
+chevrolet,equinox,2024,OK,200,1
+chevrolet,malibu,2019,OK,200,1
+chevrolet,malibu,2020,OK,200,1
+chevrolet,malibu,2021,OK,200,2
+chevrolet,malibu,2022,OK,200,1
+chevrolet,malibu,2023,OK,200,2
+chevrolet,malibu,2024,OK,200,2
+hyundai,elantra,2019,OK,200,1
+hyundai,elantra,2020,OK,200,3
+hyundai,elantra,2021,OK,200,6
+hyundai,elantra,2022,OK,200,5
+hyundai,elantra,2023,OK,200,2
+hyundai,elantra,2024,OK,200,1
+hyundai,tucson,2019,OK,200,1
+hyundai,tucson,2020,OK,200,1
+hyundai,tucson,2021,OK,200,1
+hyundai,tucson,2022,OK,200,3
+hyundai,tucson,2023,OK,200,2
+hyundai,tucson,2024,OK,200,4
+hyundai,santa fe,2019,OK,200,2
+hyundai,santa fe,2020,OK,200,2
+hyundai,santa fe,2021,OK,200,7
+hyundai,santa fe,2022,OK,200,5
+hyundai,santa fe,2023,OK,200,1
+hyundai,santa fe,2024,OK,200,7
+kia,sorento,2019,OK,200,2
+kia,sorento,2020,OK,200,1
+kia,sorento,2021,OK,200,4
+kia,sorento,2022,OK,200,6
+kia,sorento,2023,OK,200,3
+kia,sorento,2024,OK,200,2
+kia,sportage,2019,OK,200,2
+kia,sportage,2020,OK,200,2
+kia,sportage,2021,OK,200,2
+kia,sportage,2022,OK,200,1
+kia,sportage,2023,OK,200,6
+kia,sportage,2024,OK,200,3
+kia,forte,2019,OK,200,2
+kia,forte,2020,ZERO,400,0
+kia,forte,2021,OK,200,2
+kia,forte,2022,OK,200,1
+kia,forte,2023,OK,200,3
+kia,forte,2024,ZERO,400,0
+nissan,rogue,2019,OK,200,3
+nissan,rogue,2020,OK,200,1
+nissan,rogue,2021,OK,200,10
+nissan,rogue,2022,OK,200,6
+nissan,rogue,2023,OK,200,6
+nissan,rogue,2024,OK,200,4
+nissan,altima,2019,OK,200,7
+nissan,altima,2020,OK,200,6
+nissan,altima,2021,OK,200,2
+nissan,altima,2022,ZERO,400,0
+nissan,altima,2023,ZERO,400,0
+nissan,altima,2024,OK,200,1
+nissan,sentra,2019,OK,200,2
+nissan,sentra,2020,OK,200,4
+nissan,sentra,2021,OK,200,3
+nissan,sentra,2022,OK,200,2
+nissan,sentra,2023,OK,200,1
+nissan,sentra,2024,OK,200,3
+jeep,grand cherokee,2019,OK,200,7
+jeep,grand cherokee,2020,OK,200,3
+jeep,grand cherokee,2021,OK,200,12
+jeep,grand cherokee,2022,OK,200,13
+jeep,grand cherokee,2023,OK,200,21
+jeep,grand cherokee,2024,OK,200,16
+jeep,wrangler,2019,OK,200,9
+jeep,wrangler,2020,OK,200,12
+jeep,wrangler,2021,OK,200,15
+jeep,wrangler,2022,OK,200,15
+jeep,wrangler,2023,OK,200,14
+jeep,wrangler,2024,OK,200,11
+jeep,compass,2019,OK,200,2
+jeep,compass,2020,OK,200,1
+jeep,compass,2021,ZERO,400,0
+jeep,compass,2022,OK,200,4
+jeep,compass,2023,OK,200,3
+jeep,compass,2024,OK,200,1

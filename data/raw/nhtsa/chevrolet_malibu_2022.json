@@ -1,0 +1,22 @@
+{
+  "Count": 1,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "General Motors, LLC",
+      "NHTSACampaignNumber": "22V923000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "14/12/2022",
+      "Component": "STRUCTURE:FRAME AND MEMBERS",
+      "Summary": "General Motors, LLC (GM) is recalling certain 2022-2023 Chevrolet Malibu vehicles.  The front impact bar, a structural portion of the vehicle frame, may not be properly welded to the front frame rail.",
+      "Consequence": "An improperly welded front impact bar may result in the front crash sensors not performing correctly, increasing the risk of injury in a crash.",
+      "Remedy": "Dealers will inspect the right-hand and left-hand side of the vehicle's motor rail for an incomplete weld.  If the condition is found, the vehicle will be repurchased by GM.  Owner notification letters were mailed January 20, 2023.  Owners may contact Chevrolet customer service at 1-800-222-1020.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to www.nhtsa.gov.",
+      "ModelYear": "2022",
+      "Make": "CHEVROLET",
+      "Model": "MALIBU"
+    }
+  ]
+}

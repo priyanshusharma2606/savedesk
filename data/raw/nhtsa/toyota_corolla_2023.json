@@ -1,0 +1,54 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Toyota Motor Engineering & Manufacturing",
+      "NHTSACampaignNumber": "23V480000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "12/07/2023",
+      "Component": "STEERING:COLUMN",
+      "Summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, 2023 Lexus RX350, RX350 Hybrid, RX500 Hybrid, 2023-2024 Lexus NX250, NX350, and NX350 Hybrid vehicles.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+      "Consequence": "A deactivated driver's air bag that does not deploy as intended increases the risk of injury during a crash.",
+      "Remedy": "Dealers will inspect and replace the spiral cable assembly, if necessary, free of charge.  Owner notification letters were mailed September 8, 2023.  Owners may contact Toyota's customer service at 1-800-331-4331.  Toyota's number for this recall is 23TA08.  Lexus' number for this recall is 23LA02.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "TOYOTA",
+      "Model": "COROLLA"
+    },
+    {
+      "Manufacturer": "Toyota Motor Engineering & Manufacturing",
+      "NHTSACampaignNumber": "24V878000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "21/11/2024",
+      "Component": "STEERING",
+      "Summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Corolla and Corolla Hybrid vehicles.  Due to cracks developed during the manufacturing process, the steering intermediate shaft assembly may fracture and possibly result in the shaft detaching from the steering column.",
+      "Consequence": "A steering shaft that detaches can result in a loss of steering control, increasing the risk of a crash.",
+      "Remedy": "Dealers will replace the intermediate steering shaft, free of charge.  Owner notification letters were mailed January 17, 2025.  Owners may contact Toyota customer service at 1-800-331-4331.  Toyota's number for this recall is 24TB13/24TA13.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "TOYOTA",
+      "Model": "COROLLA"
+    },
+    {
+      "Manufacturer": "Toyota Motor Engineering & Manufacturing",
+      "NHTSACampaignNumber": "25V040000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "29/01/2025",
+      "Component": "STEERING:COLUMN",
+      "Summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480.  An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+      "Consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+      "Remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge.  Owner notification letters were mailed March 17, 2025.  Owners may contact Toyota's customer service at 1-800-331-4331.  Toyota's number for this recall is 25TA02.  Lexus' number for this recall is 25LA02.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "TOYOTA",
+      "Model": "COROLLA"
+    }
+  ]
+}

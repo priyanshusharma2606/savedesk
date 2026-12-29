@@ -1,0 +1,38 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Hyundai Motor America",
+      "NHTSACampaignNumber": "22V632000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "18/08/2022",
+      "Component": "AIR BAGS:FRONTAL",
+      "Summary": "Hyundai Motor America (Hyundai) is recalling certain 2022 Elantra N and 2022-2023 Elantra vehicles.  The emblem on the cover of the driver's front air bag may not have been welded properly, which can result in the emblem detaching upon deployment.",
+      "Consequence": "A detached air bag cover emblem may strike a vehicle occupant, which can increase the risk of injury.",
+      "Remedy": "Dealers will replace the air bag, free of charge.  Owner notification letters were mailed October 14, 2022.  Owners may contact Hyundai customer service at 1-855-371-9460.  Hyundai's number for this recall is 234.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "HYUNDAI",
+      "Model": "ELANTRA"
+    },
+    {
+      "Manufacturer": "Hyundai Motor America",
+      "NHTSACampaignNumber": "23V526000",
+      "parkIt": false,
+      "parkOutSide": true,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "27/07/2023",
+      "Component": "POWER TRAIN:AUTOMATIC TRANSMISSION:FLUID/LUBRICANT:PUMP",
+      "Summary": "Hyundai Motor America (Hyundai) is recalling certain 2023-2024 Palisade Tucson, 2023 Sonata, Elantra, and Kona vehicles.  The electronic controller for the Idle Stop & Go oil pump assembly may contain damaged electrical components that can cause the pump controller to overheat.",
+      "Consequence": "An electric oil pump assembly that overheats increases the risk of a vehicle fire.",
+      "Remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will inspect and replace the electric oil pump controller, as necessary, free of charge.  Owner notification letters were mailed starting September 7, 2023.  Owners may contact Hyundai customer service at 1-855-371-9460.  Hyundai's number for this recall is 246.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2023",
+      "Make": "HYUNDAI",
+      "Model": "ELANTRA"
+    }
+  ]
+}

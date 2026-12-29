@@ -1,0 +1,35 @@
+{
+ "latest_month": "2026-11",
+ "months": [
+  {
+   "month": "2026-09",
+   "start_mrr": 627650,
+   "expansion": 17600,
+   "contraction": 2100,
+   "churn": 7050,
+   "end_mrr": 636100,
+   "nrr": 1.0134629172309408,
+   "grr": 0.9854218115191588
+  },
+  {
+   "month": "2026-10",
+   "start_mrr": 636100,
+   "expansion": 18350,
+   "contraction": 2000,
+   "churn": 5900,
+   "end_mrr": 646550,
+   "nrr": 1.0164282345543154,
+   "grr": 0.9875805690929099
+  },
+  {
+   "month": "2026-11",
+   "start_mrr": 646550,
+   "expansion": 18700,
+   "contraction": 4050,
+   "churn": 4650,
+   "end_mrr": 656550,
+   "nrr": 1.0154667079112212,
+   "grr": 0.9865439641172377
+  }
+ ]
+}

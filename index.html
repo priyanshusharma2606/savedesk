@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaveDesk</title>
+  <meta name="description" content="Account health, handoff breaks and save plans for a synthetic portfolio of 60 dealer groups.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">Skip to content</a>
+
+  <p class="banner">Synthetic portfolio data (seed 42). Recall data and cited benchmarks are real.</p>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/monday">SaveDesk</a>
+      <p class="as-of" id="as-of"></p>
+    </div>
+    <nav class="wrap site-nav" id="site-nav" aria-label="Views">
+      <a href="#/monday" data-view="monday">Monday</a>
+      <a href="#/accounts" data-view="accounts">Accounts</a>
+      <a href="#/handoffs" data-view="handoffs">Handoffs</a>
+      <a href="#/expansion" data-view="expansion">Expansion</a>
+      <a href="#/recalls" data-view="recalls">Recalls</a>
+      <a href="#/runs" data-view="runs">Agent runs</a>
+      <a href="#/assumptions" data-view="assumptions">Assumptions and sources</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <noscript><p class="message">This page needs JavaScript to show the data. Please turn it on and reload.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wrap">Independent student project. Not affiliated with any company.</p>
+  </footer>
+
+  <div class="tooltip" id="tooltip" hidden></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

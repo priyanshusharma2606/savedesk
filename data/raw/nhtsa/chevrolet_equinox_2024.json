@@ -1,0 +1,22 @@
+{
+  "Count": 1,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "General Motors, LLC",
+      "NHTSACampaignNumber": "23V869000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "21/12/2023",
+      "Component": "STRUCTURE:BODY:DOOR",
+      "Summary": "General Motors, LLC (GM) is recalling certain 2024 Chevrolet Blazer, Blazer EV, Equinox, and GMC Terrain vehicles.  The door strikers may fracture, resulting in the door opening unexpectedly.",
+      "Consequence": "A door opening while the vehicle is being driven can increasing the risk of injury or a crash.",
+      "Remedy": "Dealers will replace all four door strikers and attaching bolts, free of charge.  Owner notification letters were mailed January 24, 2024.  Owners may contact Chevrolet customer service at 1-800-222-1020 and GMC customer service at 1-800-462-8782.  GM's number for this recall is N232429911.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2024",
+      "Make": "CHEVROLET",
+      "Model": "EQUINOX"
+    }
+  ]
+}

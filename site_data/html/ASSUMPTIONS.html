@@ -1,0 +1,254 @@
+<h1>Assumptions</h1>
+<p>Every threshold, price and benchmark in SaveDesk points to a row in this table. Links are in <a href="docs/SOURCES.md">SOURCES.md</a>.</p>
+<p>Types:</p>
+<ul>
+<li><strong>SOURCED</strong>: taken from a primary page.</li>
+<li><strong>SECONDHAND</strong>: quoted by another site, not read at the original.</li>
+<li><strong>ASSUMPTION</strong>: my own choice.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>id</th>
+<th>parameter</th>
+<th>value</th>
+<th>type</th>
+<th>source and date</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>First service appointment booked at purchase, all buyers</td>
+<td>23%</td>
+<td>SOURCED</td>
+<td>Cox Automotive ownership study, 2025</td>
+<td>All buyers, not new-car buyers only</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>Customers offered a trade-in value during a service visit</td>
+<td>14%, while 33% are highly interested</td>
+<td>SOURCED</td>
+<td>Cox Automotive ownership study, 2025</td>
+<td>The page describes the group as "consumers"</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>Likely to buy from the same dealer again</td>
+<td>74% if they returned for service, 44% if not</td>
+<td>SOURCED</td>
+<td>Cox Automotive ownership study, 2025</td>
+<td>An association, not proof that service visits cause repeat purchases</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>Service customers who hit a problem when phoning</td>
+<td>40%</td>
+<td>SOURCED</td>
+<td>CDK, February 2025</td>
+<td>Covers holds, phone menus, transfers, having to call back and unanswered calls</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>Sales leads mishandled</td>
+<td>43.2%</td>
+<td>SECONDHAND</td>
+<td>Foureyes, March 2025</td>
+<td>Quoted by Flai</td>
+</tr>
+<tr>
+<td>A6</td>
+<td>Dealer labour rate</td>
+<td>$186 per hour</td>
+<td>SECONDHAND</td>
+<td>NADA Data 2025</td>
+<td>Quoted by Convocore as an average for franchised dealers</td>
+</tr>
+<tr>
+<td>A7</td>
+<td>Average dealer repair spend</td>
+<td>$261</td>
+<td>SOURCED</td>
+<td>Cox Automotive press release, November 2025</td>
+<td></td>
+</tr>
+<tr>
+<td>A8</td>
+<td>Recalled vehicles repaired by the fifth quarter</td>
+<td>61%</td>
+<td>SOURCED</td>
+<td>NHTSA report DOT HS 813 687, January 2025</td>
+<td>About 67% if a remedy is available within 60 days, about 45% if not available until a year later. Covers major light-vehicle manufacturers</td>
+</tr>
+<tr>
+<td>A9</td>
+<td>Sales Agent and Service Agent price</td>
+<td>$1,250 per rooftop per month each</td>
+<td>ASSUMPTION</td>
+<td>Midpoint of a vendor's published $1,000 to $1,500 per agent per month</td>
+<td>Assumes one agent of each type per rooftop. The vendor does not state a per-rooftop price</td>
+</tr>
+<tr>
+<td>A10</td>
+<td>Other prices per rooftop per month</td>
+<td>Merchandising $600, Recall $500, Reputation $400, Managed Contact Service $2,500</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A11</td>
+<td>Public dealer group store counts</td>
+<td>Lithia 447, Penske 357, Group 1 254, Asbury 172</td>
+<td>SOURCED</td>
+<td>Automotive News Top 150, 2026</td>
+<td>Context only. The Lithia, Penske and Group 1 counts include dealerships outside the United States</td>
+</tr>
+<tr>
+<td>A12</td>
+<td>GM iMR co-op</td>
+<td>Dealer contributes 0.5% of MSRP, optionally 1%, and GM matches</td>
+<td>SECONDHAND</td>
+<td>Carbuki, July 2026</td>
+<td>Carbuki cites Dealerslink and 9Clouds</td>
+</tr>
+<tr>
+<td>A13</td>
+<td>H1 Sales to Service break</td>
+<td>Below 18%</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td>5 points under A1</td>
+</tr>
+<tr>
+<td>A14</td>
+<td>H2 Service to Sales break</td>
+<td>Below 10%</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td>4 points under A2</td>
+</tr>
+<tr>
+<td>A15</td>
+<td>H3 Service to Parts break</td>
+<td>Above 15% of repair orders waiting more than 3 days for parts</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A16</td>
+<td>H4 Recall to Service break</td>
+<td>Below 60% of recall vehicles contacted within 7 days</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A17</td>
+<td>H5 Phone to Callback break</td>
+<td>Below 80% of missed calls returned within 1 hour</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A18</td>
+<td>H6 F&amp;I to Service break</td>
+<td>Below 85% of service plans sold in F&amp;I loaded in the service system within 7 days</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A19</td>
+<td>Health score points and tiers</td>
+<td>As listed under "A19" in <a href="src/engine.py">engine.py</a></td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A20</td>
+<td>VIP account</td>
+<td>20 or more rooftops</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A21</td>
+<td>Smallest sample for a handoff rule</td>
+<td>50 records in 6 weeks</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A22</td>
+<td>Manual minutes per task</td>
+<td>Account review 90, save plan 60, expansion case 45, Monday brief 120, investor update 60</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td>To be timed with real account managers</td>
+</tr>
+<tr>
+<td>A23</td>
+<td>How often a person would do each task</td>
+<td>Review monthly per account, save plan once per flagged account per month, expansion case monthly per ready account, Monday brief 52/12 times a month, investor update monthly</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A24</td>
+<td>Labour per recall repair</td>
+<td>1.0 hour</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A25</td>
+<td>Recall visits that add customer-paid work</td>
+<td>20%</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A26</td>
+<td>Share of a store's service base affected by a recall</td>
+<td>10%</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A27</td>
+<td>Normal ranges used to create synthetic data</td>
+<td>As listed in <a href="data/synthetic/DATA_DICTIONARY.md">DATA_DICTIONARY.md</a></td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+<tr>
+<td>A28</td>
+<td>Expansion ladder view</td>
+<td>Revenue per rooftop per year</td>
+<td>ASSUMPTION</td>
+<td>Calculated from A9 and A10</td>
+<td>$7,200 for the first step, $48,000 for all five agents, $78,000 with Managed Contact Service</td>
+</tr>
+<tr>
+<td>A29</td>
+<td>Expansion rule</td>
+<td>Sell only to Healthy accounts; At Risk and Watch accounts are fixed first</td>
+<td>ASSUMPTION</td>
+<td>My own choice</td>
+<td></td>
+</tr>
+</tbody>
+</table>

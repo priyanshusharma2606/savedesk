@@ -1,0 +1,70 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "results": [
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "21V461000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "17/06/2021",
+      "Component": "STEERING:LINKAGES:TIE ROD ASSEMBLY",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020-2021 Sentra vehicles.  The left and/or right tie rod may be bent.",
+      "Consequence": "A bent tie rod can break, causing a loss of steering control and increasing the risk of a crash.",
+      "Remedy": "Dealers will inspect and replace the left and/or right tie rods as necessary, free of charge.  Owner notification letters were mailed August 5, 2021.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's number for this recall is PM985.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2020",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    },
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "22V244000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "13/04/2022",
+      "Component": "EXTERIOR LIGHTING:HEADLIGHTS",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020 Sentra vehicles, equipped with LED headlights.  The right-hand headlight aim may be misaligned.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamp, Reflective Devices, and Associated Equipment.\"",
+      "Consequence": "An improperly aimed headlight may reduce the driver's visibility, increasing the risk of a crash.",
+      "Remedy": "Dealers will replace the right-hand headlight, free of charge.  Owner notification letters were mailed June 10, 2022.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's number for this recall is R20B4.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2020",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    },
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "23V581000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "15/08/2023",
+      "Component": "STEERING:LINKAGES:TIE ROD ASSEMBLY",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020-2022 Sentra vehicles.  The left and/or right tie rod may bend.",
+      "Consequence": "A bent tie rod can break and cause a loss of steering control, increasing the risk of a crash.",
+      "Remedy": "Owners are advised to contact their dealer for transport assistance if they are experiencing an off-center steering wheel or vibration.  As an interim repair, dealers will inspect and replace any bent or broken tie rods, free of charge.  Once newly designed parts are available, dealers will replace both left and right tie rods, free of charge.  Owner letters were mailed November 27, 2024.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R23B3.  This recall replaces and expands recall number 21V-461.  Vehicles previously repaired under 21V-461 will need to have the new remedy completed.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2020",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    },
+    {
+      "Manufacturer": "Nissan North America, Inc.",
+      "NHTSACampaignNumber": "23V628000",
+      "parkIt": false,
+      "parkOutSide": false,
+      "overTheAirUpdate": false,
+      "ReportReceivedDate": "08/09/2023",
+      "Component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+      "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2019-2021 Altima and 2020-2021 Sentra vehicles.  Damage to the camera harness can cause distortion or loss of the rearview camera display image.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+      "Consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+      "Remedy": "Dealers will inspect the rearview camera and harness for damage and replace them as necessary.  If no damage is found, the dealer will apply protective tape and reroute the rearview camera harness.  Repairs will be performed free of charge.  Owner notification letters are expected to be mailed October 19, 2023.  Owners may contact Nissan's customer service at 1-800-867-7669.  Nissan's number for this recall is R23C3.",
+      "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+      "ModelYear": "2020",
+      "Make": "NISSAN",
+      "Model": "SENTRA"
+    }
+  ]
+}

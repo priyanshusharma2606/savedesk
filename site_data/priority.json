@@ -1,0 +1,52 @@
+[
+ {
+  "account_id": "ACC-009",
+  "group_name": "Elverstoke Prairie Auto Group",
+  "why": "At Risk VIP",
+  "score": 40,
+  "tier": "At Risk",
+  "mrr_usd": 17400,
+  "biggest_problem": "Usage down more than 30%: down 45%",
+  "csm_owner": "Meera"
+ },
+ {
+  "account_id": "ACC-019",
+  "group_name": "Hallowdene Prairie Auto Group",
+  "why": "At Risk VIP",
+  "score": 40,
+  "tier": "At Risk",
+  "mrr_usd": 12600,
+  "biggest_problem": "Usage down more than 30%: down 45%",
+  "csm_owner": "Meera"
+ },
+ {
+  "account_id": "ACC-039",
+  "group_name": "Chelverton River Auto Group",
+  "why": "VIP with a handoff break",
+  "score": 73,
+  "tier": "Watch",
+  "mrr_usd": 86800,
+  "biggest_problem": "Handoff breaks: H3 Service to Parts",
+  "csm_owner": "Sara"
+ },
+ {
+  "account_id": "ACC-002",
+  "group_name": "Wrenfield Lakeside Auto Group",
+  "why": "VIP with a handoff break",
+  "score": 73,
+  "tier": "Watch",
+  "mrr_usd": 48100,
+  "biggest_problem": "Handoff breaks: H1 Sales to Service",
+  "csm_owner": "Kabir"
+ },
+ {
+  "account_id": "ACC-022",
+  "group_name": "Merriweld Canyon Auto Group",
+  "why": "VIP with a handoff break",
+  "score": 73,
+  "tier": "Watch",
+  "mrr_usd": 16800,
+  "biggest_problem": "Handoff breaks: H1 Sales to Service",
+  "csm_owner": "Sara"
+ }
+]
